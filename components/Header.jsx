@@ -27,7 +27,8 @@ export default function Header() {
       <div className="relative z-30 border-b border-ink/15">
         <div className="frame flex items-center justify-between gap-4 py-2">
           <p className="mono hidden text-ink/55 sm:block" dir="ltr">{site.coords}</p>
-          <p className="mono text-ink/55">RIYADH — AL SAHAFAH</p>
+          <p className="mono hidden text-ink/55 sm:block">RIYADH — AL SAHAFAH</p>
+          <p className="mono text-ink/55 sm:hidden">RIYADH</p>
           <p className="mono text-ink/55">{site.hours}</p>
         </div>
       </div>
