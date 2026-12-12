@@ -27,7 +27,7 @@ export default async function ServicePage({ params }) {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-8 md:py-12">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / <Link href="/services" className="ulink">الخدمات</Link> / {s.short}
           </p>
           <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-10">
@@ -43,7 +43,7 @@ export default async function ServicePage({ params }) {
             </div>
             <aside className="lg:col-span-4">
               <div className="border-2 border-ink p-5">
-                <p className="mono text-ink/40">متى تحتاجه</p>
+                <p className="mono text-ink/58">متى تحتاجه</p>
                 <ul className="mt-3 space-y-3">
                   {s.when.map((w) => (
                     <li key={w} className="border-s-2 border-accent ps-3 text-[13px] leading-[1.85] text-ink/80">
@@ -130,7 +130,7 @@ export default async function ServicePage({ params }) {
 
           <aside className="lg:col-span-4">
             <div className="lg:sticky lg:top-24">
-              <p className="mono mb-3 text-ink/40">الخدمات الأربع</p>
+              <p className="mono mb-3 text-ink/58">الخدمات الأربع</p>
               <nav className="border-t-2 border-ink" aria-label="الخدمات">
                 {services.map((x) => (
                   <Link
@@ -152,7 +152,7 @@ export default async function ServicePage({ params }) {
                   عشرون دقيقة بلا مقابل: تشرح المسألة، وأقول لك إن كان تخصصي مناسبًا أو تحتاج غيري.
                 </p>
                 <Link href="/contact" className="btn btn-solid mt-4 w-full">احجز</Link>
-                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-3 block text-center text-ink/55" dir="ltr">
+                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-3 block text-center text-ink/65" dir="ltr">
                   {site.phone}
                 </a>
               </div>
@@ -164,7 +164,7 @@ export default async function ServicePage({ params }) {
       <section className="border-t-2 border-ink">
         <div className="frame flex flex-col items-start justify-between gap-6 py-8 sm:flex-row sm:items-center">
           <div>
-            <p className="mono text-ink/40">الخدمة التالية</p>
+            <p className="mono text-ink/58">الخدمة التالية</p>
             <p className="d3 mt-2">{next.title}</p>
           </div>
           <Link href={`/services/${next.slug}`} className="btn">

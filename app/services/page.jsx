@@ -15,7 +15,7 @@ export default function ServicesPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-16">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / الخدمات
           </p>
           <h1 className="d1 mt-6 max-w-3xl">
@@ -42,12 +42,12 @@ export default function ServicesPage() {
                   الأولى، عشرون دقيقة، تحدد ذلك قبل أن تدفع أي أتعاب.
                 </p>
                 <Link href="/contact" className="btn btn-solid mt-5 w-full">احجز مكالمة أولى</Link>
-                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-4 block text-center text-ink/55" dir="ltr">
+                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-4 block text-center text-ink/65" dir="ltr">
                   {site.phone}
                 </a>
               </div>
               <div className="mt-6 border-t-2 border-ink pt-4">
-                <p className="mono mb-3 text-ink/40">ملفات مرتبطة</p>
+                <p className="mono mb-3 text-ink/58">ملفات مرتبطة</p>
                 <ul className="space-y-2">
                   <li><Link href="/insights/arbitration-clause" className="ulink text-[13px] text-ink/75">شرط التحكيم الذي لا يُنفَّذ</Link></li>
                   <li><Link href="/insights/delay-analysis" className="ulink text-[13px] text-ink/75">تحليل التأخير والسجلات</Link></li>

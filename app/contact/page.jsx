@@ -14,7 +14,7 @@ export default function ContactPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-16">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / تواصل
           </p>
           <h1 className="d1 mt-6 max-w-3xl">اكتب المسألة <span className="text-accent">في سطرين</span>.</h1>
@@ -30,7 +30,7 @@ export default function ContactPage() {
           <div className="lg:col-span-7">
             <div className="flex items-center gap-2">
               <span aria-hidden className="h-2 w-2 bg-accent" />
-              <p className="mono text-ink/55">FORM / نموذج</p>
+              <p className="mono text-ink/65">FORM / نموذج</p>
             </div>
             <ContactForm />
           </div>
@@ -40,19 +40,19 @@ export default function ContactPage() {
               <p className="mono text-accent">DIRECT / مباشر</p>
               <dl className="mt-4 space-y-4">
                 <div>
-                  <dt className="mono text-ink/40">الهاتف</dt>
+                  <dt className="mono text-ink/58">الهاتف</dt>
                   <dd className="mono mt-1 text-[14px]">
                     <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="ulink" dir="ltr">{site.phone}</a>
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">البريد</dt>
+                  <dt className="mono text-ink/58">البريد</dt>
                   <dd className="mono mt-1 text-[13px] break-all">
                     <a href={`mailto:${site.email}`} className="ulink" dir="ltr">{site.email}</a>
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">واتساب</dt>
+                  <dt className="mono text-ink/58">واتساب</dt>
                   <dd className="mt-1">
                     <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mono ulink text-[13px]">
                       رسالة جاهزة ←
@@ -60,7 +60,7 @@ export default function ContactPage() {
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">العنوان</dt>
+                  <dt className="mono text-ink/58">العنوان</dt>
                   <dd className="mt-1 text-[13.5px] leading-[1.9] text-ink/80">
                     {site.address}
                     <br />
@@ -68,7 +68,7 @@ export default function ContactPage() {
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">الموقع</dt>
+                  <dt className="mono text-ink/58">الموقع</dt>
                   <dd className="mt-1">
                     <a href={mapHref} target="_blank" rel="noopener noreferrer" className="ulink text-[13px] text-ink/80">
                       افتح على الخريطة ←
@@ -79,7 +79,7 @@ export default function ContactPage() {
             </div>
 
             <div className="mt-6 border-t-2 border-ink pt-5">
-              <p className="mono mb-3 text-ink/40">ساعات العمل</p>
+              <p className="mono mb-3 text-ink/58">ساعات العمل</p>
               <ul className="space-y-2 text-[13.5px]">
                 <li className="flex items-baseline justify-between border-b border-ink/15 pb-2">
                   <span>الأحد – الخميس</span>
@@ -87,10 +87,10 @@ export default function ContactPage() {
                 </li>
                 <li className="flex items-baseline justify-between border-b border-ink/15 pb-2">
                   <span>الجمعة والسبت</span>
-                  <span className="text-ink/55">بموعد مسبق</span>
+                  <span className="text-ink/65">بموعد مسبق</span>
                 </li>
               </ul>
-              <p className="mono mt-4 text-ink/40">بتوقيت الرياض (GMT+3)</p>
+              <p className="mono mt-4 text-ink/58">بتوقيت الرياض (GMT+3)</p>
             </div>
 
             <div className="mt-6 border-2 border-ink p-5">

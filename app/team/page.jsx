@@ -16,14 +16,14 @@ export default function TeamPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-16">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / الفريق
           </p>
           <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
               <div className="flex items-center gap-2">
                 <span aria-hidden className="h-2 w-2 bg-accent" />
-                <p className="mono text-ink/55">THE TEAM / الفريق</p>
+                <p className="mono text-ink/65">THE TEAM / الفريق</p>
               </div>
               <h1 className="d1 mt-5 !text-[clamp(1.9rem,4.2vw,3.4rem)]">
                 أربعة أشخاص،
@@ -56,7 +56,7 @@ export default function TeamPage() {
       <section className="py-12 md:py-16">
         <div className="frame">
           <div className="border-t-2 border-ink">
-            <div className="mono hidden grid-cols-12 gap-4 border-b border-ink/20 py-3 text-ink/40 md:grid">
+            <div className="mono hidden grid-cols-12 gap-4 border-b border-ink/20 py-3 text-ink/58 md:grid">
               <span className="col-span-1">#</span>
               <span className="col-span-4">الاسم والدور</span>
               <span className="col-span-3">درجة الترافع</span>
@@ -87,7 +87,7 @@ export default function TeamPage() {
             ))}
           </div>
 
-          <p className="mono mt-6 text-ink/40">
+          <p className="mono mt-6 text-ink/58">
             * درجات الترافع مذكورة كما هي، بلا أرقام تراخيص. التراخيص تُقدَّم عند التعاقد.
           </p>
 

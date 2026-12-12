@@ -15,7 +15,7 @@ export default function FaqPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-16">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / أسئلة
           </p>
           <h1 className="d1 mt-6 max-w-3xl">عشرة أسئلة، <span className="text-accent">وإجابات كاملة</span>.</h1>

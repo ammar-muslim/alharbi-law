@@ -50,15 +50,15 @@ export default function ContactForm() {
     <form onSubmit={onSubmit} className="mt-8">
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">
-          <span className="mono mb-2 block text-ink/55">الاسم</span>
+          <span className="mono mb-2 block text-ink/65">الاسم</span>
           <input name="name" required className="field" placeholder="الاسم الكامل" autoComplete="name" />
         </label>
         <label className="block">
-          <span className="mono mb-2 block text-ink/55">الجهة</span>
+          <span className="mono mb-2 block text-ink/65">الجهة</span>
           <input name="org" className="field" placeholder="شركة أو مكتب" autoComplete="organization" />
         </label>
         <label className="block">
-          <span className="mono mb-2 block text-ink/55">الصفة</span>
+          <span className="mono mb-2 block text-ink/65">الصفة</span>
           <select name="side" className="field" defaultValue="مقاول">
             <option>مقاول</option>
             <option>مالك</option>
@@ -67,11 +67,11 @@ export default function ContactForm() {
           </select>
         </label>
         <label className="block">
-          <span className="mono mb-2 block text-ink/55">البريد أو الجوال</span>
+          <span className="mono mb-2 block text-ink/65">البريد أو الجوال</span>
           <input name="reach" className="field" placeholder="للرد عليك" autoComplete="email" />
         </label>
         <label className="block sm:col-span-2">
-          <span className="mono mb-2 block text-ink/55">نوع المسألة</span>
+          <span className="mono mb-2 block text-ink/65">نوع المسألة</span>
           <select name="subject" className="field" defaultValue={subjects[0]}>
             {subjects.map((s) => (
               <option key={s}>{s}</option>
@@ -79,7 +79,7 @@ export default function ContactForm() {
           </select>
         </label>
         <label className="block sm:col-span-2">
-          <span className="mono mb-2 block text-ink/55">وصف المسألة</span>
+          <span className="mono mb-2 block text-ink/65">وصف المسألة</span>
           <textarea
             name="message"
             rows={6}
@@ -94,7 +94,7 @@ export default function ContactForm() {
 
       <div className="mt-6 flex flex-wrap items-center gap-4">
         <button type="submit" className="btn btn-accent">إرسال المسألة</button>
-        <p className="mono text-ink/45">يفتح تطبيق البريد لديك والرسالة جاهزة</p>
+        <p className="mono text-ink/60">يفتح تطبيق البريد لديك والرسالة جاهزة</p>
       </div>
 
       {sent ? (

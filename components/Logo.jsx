@@ -12,7 +12,7 @@ export function Mark({ className = 'h-10 w-10', tone = 'ink' }) {
 
 export function Wordmark({ tone = 'ink', compact = false }) {
   const main = tone === 'paper' ? 'text-paper' : 'text-ink';
-  const sub = tone === 'paper' ? 'text-paper/50' : 'text-ink/45';
+  const sub = tone === 'paper' ? 'text-paper/64' : 'text-ink/60';
   return (
     <span className={`flex items-center gap-3 ${main}`}>
       <Mark className={compact ? 'h-9 w-9' : 'h-10 w-10 md:h-11 md:w-11'} tone={tone} />

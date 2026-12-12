@@ -23,7 +23,7 @@ export default async function MemberPage({ params }) {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-14">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / <Link href="/team" className="ulink">الفريق</Link> / {m.name}
           </p>
           <div className="mt-8 grid gap-8 lg:grid-cols-12">
@@ -35,19 +35,19 @@ export default async function MemberPage({ params }) {
             <aside className="lg:col-span-4">
               <dl className="border-t-2 border-ink">
                 <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
-                  <dt className="mono text-ink/40">درجة الترافع</dt>
+                  <dt className="mono text-ink/58">درجة الترافع</dt>
                   <dd className="max-w-[60%] text-end text-[13px] leading-[1.7]">{m.degree}</dd>
                 </div>
                 <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
-                  <dt className="mono text-ink/40">اللغات</dt>
+                  <dt className="mono text-ink/58">اللغات</dt>
                   <dd className="text-[13px]">{m.langs}</dd>
                 </div>
                 <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
-                  <dt className="mono text-ink/40">سنوات العمل</dt>
+                  <dt className="mono text-ink/58">سنوات العمل</dt>
                   <dd className="mono text-[13px]">{m.years}</dd>
                 </div>
               </dl>
-              <p className="mono mt-4 text-ink/40">التخصص</p>
+              <p className="mono mt-4 text-ink/58">التخصص</p>
               <p className="mt-2 text-[13.5px] leading-[1.9] text-ink/80">{m.focus}</p>
             </aside>
           </div>
@@ -56,7 +56,7 @@ export default async function MemberPage({ params }) {
 
       <section className="py-12">
         <div className="frame">
-          <p className="mono text-ink/40">بقية الفريق</p>
+          <p className="mono text-ink/58">بقية الفريق</p>
           <div className="mt-4 grid border-t-2 border-ink sm:grid-cols-3">
             {others.map((o) => (
               <Link

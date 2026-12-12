@@ -24,7 +24,7 @@ export default function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <p className="mono mb-4 text-paper/45">الخدمات</p>
+            <p className="mono mb-4 text-paper/62">الخدمات</p>
             <ul className="space-y-2.5">
               {services.map((s) => (
                 <li key={s.slug}>
@@ -34,7 +34,7 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-            <p className="mono mb-4 mt-8 text-paper/45">الصفحات</p>
+            <p className="mono mb-4 mt-8 text-paper/62">الصفحات</p>
             <ul className="space-y-2.5">
               {nav.slice(1).map((n) => (
                 <li key={n.href}>
@@ -45,13 +45,13 @@ export default function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <p className="mono mb-4 text-paper/45">المكتب</p>
+            <p className="mono mb-4 text-paper/62">المكتب</p>
             <ul className="space-y-3 text-[13.5px] leading-[1.85] text-paper/70">
               <li>{site.address}</li>
               <li>{site.addressLine2}</li>
               <li className="mono pt-1 text-paper/60" dir="ltr">{site.coords}</li>
               <li className="pt-2">{site.hours}</li>
-              <li className="text-paper/50">{site.hoursNote}</li>
+              <li className="text-paper/64">{site.hoursNote}</li>
               <li className="pt-2">
                 <a href={`mailto:${site.email}`} className="ulink" dir="ltr">{site.email}</a>
               </li>
@@ -62,10 +62,10 @@ export default function Footer() {
 
       <div className="border-t border-paper/15">
         <div className="frame flex flex-col gap-3 py-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="mono text-paper/40">© {year} {site.full}</p>
+          <p className="mono text-paper/60">© {year} {site.full}</p>
           <p className="flex flex-wrap items-center gap-3">
             <span className="border border-paper/30 px-2 py-0.5 mono text-paper/60">نموذج تصميمي</span>
-            <span className="text-[11.5px] text-paper/40">موقع تجريبي لأغراض العرض، ولا يمثل مكتب محاماة قائمًا.</span>
+            <span className="text-[11.5px] text-paper/60">موقع تجريبي لأغراض العرض، ولا يمثل مكتب محاماة قائمًا.</span>
           </p>
         </div>
       </div>

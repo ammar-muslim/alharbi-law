@@ -24,7 +24,7 @@ export default function FaqAccordion({ items }) {
                 <span className="flex-1 font-display text-[16px] font-bold leading-[1.65] md:text-[17.5px]">{f.q}</span>
                 <span
                   aria-hidden
-                  className={`mono mt-1 shrink-0 text-[16px] leading-none ${isOpen ? 'text-accent' : 'text-ink/40'}`}
+                  className={`mono mt-1 shrink-0 text-[16px] leading-none ${isOpen ? 'text-accent' : 'text-ink/58'}`}
                 >
                   {isOpen ? '−' : '+'}
                 </span>

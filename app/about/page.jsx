@@ -39,12 +39,12 @@ export default function AboutPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-16">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / المكتب
           </p>
           <div className="mt-8 flex items-center gap-2">
             <span aria-hidden className="h-2 w-2 bg-accent" />
-            <p className="mono text-ink/55">THE OFFICE / المكتب</p>
+            <p className="mono text-ink/65">THE OFFICE / المكتب</p>
           </div>
           <h1 className="d1 mt-5 max-w-3xl">
             مكتب فردي، <span className="text-accent">لا شركة</span> بأربعين محاميًا.
@@ -65,7 +65,7 @@ export default function AboutPage() {
               ))}
             </div>
             <div className="mt-8 border-t-2 border-ink pt-6">
-              <p className="mono mb-4 text-ink/40">كيف أعمل</p>
+              <p className="mono mb-4 text-ink/58">كيف أعمل</p>
               <div className="grid gap-0">
                 {principles.map((x) => (
                   <div key={x.n} className="grid grid-cols-12 gap-4 border-b border-ink/20 py-5">
@@ -85,47 +85,47 @@ export default function AboutPage() {
               <p className="mono text-accent">PROFILE / بطاقة</p>
               <dl className="mt-4 space-y-3">
                 <div>
-                  <dt className="mono text-ink/40">الاسم</dt>
+                  <dt className="mono text-ink/58">الاسم</dt>
                   <dd className="mt-1 font-display text-[19px] font-extrabold">فيصل الحربي</dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">درجة الترافع</dt>
+                  <dt className="mono text-ink/58">درجة الترافع</dt>
                   <dd className="mt-1 text-[13.5px]">{principal.degree}</dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">سنوات العمل</dt>
+                  <dt className="mono text-ink/58">سنوات العمل</dt>
                   <dd className="mt-1 text-[13.5px]">{principal.years} سنة في منازعات المشاريع</dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">اللغات</dt>
+                  <dt className="mono text-ink/58">اللغات</dt>
                   <dd className="mt-1 text-[13.5px]">{principal.languages.map((l) => l.t).join('، ')}</dd>
                 </div>
                 <div>
-                  <dt className="mono text-ink/40">المقر</dt>
+                  <dt className="mono text-ink/58">المقر</dt>
                   <dd className="mt-1 text-[13.5px] leading-[1.8]">{site.address}</dd>
                 </div>
               </dl>
             </div>
 
             <div className="mt-6">
-              <p className="mono mb-3 text-ink/40">التعليم</p>
+              <p className="mono mb-3 text-ink/58">التعليم</p>
               <ul className="border-t-2 border-ink">
                 {principal.education.map((e) => (
                   <li key={e.t} className="border-b border-ink/20 py-3">
                     <p className="text-[13.5px] font-semibold">{e.t}</p>
-                    <p className="mono mt-1 text-ink/50">{e.d}</p>
+                    <p className="mono mt-1 text-ink/62">{e.d}</p>
                   </li>
                 ))}
               </ul>
             </div>
 
             <div className="mt-6">
-              <p className="mono mb-3 text-ink/40">العضويات</p>
+              <p className="mono mb-3 text-ink/58">العضويات</p>
               <ul className="border-t-2 border-ink">
                 {principal.memberships.map((m) => (
                   <li key={m.t} className="border-b border-ink/20 py-3">
                     <p className="text-[13.5px] font-semibold">{m.t}</p>
-                    <p className="mt-1 text-[12.5px] text-ink/55">{m.d}</p>
+                    <p className="mt-1 text-[12.5px] text-ink/65">{m.d}</p>
                   </li>
                 ))}
               </ul>
@@ -148,7 +148,7 @@ export default function AboutPage() {
               />
             </div>
             <figcaption className="flex flex-col justify-between gap-6 py-6 md:col-span-6 md:ps-10 md:py-12">
-              <p className="mono text-ink/40">{images.about.caption}</p>
+              <p className="mono text-ink/58">{images.about.caption}</p>
               <p className="text-[14px] leading-[1.95] text-ink/75">
                 الملف الإنشائي يُقرأ مثل المبنى: طبقة فوق طبقة. العقد، ثم المراسلات، ثم السجلات، ثم
                 الجدول الزمني. من يبدأ من الطبقة الأخيرة يبني حجة بلا أساس.

@@ -11,7 +11,7 @@ export default function InsightsPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-10 md:py-16">
-          <p className="mono text-ink/45">
+          <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / مقالات
           </p>
           <h1 className="d1 mt-6 max-w-3xl">ملاحظات <span className="text-accent">من الملفات</span>، لا من الكتب.</h1>

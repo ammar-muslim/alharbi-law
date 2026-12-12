@@ -16,24 +16,22 @@ export default function Home() {
     <>
       {/* ---------- hero ---------- */}
       <section className="border-b-2 border-ink">
-        <div className="frame pt-8 md:pt-12">
+        <div className="frame pt-6 md:pt-9">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-ink/15 pb-3">
-            <p className="mono text-ink/50">مكتب فردي متخصص — الرياض</p>
-            <p className="mono text-ink/50" dir="ltr">EST. 2014 / 24.7736°N 46.6423°E</p>
+            <p className="mono text-ink/62">مكتب فردي متخصص — الرياض</p>
+            <p className="mono text-ink/62" dir="ltr">EST. 2014 / 24.7736°N 46.6423°E</p>
           </div>
 
-          <div className="grid gap-10 pt-8 md:pt-12 lg:grid-cols-12 lg:gap-8">
+          <div className="grid gap-9 pt-7 md:pt-9 lg:grid-cols-12 lg:gap-8">
             <div className="lg:col-span-7">
               <div className="mb-6 flex items-center gap-2" data-reveal>
                 <span aria-hidden className="h-2 w-2 bg-accent" />
-                <p className="mono text-ink/55">ARBITRATION / CONSTRUCTION DISPUTES</p>
+                <p className="mono text-ink/65">ARBITRATION / CONSTRUCTION DISPUTES</p>
               </div>
               <h1 className="d1" data-reveal>
                 النزاع يُقرأ
                 <br />
-                كسجل، لا
-                <br />
-                <span className="text-accent">كخطابة.</span>
+                كسجل، <span className="text-accent">لا كخطابة.</span>
               </h1>
             </div>
             <div className="lg:col-span-5 lg:pt-2">
@@ -48,12 +46,12 @@ export default function Home() {
                 <Link href="/contact" className="btn">اكتب المسألة</Link>
               </div>
               <div className="mt-10 hidden lg:block" data-reveal style={{ '--d': '260ms' }}>
-                <p className="mono text-ink/40">لمن أعمل</p>
+                <p className="mono text-ink/58">لمن أعمل</p>
                 <ul className="mt-3 border-t border-ink/20">
                   {roles.map((r) => (
                     <li key={r.id} className="flex items-baseline justify-between gap-4 border-b border-ink/15 py-2">
                       <span className="text-[13px] text-ink/80">{r.full}</span>
-                      <span className="mono text-ink/30" dir="ltr">{r.code}</span>
+                      <span className="mono text-ink/45" dir="ltr">{r.code}</span>
                     </li>
                   ))}
                 </ul>
@@ -69,7 +67,7 @@ export default function Home() {
               ['الملفات', '٦ ملفات كحد أقصى'],
             ].map(([k, v]) => (
               <div key={k}>
-                <dt className="mono text-ink/40">{k}</dt>
+                <dt className="mono text-ink/58">{k}</dt>
                 <dd className="mt-1.5 text-[13.5px] leading-[1.7] text-ink/85">{v}</dd>
               </div>
             ))}
@@ -87,8 +85,8 @@ export default function Home() {
               fetchPriority="high"
             />
             <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-ink px-3 py-2">
-              <span className="mono text-ink/50">{images.hero.caption}</span>
-              <span className="mono text-ink/35" dir="ltr">UNSPLASH</span>
+              <span className="mono text-ink/62">{images.hero.caption}</span>
+              <span className="mono text-ink/50" dir="ltr">UNSPLASH</span>
             </figcaption>
           </figure>
         </div>
@@ -103,7 +101,7 @@ export default function Home() {
               <span className="text-[12.5px] tracking-wide text-paper/80">{t}</span>
             </span>
           ))}
-          <span className="mono ms-auto hidden text-paper/40 md:block" dir="ltr">PRACTICE INDEX</span>
+          <span className="mono ms-auto hidden text-paper/60 md:block" dir="ltr">PRACTICE INDEX</span>
         </div>
       </div>
 
@@ -160,7 +158,7 @@ export default function Home() {
               >
                 <div className="flex items-baseline justify-between">
                   <span className="giant !text-[clamp(1.8rem,3.2vw,2.8rem)]">{lat(s.n)}</span>
-                  <span className="mono text-ink/40">{s.meta}</span>
+                  <span className="mono text-ink/58">{s.meta}</span>
                 </div>
                 <h3 className="mt-6 font-display text-[17px] font-bold leading-snug">{s.t}</h3>
                 <p className="mt-2 text-[13.5px] leading-[1.95] text-ink/70">{s.d}</p>
@@ -185,14 +183,14 @@ export default function Home() {
                   loading="lazy"
                 />
                 <figcaption className="border-t-2 border-ink px-3 py-2">
-                  <span className="mono text-ink/45">{images.profile.caption}</span>
+                  <span className="mono text-ink/60">{images.profile.caption}</span>
                 </figcaption>
               </figure>
             </div>
             <div className="lg:col-span-8">
               <p className="mono text-accent">THE LAWYER / المحامي</p>
               <h2 className="d2 mt-3">فيصل الحربي</h2>
-              <p className="mt-1 text-[13.5px] text-ink/55">{principal.degree} — محكّم في منازعات الإنشاءات</p>
+              <p className="mt-1 text-[13.5px] text-ink/65">{principal.degree} — محكّم في منازعات الإنشاءات</p>
               <p className="lead mt-6 max-w-2xl">
                 أعمل على منازعات المشاريع منذ أكثر من عشر سنوات. أبدأ دائمًا بالسجلات: المراسلات، محاضر
                 الاجتماعات، أوامر التغيير، سجل الموقع. النزاع الإنشائي لا يُكسب بالخطابة، بل بترتيب ما حدث.
@@ -200,34 +198,34 @@ export default function Home() {
 
               <div className="mt-8 grid gap-8 border-t-2 border-ink pt-6 sm:grid-cols-3">
                 <div>
-                  <p className="mono mb-3 text-ink/40">التعليم</p>
+                  <p className="mono mb-3 text-ink/58">التعليم</p>
                   <ul className="space-y-2.5">
                     {principal.education.map((e) => (
                       <li key={e.t} className="text-[13px] leading-[1.7]">
                         <span className="block font-semibold">{e.t}</span>
-                        <span className="block text-ink/55">{e.d}</span>
+                        <span className="block text-ink/65">{e.d}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
                 <div>
-                  <p className="mono mb-3 text-ink/40">اللغات</p>
+                  <p className="mono mb-3 text-ink/58">اللغات</p>
                   <ul className="space-y-2.5">
                     {principal.languages.map((l) => (
                       <li key={l.t} className="text-[13px] leading-[1.7]">
                         <span className="block font-semibold">{l.t}</span>
-                        <span className="block text-ink/55">{l.d}</span>
+                        <span className="block text-ink/65">{l.d}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
                 <div>
-                  <p className="mono mb-3 text-ink/40">العضويات</p>
+                  <p className="mono mb-3 text-ink/58">العضويات</p>
                   <ul className="space-y-2.5">
                     {principal.memberships.map((m) => (
                       <li key={m.t} className="text-[13px] leading-[1.7]">
                         <span className="block font-semibold">{m.t}</span>
-                        <span className="block text-ink/55">{m.d}</span>
+                        <span className="block text-ink/65">{m.d}</span>
                       </li>
                     ))}
                   </ul>
@@ -286,12 +284,12 @@ export default function Home() {
                 <div>
                   <div className="flex items-center justify-between gap-3">
                     <span className="mono text-accent">{String(i + 1).padStart(2, '0')} / {x.topic}</span>
-                    <span className="mono text-ink/40 group-hover:text-paper/50">{x.minutes} دقائق</span>
+                    <span className="mono text-ink/58 group-hover:text-paper/64">{x.minutes} دقائق</span>
                   </div>
                   <h3 className="mt-4 font-display text-[19px] font-bold leading-[1.5]">{x.title}</h3>
                   <p className="mt-3 text-[13.5px] leading-[1.95] text-ink/65 group-hover:text-paper/70">{x.excerpt}</p>
                 </div>
-                <p className="mono mt-6 text-ink/45 group-hover:text-paper/60">{x.date}</p>
+                <p className="mono mt-6 text-ink/60 group-hover:text-paper/60">{x.date}</p>
               </Link>
             ))}
           </div>
@@ -303,7 +301,7 @@ export default function Home() {
         <div className="frame py-14 md:py-20">
           <div className="grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <p className="mono text-paper/45">START / ابدأ</p>
+              <p className="mono text-paper/62">START / ابدأ</p>
               <h2 className="d2 mt-4 max-w-xl text-paper">اكتب المسألة في سطرين.</h2>
               <p className="mt-4 max-w-xl text-[15px] leading-[2] text-paper/70">
                 أرد خلال {site.reply}، وأقول لك بصراحة إن كان تخصصي مناسبًا لمسألتك أو تحتاج غيري.
@@ -317,15 +315,15 @@ export default function Home() {
               </div>
               <dl className="mt-8 space-y-3 border-t border-paper/20 pt-5">
                 <div className="flex items-baseline justify-between gap-4">
-                  <dt className="mono text-paper/40">الهاتف</dt>
+                  <dt className="mono text-paper/60">الهاتف</dt>
                   <dd className="mono text-paper/80" dir="ltr">{site.phone}</dd>
                 </div>
                 <div className="flex items-baseline justify-between gap-4">
-                  <dt className="mono text-paper/40">البريد</dt>
+                  <dt className="mono text-paper/60">البريد</dt>
                   <dd className="mono text-paper/80" dir="ltr">{site.email}</dd>
                 </div>
                 <div className="flex items-baseline justify-between gap-4">
-                  <dt className="mono text-paper/40">العنوان</dt>
+                  <dt className="mono text-paper/60">العنوان</dt>
                   <dd className="text-[12.5px] text-paper/70">{site.address}</dd>
                 </div>
               </dl>

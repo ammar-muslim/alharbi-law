@@ -13,7 +13,7 @@ export default function RoleServices({ showCode = true }) {
   return (
     <div key={r.id}>
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t-2 border-ink pt-3 pb-1">
-        <p className="mono text-ink/45" dir="ltr">ORDERED FOR / {r.code}</p>
+        <p className="mono text-ink/60" dir="ltr">ORDERED FOR / {r.code}</p>
         <p className="tag-ar">{r.label}</p>
       </div>
       <div>
@@ -31,7 +31,7 @@ export default function RoleServices({ showCode = true }) {
               </span>
             </span>
             {showCode ? (
-              <span className="mono col-span-8 mt-4 text-ink/35 group-hover:text-paper/50 md:col-span-3 md:mt-2" dir="ltr">
+              <span className="mono col-span-8 mt-4 text-ink/50 group-hover:text-paper/64 md:col-span-3 md:mt-2" dir="ltr">
                 {s.code}
               </span>
             ) : null}

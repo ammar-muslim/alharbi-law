@@ -26,13 +26,13 @@ export default async function ArticlePage({ params }) {
       <article>
         <header className="border-b-2 border-ink">
           <div className="frame py-10 md:py-14">
-            <p className="mono text-ink/45">
+            <p className="mono text-ink/60">
               <Link href="/" className="ulink">الرئيسية</Link> / <Link href="/insights" className="ulink">مقالات</Link> / {x.topic}
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <span className="mono text-accent">{x.topic}</span>
-              <span className="mono text-ink/40">{x.date}</span>
-              <span className="mono text-ink/40">{x.minutes} دقائق قراءة</span>
+              <span className="mono text-ink/58">{x.date}</span>
+              <span className="mono text-ink/58">{x.minutes} دقائق قراءة</span>
             </div>
             <h1 className="d1 mt-5 max-w-4xl !text-[clamp(1.9rem,4.4vw,3.5rem)]">{x.title}</h1>
             <p className="lead mt-6 max-w-2xl">{x.lead}</p>
@@ -61,7 +61,7 @@ export default async function ArticlePage({ params }) {
               <div className="mt-12 border-2 border-ink p-6">
                 <p className="mono text-accent">THE AUTHOR / الكاتب</p>
                 <p className="mt-3 font-display text-[18px] font-extrabold">{principal.name}</p>
-                <p className="mt-1 text-[12.5px] text-ink/55">{principal.degree} — {principal.role}</p>
+                <p className="mt-1 text-[12.5px] text-ink/65">{principal.degree} — {principal.role}</p>
                 <p className="mt-3 max-w-xl text-[13.5px] leading-[1.95] text-ink/70">
                   يعمل على التحكيم ومنازعات الإنشاءات في الرياض. ما ورد في هذا المقال ملاحظة عملية،
                   ولا يُغني عن قراءة العقد والمستندات في مسألة محددة.
@@ -75,7 +75,7 @@ export default async function ArticlePage({ params }) {
 
             <aside className="lg:col-span-4">
               <div className="lg:sticky lg:top-24">
-                <p className="mono mb-3 text-ink/40">مقالات</p>
+                <p className="mono mb-3 text-ink/58">مقالات</p>
                 <nav className="border-t-2 border-ink" aria-label="المقالات">
                   {articles.map((a2) => (
                     <Link
@@ -98,7 +98,7 @@ export default async function ArticlePage({ params }) {
       <section className="border-t-2 border-ink">
         <div className="frame flex flex-col items-start justify-between gap-6 py-8 sm:flex-row sm:items-center">
           <div>
-            <p className="mono text-ink/40">المقال التالي</p>
+            <p className="mono text-ink/58">المقال التالي</p>
             <p className="d3 mt-2 max-w-xl">{next.title}</p>
           </div>
           <Link href={`/insights/${next.slug}`} className="btn">اقرأ ←</Link>

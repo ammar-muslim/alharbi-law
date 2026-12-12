@@ -26,9 +26,9 @@ export default function Header() {
     <>
       <div className="relative z-30 border-b border-ink/15">
         <div className="frame flex items-center justify-center gap-4 py-2 sm:justify-between">
-          <p className="mono hidden text-ink/55 sm:block" dir="ltr">{site.coords}</p>
-          <p className="mono hidden text-ink/55 sm:block">RIYADH — AL SAHAFAH</p>
-          <p className="mono text-[9.5px] text-ink/55 sm:text-[10.5px]">{site.hours}</p>
+          <p className="mono hidden text-ink/65 sm:block" dir="ltr">{site.coords}</p>
+          <p className="mono hidden text-ink/65 sm:block">RIYADH — AL SAHAFAH</p>
+          <p className="mono text-[9.5px] text-ink/65 sm:text-[10.5px]">{site.hours}</p>
         </div>
       </div>
 
@@ -95,7 +95,7 @@ export default function Header() {
                 className="flex items-baseline justify-between border-b border-paper/15 py-4 no-underline"
               >
                 <span className="font-display text-[26px] font-extrabold">{n.label}</span>
-                <span className="mono text-paper/45">{String(i + 1).padStart(2, '0')}</span>
+                <span className="mono text-paper/62">{String(i + 1).padStart(2, '0')}</span>
               </Link>
             ))}
           </nav>
@@ -106,7 +106,7 @@ export default function Header() {
             <a href={`mailto:${site.email}`} className="mono block py-2 text-paper/70 no-underline" dir="ltr">
               {site.email}
             </a>
-            <p className="mono mt-3 text-paper/50">{site.hours}</p>
+            <p className="mono mt-3 text-paper/64">{site.hours}</p>
             <Link href="/contact" className="btn btn-inverse mt-6 w-full">اكتب المسألة</Link>
           </div>
         </div>
