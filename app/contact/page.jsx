@@ -83,7 +83,7 @@ export default function ContactPage() {
               <ul className="space-y-2 text-[13.5px]">
                 <li className="flex items-baseline justify-between border-b border-ink/15 pb-2">
                   <span>الأحد – الخميس</span>
-                  <span className="mono">09:00 — 18:00</span>
+                  <span className="mono" dir="ltr">09:00 — 18:00</span>
                 </li>
                 <li className="flex items-baseline justify-between border-b border-ink/15 pb-2">
                   <span>الجمعة والسبت</span>
