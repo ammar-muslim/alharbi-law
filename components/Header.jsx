@@ -80,9 +80,9 @@ export default function Header() {
 
       {open && (
         <div id="mobile-nav" className="fixed inset-0 z-50 overflow-y-auto bg-ink text-paper lg:hidden">
-          <div className="frame flex h-[68px] items-center justify-between">
+          <div className="frame flex h-[68px] items-center justify-between gap-4">
             <Wordmark tone="paper" compact />
-            <button type="button" onClick={() => setOpen(false)} className="btn btn-ghost px-3 py-2 text-[12px]">
+            <button type="button" onClick={() => setOpen(false)} className="btn btn-ghost shrink-0 px-3 py-2 text-[12px]">
               إغلاق
             </button>
           </div>

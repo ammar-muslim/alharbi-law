@@ -19,11 +19,37 @@ export default function TeamPage() {
           <p className="mono text-ink/45">
             <Link href="/" className="ulink">الرئيسية</Link> / الفريق
           </p>
-          <h1 className="d1 mt-6 max-w-2xl">أربعة أشخاص، <span className="text-accent">وحدود واضحة</span>.</h1>
-          <p className="lead mt-6 max-w-2xl">
-            المكتب صغير عن قصد. من يعمل على ملفك معروف بالاسم، ومن يوقّع المذكرة معروف بالاسم، ومن
-            يراجع التحليل الفني معروف بالاسم.
-          </p>
+          <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-7">
+              <div className="flex items-center gap-2">
+                <span aria-hidden className="h-2 w-2 bg-accent" />
+                <p className="mono text-ink/55">THE TEAM / الفريق</p>
+              </div>
+              <h1 className="d1 mt-5 !text-[clamp(1.9rem,4.2vw,3.4rem)]">
+                أربعة أشخاص،
+                <br />
+                <span className="text-accent">وحدود واضحة.</span>
+              </h1>
+            </div>
+            <div className="lg:col-span-5 lg:pt-2">
+              <p className="lead max-w-md">
+                المكتب صغير عن قصد. من يعمل على ملفك معروف بالاسم، ومن يوقّع المذكرة معروف بالاسم،
+                ومن يراجع التحليل الفني معروف بالاسم.
+              </p>
+              <dl className="mt-7 grid grid-cols-3 gap-4 border-t-2 border-ink pt-4">
+                {[
+                  ['٠١', 'مؤسس'],
+                  ['٠٣', 'متعاونون'],
+                  ['٠٢', 'لغة عمل'],
+                ].map(([k, v]) => (
+                  <div key={v}>
+                    <dt className="mono text-accent" dir="ltr">{k}</dt>
+                    <dd className="mt-1 text-[12.5px] text-ink/70">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -46,9 +72,9 @@ export default function TeamPage() {
                 style={{ '--d': `${i * 60}ms` }}
               >
                 <span className="mono col-span-2 text-accent md:col-span-1">{String(i + 1).padStart(2, '0')}</span>
-                <div className="col-span-10 md:col-span-4">
+                <div className="col-span-10 flex flex-wrap items-baseline gap-x-3 md:col-span-4">
                   <p className="font-display text-[21px] font-extrabold leading-tight">{m.name}</p>
-                  <p className="mt-1 text-[13px] opacity-70">{m.role}</p>
+                  <p className="mono text-[10.5px] tracking-wide opacity-55">{m.role}</p>
                 </div>
                 <p className="col-span-12 text-[13px] leading-[1.8] opacity-75 md:col-span-3">{m.degree}</p>
                 <p className="col-span-8 text-[13px] leading-[1.8] opacity-60 md:col-span-2">{m.langs}</p>

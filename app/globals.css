@@ -38,6 +38,9 @@
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   img { max-width: 100%; height: auto; }
   .grid > *, .flex > * { min-width: 0; }
+  @media (max-width: 767px) {
+    body { padding-bottom: 78px; }
+  }
 }
 
 @layer components {
