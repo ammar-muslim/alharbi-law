@@ -2,7 +2,8 @@
 const nextConfig = {
   output: 'export',
   trailingSlash: true,
-  basePath: '/law-demo-boutique',
+  basePath: '/alharbi-law',
   images: { unoptimized: true },
+  reactStrictMode: true,
 };
 export default nextConfig;

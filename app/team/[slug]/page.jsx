@@ -1,55 +1,73 @@
 import Link from 'next/link';
-import { team, lawyer } from '../../../lib/data';
-import { site } from '../../../lib/site';
+import { notFound } from 'next/navigation';
+import { team, teamBySlug } from '../../../lib/team';
 
-export const dynamicParams = false;
-export function generateStaticParams() { return team.map((m) => ({ slug: m.slug })); }
-export async function generateMetadata({ params }) {
-  const { slug } = await params;
-  const m = team.find((x) => x.slug === slug);
-  return { title: m ? m.name : 'الفريق' };
+export function generateStaticParams() {
+  return team.map((t) => ({ slug: t.slug }));
 }
 
-export default async function Member({ params }) {
+export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const m = team.find((x) => x.slug === slug);
-  const isLead = m.slug === lawyer.slug;
+  const m = teamBySlug(slug);
+  if (!m) return { title: 'ملف غير موجود' };
+  return { title: m.name, description: m.focus };
+}
+
+export default async function MemberPage({ params }) {
+  const { slug } = await params;
+  const m = teamBySlug(slug);
+  if (!m) notFound();
+  const others = team.filter((t) => t.slug !== m.slug);
+
   return (
     <>
-      <section className="border-b border-forest/12">
-        <div className="wrap grid gap-10 py-14 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <div className="grid aspect-[4/5] place-items-center rounded-xs border border-forest/12 bg-white/50">
-              <span className="font-display text-5xl text-forest/40">{m.initials}</span>
+      <section className="border-b-2 border-ink">
+        <div className="frame py-10 md:py-14">
+          <p className="mono text-ink/45">
+            <Link href="/" className="ulink">الرئيسية</Link> / <Link href="/team" className="ulink">الفريق</Link> / {m.name}
+          </p>
+          <div className="mt-8 grid gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-8">
+              <h1 className="d1 !text-[clamp(2.1rem,5vw,3.8rem)]">{m.name}</h1>
+              <p className="mt-3 text-[15px] text-ink/60">{m.role}</p>
+              <p className="lead mt-6 max-w-2xl">{m.bio}</p>
             </div>
+            <aside className="lg:col-span-4">
+              <dl className="border-t-2 border-ink">
+                <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
+                  <dt className="mono text-ink/40">درجة الترافع</dt>
+                  <dd className="max-w-[60%] text-end text-[13px] leading-[1.7]">{m.degree}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
+                  <dt className="mono text-ink/40">اللغات</dt>
+                  <dd className="text-[13px]">{m.langs}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
+                  <dt className="mono text-ink/40">سنوات العمل</dt>
+                  <dd className="mono text-[13px]">{m.years}</dd>
+                </div>
+              </dl>
+              <p className="mono mt-4 text-ink/40">التخصص</p>
+              <p className="mt-2 text-[13.5px] leading-[1.9] text-ink/80">{m.focus}</p>
+            </aside>
           </div>
-          <div className="lg:col-span-8">
-            <div className="mb-5 flex items-center gap-2 text-[11.5px] text-sage">
-              <Link href="/team" className="hover:text-copper">الفريق</Link><span className="text-forest/40">/</span><span>{m.name}</span>
-            </div>
-            <h1 className="h1 mb-2">{m.name}</h1>
-            <p className="mb-6 text-[13.5px] text-copper">{m.role} · {m.focus}</p>
-            {isLead ? (
-              <>
-                <p className="p max-w-2xl mb-4">{lawyer.bio}</p>
-                <p className="p max-w-2xl">{lawyer.bio2}</p>
-                <div className="mt-8 grid gap-px bg-forest/12 sm:grid-cols-3">
-                  <div className="bg-sand p-4"><p className="kicker mb-1.5">درجة الترافع</p><p className="text-[13px]">{lawyer.degree}</p></div>
-                  <div className="bg-sand p-4"><p className="kicker mb-1.5">اللغات</p><p className="text-[13px]">{lawyer.langs}</p></div>
-                  <div className="bg-sand p-4"><p className="kicker mb-1.5">الموقع</p><p className="text-[13px]">{site.city}</p></div>
-                </div>
-              </>
-            ) : (
-              <>
-                <p className="p max-w-2xl mb-4">{m.note}</p>
-                <div className="mt-6 grid gap-px bg-forest/12 sm:grid-cols-2">
-                  <div className="bg-sand p-4"><p className="kicker mb-1.5">الصفة</p><p className="text-[13px]">{m.role}</p></div>
-                  <div className="bg-sand p-4"><p className="kicker mb-1.5">درجة الترافع</p><p className="text-[13px]">{m.degree}</p></div>
-                </div>
-                <p className="small mt-4">يعمل على الملفات تحت مسؤولية المكتب وبإشراف المحامي المسؤول.</p>
-              </>
-            )}
-            <Link href="/contact" className="btn-solid mt-8">تواصل بشأن ملف</Link>
+        </div>
+      </section>
+
+      <section className="py-12">
+        <div className="frame">
+          <p className="mono text-ink/40">بقية الفريق</p>
+          <div className="mt-4 grid border-t-2 border-ink sm:grid-cols-3">
+            {others.map((o) => (
+              <Link
+                key={o.slug}
+                href={`/team/${o.slug}`}
+                className="group border-b border-ink/20 py-5 no-underline transition-none hover:bg-ink hover:text-paper sm:px-5"
+              >
+                <p className="font-display text-[18px] font-bold">{o.name}</p>
+                <p className="mt-1 text-[12.5px] opacity-65">{o.role}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

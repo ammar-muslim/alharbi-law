@@ -1,30 +1,63 @@
 import Link from 'next/link';
-import { services } from '../../lib/data';
+import SectionHead from '../../components/SectionHead';
+import RoleServices from '../../components/RoleServices';
+import { services } from '../../lib/services';
+import { site } from '../../lib/site';
 
-export const metadata = { title: 'الخدمات' };
+export const metadata = {
+  title: 'الخدمات',
+  description:
+    'أربع خدمات في نزاعات الإنشاءات: التحكيم، مطالبات التأخير وتمديد المدة، صياغة ومراجعة العقود، والغرامات والشرط الجزائي.',
+};
 
-export default function Services() {
+export default function ServicesPage() {
   return (
     <>
-      <section className="border-b border-forest/12">
-        <div className="wrap py-14">
-          <p className="kicker mb-4">الخدمات</p>
-          <h1 className="h1 max-w-2xl mb-5">أربع خدمات، كل واحدة بنطاق مكتوب.</h1>
-          <p className="p max-w-xl">لا أقدم «استشارات قانونية عامة». أقدم ما أعرفه جيدًا، وأحيل الباقي.</p>
+      <section className="border-b-2 border-ink">
+        <div className="frame py-10 md:py-16">
+          <p className="mono text-ink/45">
+            <Link href="/" className="ulink">الرئيسية</Link> / الخدمات
+          </p>
+          <h1 className="d1 mt-6 max-w-3xl">
+            أربع مسائل، <span className="text-accent">وأربع طرق</span> للعمل عليها.
+          </h1>
+          <p className="lead mt-6 max-w-2xl">
+            لا أقدّم استشارات عامة. كل خدمة هنا لها ملف واضح: ما نفعله، وكيف نبدأ، والأسئلة التي
+            تسبق أي عمل. والترتيب يتغيّر بحسب موقعك في المشروع.
+          </p>
         </div>
       </section>
-      <div className="wrap py-14">
-        <div className="grid gap-px bg-forest/12 md:grid-cols-2">
-          {services.map((s) => (
-            <Link key={s.slug} href={`/services/${s.slug}`} className="group bg-sand p-7 hover:bg-white/60">
-              <p className="kicker mb-3">{s.short}</p>
-              <h2 className="mb-2 font-display text-[18px] leading-snug group-hover:text-copper">{s.title}</h2>
-              <p className="text-[13px] leading-[1.95] text-forest/70">{s.excerpt}</p>
-              <span className="mt-5 inline-block text-[12px] text-copper">التفاصيل ←</span>
-            </Link>
-          ))}
+
+      <section className="py-12 md:py-16">
+        <div className="frame">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-8">
+              <RoleServices />
+            </div>
+            <aside className="lg:col-span-4">
+              <div className="border-2 border-ink p-6">
+                <p className="mono text-accent">NOT SURE / لا تعرف؟</p>
+                <p className="mt-3 text-[14px] leading-[1.95] text-ink/75">
+                  كثير من الملفات تبدأ بسؤال واحد: هل هذه مسألة تحكيم أم مطالبة أم عقد؟ المكالمة
+                  الأولى، عشرون دقيقة، تحدد ذلك قبل أن تدفع أي أتعاب.
+                </p>
+                <Link href="/contact" className="btn btn-solid mt-5 w-full">احجز مكالمة أولى</Link>
+                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-4 block text-center text-ink/55" dir="ltr">
+                  {site.phone}
+                </a>
+              </div>
+              <div className="mt-6 border-t-2 border-ink pt-4">
+                <p className="mono mb-3 text-ink/40">ملفات مرتبطة</p>
+                <ul className="space-y-2">
+                  <li><Link href="/insights/arbitration-clause" className="ulink text-[13px] text-ink/75">شرط التحكيم الذي لا يُنفَّذ</Link></li>
+                  <li><Link href="/insights/delay-analysis" className="ulink text-[13px] text-ink/75">تحليل التأخير والسجلات</Link></li>
+                  <li><Link href="/insights/penalty-clause" className="ulink text-[13px] text-ink/75">الشرط الجزائي وغرامات التأخير</Link></li>
+                </ul>
+              </div>
+            </aside>
+          </div>
         </div>
-      </div>
+      </section>
     </>
   );
 }

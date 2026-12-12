@@ -1,15 +1,20 @@
 import Link from 'next/link';
 
+export const metadata = { title: 'صفحة غير موجودة' };
+
 export default function NotFound() {
   return (
-    <section className="wrap flex min-h-[55vh] flex-col justify-center py-20">
-      <p className="kicker mb-4">خطأ ٤٠٤</p>
-      <h1 className="h1 mb-4">هذه الصفحة غير موجودة.</h1>
-      <p className="p max-w-lg mb-7">قد يكون الرابط قديمًا. يمكنك العودة للرئيسية أو مراجعة الخدمات.</p>
-      <div className="flex flex-wrap gap-3">
-        <Link href="/" className="btn-solid">الرئيسية</Link>
-        <Link href="/services" className="btn-line">الخدمات</Link>
-        <a href="https://wa.me/966550000000" className="btn-wa">واتساب</a>
+    <section className="border-b-2 border-ink">
+      <div className="frame py-20 md:py-28">
+        <p className="mono text-accent">404 / NOT FOUND</p>
+        <h1 className="d1 mt-6 max-w-2xl">هذه الصفحة غير موجودة.</h1>
+        <p className="lead mt-5 max-w-xl">
+          ربما تغيّر الرابط أو حُذفت الصفحة. من هنا يمكنك العودة إلى الخدمات أو كتابة المسألة.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/" className="btn btn-solid">الرئيسية</Link>
+          <Link href="/services" className="btn">الخدمات</Link>
+        </div>
       </div>
     </section>
   );

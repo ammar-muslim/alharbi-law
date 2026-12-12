@@ -1,145 +1,335 @@
 import Link from 'next/link';
-import { BASE, site } from '../lib/site';
-import { lawyer, services, process, faqs, articles } from '../lib/data';
+import SectionHead from '../components/SectionHead';
+import RoleSwitch from '../components/RoleSwitch';
+import RoleServices from '../components/RoleServices';
+import RoleFaq from '../components/RoleFaq';
+import { site, a, lat } from '../lib/site';
+import { roles } from '../lib/roles';
+import { process, principal } from '../lib/team';
+import { articles } from '../lib/articles';
+import { images } from '../lib/images';
+
+const ticker = ['تحكيم إنشائي', 'مطالبات تأخير', 'تمديد مدة', 'عقود مقاولات', 'غرامات تأخير', 'تحليل مسار حرج'];
 
 export default function Home() {
   return (
     <>
-      <section className="border-b border-forest/12">
-        <div className="wrap grid items-center gap-10 py-14 lg:grid-cols-12 lg:py-20">
-          <div className="lg:col-span-6">
-            <p className="kicker mb-5">مكتب فردي · الرياض</p>
-            <h1 className="h1 mb-5">
-              نزاع واحد،<br />يُدار بيد واحدة.
-            </h1>
-            <p className="p max-w-lg">
-              أعمل مع المقاولين والمالكين والاستشاريين في نزاعات المشاريع: تحكيم، مطالبات تأخير،
-              وعقود تُراجع قبل أن تُوقَّع. ملفات محدودة في الوقت نفسه.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href={site.whatsapp} className="btn-wa">تواصل على واتساب</a>
-              <Link href="/services" className="btn-line">الخدمات</Link>
+      {/* ---------- hero ---------- */}
+      <section className="border-b-2 border-ink">
+        <div className="frame pt-8 md:pt-12">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-ink/15 pb-3">
+            <p className="mono text-ink/50">مكتب فردي متخصص — الرياض</p>
+            <p className="mono text-ink/50" dir="ltr">EST. 2014 / 24.7736°N 46.6423°E</p>
+          </div>
+
+          <div className="grid gap-10 pt-8 md:pt-12 lg:grid-cols-12 lg:gap-8">
+            <div className="lg:col-span-7">
+              <div className="mb-6 flex items-center gap-2" data-reveal>
+                <span aria-hidden className="h-2 w-2 bg-accent" />
+                <p className="mono text-ink/55">ARBITRATION / CONSTRUCTION DISPUTES</p>
+              </div>
+              <h1 className="d1" data-reveal>
+                النزاع يُقرأ
+                <br />
+                كسجل، لا
+                <br />
+                <span className="text-accent">كخطابة.</span>
+              </h1>
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 border-t border-forest/12 pt-6">
-              {lawyer.stats.map((s) => (
-                <div key={s.v}>
-                  <span className="num font-display text-xl text-copper">{s.k}</span>
-                  <span className="ms-2 text-[12px] text-sage">{s.v}</span>
-                </div>
-              ))}
+            <div className="lg:col-span-5 lg:pt-2">
+              <p className="lead max-w-md" data-reveal style={{ '--d': '120ms' }}>
+                مكتب فردي في الرياض يعمل مع المقاولين والمالكين والاستشاريين في نزاعات المشاريع:
+                التحكيم، ومطالبات التأخير، وعقود تُراجع قبل أن تُوقَّع.
+              </p>
+              <div className="mt-7 flex flex-wrap gap-3" data-reveal style={{ '--d': '200ms' }}>
+                <a href={site.whatsapp} className="btn btn-accent" rel="noopener">
+                  واتساب
+                </a>
+                <Link href="/contact" className="btn">اكتب المسألة</Link>
+              </div>
+              <div className="mt-10 hidden lg:block" data-reveal style={{ '--d': '260ms' }}>
+                <p className="mono text-ink/40">لمن أعمل</p>
+                <ul className="mt-3 border-t border-ink/20">
+                  {roles.map((r) => (
+                    <li key={r.id} className="flex items-baseline justify-between gap-4 border-b border-ink/15 py-2">
+                      <span className="text-[13px] text-ink/80">{r.full}</span>
+                      <span className="mono text-ink/30" dir="ltr">{r.code}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
-          <div className="lg:col-span-6">
-            <div className="relative">
-              <img src={`${BASE}/images/hero.jpg`} alt="مدخل المكتب" className="aspect-[4/3] w-full rounded-xs object-cover" />
-              <div className="absolute bottom-4 start-4 rounded-xs bg-sand/95 px-4 py-3">
-                <p className="font-display text-[13px]">{lawyer.name}</p>
-                <p className="text-[10.5px] tracking-[0.14em] text-sage">{lawyer.role} · {lawyer.degree}</p>
+
+          <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-5 border-t-2 border-ink pt-5 sm:grid-cols-4 md:mt-14" data-reveal>
+            {[
+              ['التخصص', 'تحكيم ومنازعات إنشاءات'],
+              ['الموقع', 'الرياض — حي الصحافة'],
+              ['ساعات العمل', 'الأحد – الخميس ٩:٠٠ – ١٨:٠٠'],
+              ['الملفات', '٦ ملفات كحد أقصى'],
+            ].map(([k, v]) => (
+              <div key={k}>
+                <dt className="mono text-ink/40">{k}</dt>
+                <dd className="mt-1.5 text-[13.5px] leading-[1.7] text-ink/85">{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        <div className="frame mt-10 md:mt-14">
+          <figure className="border-2 border-ink" data-reveal>
+            <img
+              src={a(images.hero.file)}
+              alt={images.hero.alt}
+              width={images.hero.w}
+              height={images.hero.h}
+              className="aspect-[16/9] w-full object-cover md:aspect-[21/8]"
+              fetchPriority="high"
+            />
+            <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-ink px-3 py-2">
+              <span className="mono text-ink/50">{images.hero.caption}</span>
+              <span className="mono text-ink/35" dir="ltr">UNSPLASH</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      {/* ---------- ticker ---------- */}
+      <div className="relative z-10 border-b-2 border-ink bg-ink py-3 text-paper">
+        <div className="frame flex flex-wrap items-center gap-x-5 gap-y-1.5">
+          {ticker.map((t, i) => (
+            <span key={t} className="flex items-center gap-5">
+              {i > 0 ? <span className="mono text-paper/35">/</span> : null}
+              <span className="text-[12.5px] tracking-wide text-paper/80">{t}</span>
+            </span>
+          ))}
+          <span className="mono ms-auto hidden text-paper/40 md:block" dir="ltr">PRACTICE INDEX</span>
+        </div>
+      </div>
+
+      {/* ---------- role switcher ---------- */}
+      <section className="py-16 md:py-24">
+        <div className="frame">
+          <SectionHead
+            num="٠١"
+            label="YOUR POSITION / حالتك"
+            title="اختر حالتك، وسيتغيّر ما تقرأه."
+            note="الموقع لا يعرض المكتب بطريقة واحدة. اختر موقعك في المشروع، وسيعيد ترتيب الخدمات ويكتب لك ما يخصّك فعلًا — لا وصفًا عامًا لكل الزوار."
+          />
+          <div className="mt-10 md:mt-12" data-reveal>
+            <RoleSwitch />
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- services ---------- */}
+      <section className="border-t-2 border-ink py-16 md:py-24">
+        <div className="frame">
+          <SectionHead
+            num="٠٢"
+            label="PRACTICE / الخدمات"
+            title="أربع خدمات، بلا قائمة طويلة."
+            note="لا أقدّم كل شيء. هذه هي المسائل التي أعمل عليها، وكل واحدة لها صفحة تشرح ما نفعله وكيف نبدأ والأسئلة التي تسبقها."
+            href="/services"
+            hrefLabel="كل الخدمات"
+          />
+          <div className="mt-10 md:mt-12" data-reveal>
+            <RoleServices />
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- process ---------- */}
+      <section className="border-t-2 border-ink py-16 md:py-24">
+        <div className="frame">
+          <SectionHead
+            num="٠٣"
+            label="PROCESS / المسار"
+            title="أربع خطوات، معلنة من البداية."
+            note="لا يوجد ملف يبدأ بلا مسار مكتوب. تعرف قبل أن تدفع أتعابًا: ما الذي سيحدث، ومتى، وما الذي سيصلك في كل مرحلة."
+          />
+          <div className="mt-10 grid border-t-2 border-ink md:mt-12 md:grid-cols-4">
+            {process.map((s, i) => (
+              <div
+                key={s.n}
+                className={`border-b border-ink/20 py-7 md:border-b-0 md:py-8 md:pe-6 ${
+                  i > 0 ? 'md:border-s md:border-ink/20 md:ps-6' : ''
+                }`}
+                data-reveal
+                style={{ '--d': `${i * 70}ms` }}
+              >
+                <div className="flex items-baseline justify-between">
+                  <span className="giant !text-[clamp(1.8rem,3.2vw,2.8rem)]">{lat(s.n)}</span>
+                  <span className="mono text-ink/40">{s.meta}</span>
+                </div>
+                <h3 className="mt-6 font-display text-[17px] font-bold leading-snug">{s.t}</h3>
+                <p className="mt-2 text-[13.5px] leading-[1.95] text-ink/70">{s.d}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- profile ---------- */}
+      <section className="border-t-2 border-ink py-16 md:py-24">
+        <div className="frame">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-4" data-reveal>
+              <figure className="border-2 border-ink">
+                <img
+                  src={a(images.profile.file)}
+                  alt={images.profile.alt}
+                  width={images.profile.w}
+                  height={images.profile.h}
+                  className="aspect-[4/5] w-full object-cover"
+                  loading="lazy"
+                />
+                <figcaption className="border-t-2 border-ink px-3 py-2">
+                  <span className="mono text-ink/45">{images.profile.caption}</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div className="lg:col-span-8">
+              <p className="mono text-accent">THE LAWYER / المحامي</p>
+              <h2 className="d2 mt-3">فيصل الحربي</h2>
+              <p className="mt-1 text-[13.5px] text-ink/55">{principal.degree} — محكّم في منازعات الإنشاءات</p>
+              <p className="lead mt-6 max-w-2xl">
+                أعمل على منازعات المشاريع منذ أكثر من عشر سنوات. أبدأ دائمًا بالسجلات: المراسلات، محاضر
+                الاجتماعات، أوامر التغيير، سجل الموقع. النزاع الإنشائي لا يُكسب بالخطابة، بل بترتيب ما حدث.
+              </p>
+
+              <div className="mt-8 grid gap-8 border-t-2 border-ink pt-6 sm:grid-cols-3">
+                <div>
+                  <p className="mono mb-3 text-ink/40">التعليم</p>
+                  <ul className="space-y-2.5">
+                    {principal.education.map((e) => (
+                      <li key={e.t} className="text-[13px] leading-[1.7]">
+                        <span className="block font-semibold">{e.t}</span>
+                        <span className="block text-ink/55">{e.d}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="mono mb-3 text-ink/40">اللغات</p>
+                  <ul className="space-y-2.5">
+                    {principal.languages.map((l) => (
+                      <li key={l.t} className="text-[13px] leading-[1.7]">
+                        <span className="block font-semibold">{l.t}</span>
+                        <span className="block text-ink/55">{l.d}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="mono mb-3 text-ink/40">العضويات</p>
+                  <ul className="space-y-2.5">
+                    {principal.memberships.map((m) => (
+                      <li key={m.t} className="text-[13px] leading-[1.7]">
+                        <span className="block font-semibold">{m.t}</span>
+                        <span className="block text-ink/55">{m.d}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link href="/about" className="btn">السيرة كاملة</Link>
+                <Link href="/team" className="btn">الفريق والمتعاونون</Link>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="wrap py-14">
-        <div className="grid gap-8 md:grid-cols-3">
-          {[
-            { t: 'المقاول', d: 'مطالبات مستحقات، أوامر تغيير، وتأخير في التسليم.' },
-            { t: 'المالك', d: 'غرامات تأخير، عيوب تنفيذ، وحماية الجدول الزمني.' },
-            { t: 'الاستشاري', d: 'مسؤولية مهنية، نطاق خدمات، وخلاف مع المقاول.' },
-          ].map((x) => (
-            <div key={x.t} className="border-t-2 border-copper/70 pt-4">
-              <h2 className="mb-1.5 font-display text-[16px]">{x.t}</h2>
-              <p className="small">{x.d}</p>
-            </div>
-          ))}
+      {/* ---------- faq ---------- */}
+      <section className="border-t-2 border-ink py-16 md:py-24">
+        <div className="frame grid gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-4">
+            <SectionHead
+              num="٠٤"
+              label="QUESTIONS / أسئلة"
+              title="قبل أن تبدأ."
+              note="أكثر ما يُسأل في أول مكالمة، مكتوبًا بإجابات كاملة لا بأسطر قصيرة."
+              compact
+            />
+            <Link href="/faq" className="btn mt-7">كل الأسئلة العشرة</Link>
+          </div>
+          <div className="lg:col-span-8" data-reveal>
+            <RoleFaq limit={4} />
+          </div>
         </div>
       </section>
 
-      <section className="border-y border-forest/12 bg-white/40">
-        <div className="wrap py-16">
-          <div className="mb-8 flex items-end justify-between gap-4">
-            <div>
-              <p className="kicker mb-3">الخدمات</p>
-              <h2 className="h2">أربع خدمات، بلا قائمة طويلة.</h2>
-            </div>
-            <Link href="/services" className="text-[12.5px] text-copper hover:underline">كل الخدمات ←</Link>
-          </div>
-          <div className="divide-y divide-forest/12 border-y border-forest/12">
-            {services.map((s, i) => (
-              <Link key={s.slug} href={`/services/${s.slug}`} className="group flex items-start gap-5 py-6">
-                <span className="num mt-1 text-[11px] text-copper">{String(i + 1).padStart(2, '0')}</span>
-                <div className="flex-1">
-                  <h3 className="font-display text-[17px] group-hover:text-copper">{s.title}</h3>
-                  <p className="mt-1.5 max-w-2xl text-[13px] leading-[1.95] text-forest/70">{s.excerpt}</p>
+      {/* ---------- articles ---------- */}
+      <section className="border-t-2 border-ink py-16 md:py-24">
+        <div className="frame">
+          <SectionHead
+            num="٠٥"
+            label="NOTES / مقالات"
+            title="ما أكتبه بعد الملفات."
+            href="/insights"
+            hrefLabel="كل المقالات"
+          />
+          <div className="mt-10 grid gap-0 border-t-2 border-ink md:mt-12 md:grid-cols-3">
+            {articles.map((x, i) => (
+              <Link
+                key={x.slug}
+                href={`/insights/${x.slug}`}
+                className={`group flex flex-col justify-between border-b border-ink/20 py-6 no-underline transition-none hover:bg-ink hover:text-paper md:border-b-0 md:py-8 md:pe-6 ${
+                  i > 0 ? 'md:border-s md:border-ink/20 md:ps-6' : ''
+                }`}
+                data-reveal
+                style={{ '--d': `${i * 70}ms` }}
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="mono text-accent">{String(i + 1).padStart(2, '0')} / {x.topic}</span>
+                    <span className="mono text-ink/40 group-hover:text-paper/50">{x.minutes} دقائق</span>
+                  </div>
+                  <h3 className="mt-4 font-display text-[19px] font-bold leading-[1.5]">{x.title}</h3>
+                  <p className="mt-3 text-[13.5px] leading-[1.95] text-ink/65 group-hover:text-paper/70">{x.excerpt}</p>
                 </div>
-                <span className="mt-1 text-copper opacity-0 transition group-hover:opacity-100" aria-hidden>←</span>
+                <p className="mono mt-6 text-ink/45 group-hover:text-paper/60">{x.date}</p>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="wrap py-16">
-        <p className="kicker mb-3">كيف نعمل</p>
-        <h2 className="h2 mb-10 max-w-xl">أربع خطوات، معلنة من البداية.</h2>
-        <div className="grid gap-px bg-forest/12 md:grid-cols-4">
-          {process.map((s) => (
-            <div key={s.n} className="bg-sand p-6">
-              <span className="num font-display text-2xl text-copper/80">{s.n}</span>
-              <h3 className="mt-3 mb-2 font-display text-[15px] leading-snug">{s.t}</h3>
-              <p className="text-[12.5px] leading-[1.95] text-forest/70">{s.d}</p>
+      {/* ---------- cta ---------- */}
+      <section className="border-t-2 border-ink bg-ink text-paper">
+        <div className="frame py-14 md:py-20">
+          <div className="grid gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <p className="mono text-paper/45">START / ابدأ</p>
+              <h2 className="d2 mt-4 max-w-xl text-paper">اكتب المسألة في سطرين.</h2>
+              <p className="mt-4 max-w-xl text-[15px] leading-[2] text-paper/70">
+                أرد خلال {site.reply}، وأقول لك بصراحة إن كان تخصصي مناسبًا لمسألتك أو تحتاج غيري.
+                المكالمة الأولى بلا مقابل، ولا تحتاج ترتيب أي مستند قبلها.
+              </p>
             </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="border-y border-forest/12 bg-white/40">
-        <div className="wrap grid gap-10 py-16 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <p className="kicker mb-3">أسئلة</p>
-            <h2 className="h2 mb-4">قبل أن تبدأ.</h2>
-            <p className="small">أكثر ما يُسأل في أول مكالمة. لو سؤالك غير موجود، اكتبه على واتساب.</p>
-            <Link href="/faq" className="mt-5 inline-block text-[12.5px] text-copper hover:underline">كل الأسئلة ←</Link>
-          </div>
-          <div className="lg:col-span-8">
-            <div className="divide-y divide-forest/12 border-y border-forest/12">
-              {faqs.slice(0, 4).map((f) => (
-                <div key={f.q} className="py-5">
-                  <p className="font-display text-[15px] leading-[1.7]">{f.q}</p>
-                  <p className="mt-2 text-[13px] leading-[2] text-forest/70">{f.a}</p>
+            <div className="lg:col-span-5 lg:pt-12">
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <Link href="/contact" className="btn btn-inverse flex-1">اكتب المسألة</Link>
+                <a href={site.whatsapp} className="btn btn-ghost flex-1" rel="noopener">واتساب</a>
+              </div>
+              <dl className="mt-8 space-y-3 border-t border-paper/20 pt-5">
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="mono text-paper/40">الهاتف</dt>
+                  <dd className="mono text-paper/80" dir="ltr">{site.phone}</dd>
                 </div>
-              ))}
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="mono text-paper/40">البريد</dt>
+                  <dd className="mono text-paper/80" dir="ltr">{site.email}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="mono text-paper/40">العنوان</dt>
+                  <dd className="text-[12.5px] text-paper/70">{site.address}</dd>
+                </div>
+              </dl>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="wrap py-16">
-        <div className="mb-8 flex items-end justify-between gap-4">
-          <h2 className="h2">مقالات</h2>
-          <Link href="/insights" className="text-[12.5px] text-copper hover:underline">كل المقالات ←</Link>
-        </div>
-        <div className="grid gap-8 md:grid-cols-3">
-          {articles.map((x) => (
-            <Link key={x.slug} href={`/insights/${x.slug}`} className="group border-t border-forest/20 pt-4">
-              <p className="mb-2 text-[11px] text-sage">{x.date} · {x.minutes} دقائق</p>
-              <h3 className="font-display text-[16px] leading-[1.7] group-hover:text-copper">{x.title}</h3>
-              <p className="mt-2 text-[12.5px] leading-[1.95] text-forest/70">{x.excerpt}</p>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="wrap pb-6">
-        <div className="rounded-xs bg-forest px-7 py-10 text-sand sm:px-10">
-          <h2 className="h2 mb-3 text-sand">اكتب المسألة في سطرين.</h2>
-          <p className="mb-7 max-w-xl text-[13.5px] leading-[2] text-sand/70">
-            أرد خلال ٢٤ ساعة عمل، وأقول لك بصراحة إن كان تخصصي مناسبًا لمسألتك أو تحتاج غيري.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <a href={site.whatsapp} className="btn-wa">واتساب</a>
-            <Link href="/contact" className="btn border border-sand/30 text-sand hover:bg-sand hover:text-forest">نموذج التواصل</Link>
           </div>
         </div>
       </section>

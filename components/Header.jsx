@@ -1,51 +1,116 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { site } from '../lib/site';
-
-const nav = [
-  { href: '/', label: 'الرئيسية' },
-  { href: '/about', label: 'المحامي' },
-  { href: '/services', label: 'الخدمات' },
-  { href: '/insights', label: 'مقالات' },
-  { href: '/faq', label: 'أسئلة' },
-  { href: '/contact', label: 'تواصل' },
-];
+import { usePathname } from 'next/navigation';
+import { nav, site } from '../lib/site';
+import { Wordmark } from './Logo';
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+
+  useEffect(() => { setOpen(false); }, [pathname]);
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [open]);
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  const isActive = (href) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
+
   return (
-    <header className="sticky top-0 z-40 border-b border-forest/12 bg-sand/95 backdrop-blur">
-      <div className="wrap flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-3">
-          <span className="grid h-9 w-9 place-items-center rounded-full border border-copper/60">
-            <span className="font-display text-[11px] text-copper">ف.ح</span>
-          </span>
-          <span className="leading-[1.6]">
-            <span className="block font-display text-[15px]">{site.full}</span>
-            <span className="block text-[10px] text-sage">{site.line}</span>
-          </span>
-        </Link>
-        <nav className="hidden items-center gap-6 md:flex">
-          {nav.map((n) => <Link key={n.href} href={n.href} className="navlink">{n.label}</Link>)}
-        </nav>
-        <div className="hidden items-center gap-2 md:flex">
-          <a href={site.whatsapp} className="btn-wa px-4 py-2 text-[12px]">واتساب</a>
+    <>
+      <div className="relative z-30 border-b border-ink/15">
+        <div className="frame flex items-center justify-between gap-4 py-2">
+          <p className="mono hidden text-ink/55 sm:block" dir="ltr">{site.coords}</p>
+          <p className="mono text-ink/55">RIYADH — AL SAHAFAH</p>
+          <p className="mono text-ink/55">{site.hours}</p>
         </div>
-        <button onClick={() => setOpen(!open)} aria-label="القائمة" className="grid h-9 w-9 place-items-center border border-forest/20 md:hidden">
-          <span className="space-y-1.5"><span className="block h-px w-4 bg-forest" /><span className="block h-px w-4 bg-forest" /><span className="block h-px w-4 bg-forest" /></span>
-        </button>
       </div>
-      {open && (
-        <div className="border-t border-forest/12 md:hidden">
-          <div className="wrap flex flex-col py-2">
+
+      <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
+        <div className="frame flex h-[68px] items-center justify-between gap-6 md:h-[76px]">
+          <Link href="/" className="group flex items-center no-underline" aria-label={site.full}>
+            <Wordmark />
+          </Link>
+
+          <nav className="hidden items-center gap-6 lg:flex" aria-label="القائمة الرئيسية">
             {nav.map((n) => (
-              <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-forest/5 py-3 text-[13.5px]">{n.label}</Link>
+              <Link
+                key={n.href}
+                href={n.href}
+                className={`text-[13.5px] no-underline transition-none hover:text-accent ${
+                  isActive(n.href) ? 'text-accent' : 'text-ink/80'
+                }`}
+              >
+                {n.label}
+              </Link>
             ))}
-            <a href={site.whatsapp} className="btn-wa mt-4 mb-4">تواصل على واتساب</a>
+          </nav>
+
+          <div className="hidden items-center gap-4 lg:flex">
+            <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono text-ink/70 no-underline hover:text-accent" dir="ltr">
+              {site.phone}
+            </a>
+            <Link href="/contact" className="btn btn-solid px-4 py-2.5 text-[12.5px]">
+              اكتب المسألة
+            </Link>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            className="flex h-10 items-center gap-2 border-2 border-ink px-3 lg:hidden"
+          >
+            <span className="mono text-[9.5px] text-ink">{open ? 'إغلاق' : 'القائمة'}</span>
+            <span className="flex w-4 flex-col gap-[3px]">
+              <span className={`h-[2px] w-full bg-ink transition-transform ${open ? 'translate-y-[5px] rotate-45' : ''}`} />
+              <span className={`h-[2px] w-full bg-ink ${open ? 'opacity-0' : ''}`} />
+              <span className={`h-[2px] w-full bg-ink transition-transform ${open ? '-translate-y-[5px] -rotate-45' : ''}`} />
+            </span>
+          </button>
+        </div>
+      </header>
+
+      {open && (
+        <div id="mobile-nav" className="fixed inset-0 z-50 overflow-y-auto bg-ink text-paper lg:hidden">
+          <div className="frame flex h-[68px] items-center justify-between">
+            <Wordmark tone="paper" compact />
+            <button type="button" onClick={() => setOpen(false)} className="btn btn-ghost px-3 py-2 text-[12px]">
+              إغلاق
+            </button>
+          </div>
+          <div className="ruler ruler-paper frame" />
+          <nav className="frame py-6" aria-label="قائمة الجوال">
+            {nav.map((n, i) => (
+              <Link
+                key={n.href}
+                href={n.href}
+                className="flex items-baseline justify-between border-b border-paper/15 py-4 no-underline"
+              >
+                <span className="font-display text-[26px] font-extrabold">{n.label}</span>
+                <span className="mono text-paper/45">{String(i + 1).padStart(2, '0')}</span>
+              </Link>
+            ))}
+          </nav>
+          <div className="frame pb-14">
+            <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono block py-2 text-paper/70 no-underline" dir="ltr">
+              {site.phone}
+            </a>
+            <a href={`mailto:${site.email}`} className="mono block py-2 text-paper/70 no-underline" dir="ltr">
+              {site.email}
+            </a>
+            <p className="mono mt-3 text-paper/50">{site.hours}</p>
+            <Link href="/contact" className="btn btn-inverse mt-6 w-full">اكتب المسألة</Link>
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }
