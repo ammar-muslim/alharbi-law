@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function TeamPage() {
   const all = [
-    { ...principal, slug: 'faisal-alharbi', role: 'المؤسس — محامٍ ومحكّم', langs: 'العربية، الإنجليزية', href: '/about' },
+    { ...principal, slug: 'badr-alharbi', role: 'المؤسس — محامٍ ومحكّم', langs: 'العربية، الإنجليزية', href: '/about' },
     ...team.map((t) => ({ ...t, href: `/team/${t.slug}` })),
   ];
 

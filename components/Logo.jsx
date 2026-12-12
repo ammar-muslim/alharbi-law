@@ -2,7 +2,7 @@ export function Mark({ className = 'h-10 w-10', tone = 'ink' }) {
   const bg = tone === 'paper' ? '#FAFAF7' : '#111110';
   const slot = tone === 'paper' ? '#111110' : '#FAFAF7';
   return (
-    <svg viewBox="0 0 40 40" className={className} role="img" aria-label="شعار مكتب فيصل الحربي">
+    <svg viewBox="0 0 40 40" className={className} role="img" aria-label="شعار مكتب الحربي للمحاماة">
       <rect x="1" y="1" width="38" height="38" fill={bg} />
       <rect x="1" y="24" width="38" height="4.5" fill={slot} />
       <rect x="25" y="28.5" width="14" height="10.5" fill="#1F5F5B" />

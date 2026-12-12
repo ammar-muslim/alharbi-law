@@ -27,7 +27,7 @@ const mono = IBM_Plex_Mono({
   display: 'swap',
 });
 
-const SITE_URL = 'https://ammar-muslim.github.io/law-demo-boutique';
+const SITE_URL = 'https://ammar-muslim.github.io/alharbi-law';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),

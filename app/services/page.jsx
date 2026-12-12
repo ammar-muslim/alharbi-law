@@ -42,8 +42,8 @@ export default function ServicesPage() {
                   الأولى، عشرون دقيقة، تحدد ذلك قبل أن تدفع أي أتعاب.
                 </p>
                 <Link href="/contact" className="btn btn-solid mt-5 w-full">احجز مكالمة أولى</Link>
-                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-4 block text-center text-ink/65" dir="ltr">
-                  {site.phone}
+                <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mono mt-4 block text-center text-ink/65">
+                  واتساب ← رسالة جاهزة
                 </a>
               </div>
               <div className="mt-6 border-t-2 border-ink pt-4">

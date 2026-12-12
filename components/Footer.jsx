@@ -16,8 +16,8 @@ export default function Footer() {
               مكتب فردي متخصص في التحكيم ومنازعات الإنشاءات. ملفات محدودة في الوقت نفسه، وقراءة كاملة لكل ملف.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="btn btn-ghost" dir="ltr">
-                {site.phone}
+              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+                واتساب
               </a>
               <Link href="/contact" className="btn btn-inverse">اكتب المسألة</Link>
             </div>

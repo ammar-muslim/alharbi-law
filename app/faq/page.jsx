@@ -56,8 +56,7 @@ export default function FaqPage() {
             <div className="lg:sticky lg:top-24 border-2 border-ink p-6">
               <p className="mono text-accent">STILL ASKING / سؤال آخر</p>
               <p className="mt-3 text-[14px] leading-[1.95] text-ink/75">
-                إذا لم يكن سؤالك هنا، اكتبه كما هو. الرد يأتي خلال {site.reply}، وإذا كان السؤال
-                خارج تخصصي أقول ذلك مباشرة.
+                إذا لم يكن سؤالك هنا، اكتبه كما هو. وإذا كان السؤال خارج تخصصي أقول ذلك مباشرة.
               </p>
               <Link href="/contact" className="btn btn-solid mt-5 w-full">اكتب سؤالك</Link>
               <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn mt-3 w-full">واتساب</a>

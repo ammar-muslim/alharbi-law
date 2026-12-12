@@ -152,8 +152,8 @@ export default async function ServicePage({ params }) {
                   عشرون دقيقة بلا مقابل: تشرح المسألة، وأقول لك إن كان تخصصي مناسبًا أو تحتاج غيري.
                 </p>
                 <Link href="/contact" className="btn btn-solid mt-4 w-full">احجز</Link>
-                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono mt-3 block text-center text-ink/65" dir="ltr">
-                  {site.phone}
+                <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mono mt-3 block text-center text-ink/65">
+                  واتساب ← رسالة جاهزة
                 </a>
               </div>
             </div>

@@ -20,7 +20,7 @@ export default function ContactPage() {
           <h1 className="d1 mt-6 max-w-3xl">اكتب المسألة <span className="text-accent">في سطرين</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
             لا تحتاج ترتيب المستندات قبل أول رسالة. تحتاج أن تقول: ما المشروع، وما الحدث، ومتى
-            تقريبًا. الرد الأولي خلال {site.reply}.
+            تقريبًا.
           </p>
         </div>
       </section>
@@ -39,12 +39,6 @@ export default function ContactPage() {
             <div className="border-2 border-ink p-6">
               <p className="mono text-accent">DIRECT / مباشر</p>
               <dl className="mt-4 space-y-4">
-                <div>
-                  <dt className="mono text-ink/58">الهاتف</dt>
-                  <dd className="mono mt-1 text-[14px]">
-                    <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="ulink" dir="ltr">{site.phone}</a>
-                  </dd>
-                </div>
                 <div>
                   <dt className="mono text-ink/58">البريد</dt>
                   <dd className="mono mt-1 text-[13px] break-all">

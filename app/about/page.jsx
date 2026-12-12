@@ -6,7 +6,7 @@ import { images } from '../../lib/images';
 export const metadata = {
   title: 'المكتب',
   description:
-    'مكتب فيصل الحربي للمحاماة: مكتب فردي متخصص في التحكيم ومنازعات الإنشاءات بالرياض. كيف أعمل، وما لا أفعله، والاعتمادات.',
+    'مكتب الحربي للمحاماة: مكتب فردي متخصص في التحكيم ومنازعات الإنشاءات بالرياض. كيف أعمل، وما لا أفعله، والاعتمادات.',
 };
 
 const principles = [
@@ -108,7 +108,7 @@ export default function AboutPage() {
               <dl className="mt-4 space-y-3">
                 <div>
                   <dt className="mono text-ink/58">الاسم</dt>
-                  <dd className="mt-1 font-display text-[19px] font-extrabold">فيصل الحربي</dd>
+                  <dd className="mt-1 font-display text-[19px] font-extrabold">بدر الحربي</dd>
                 </div>
                 <div>
                   <dt className="mono text-ink/58">درجة الترافع</dt>

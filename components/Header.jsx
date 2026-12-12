@@ -24,6 +24,13 @@ export default function Header() {
 
   return (
     <>
+      <div className="relative z-30 bg-ink text-paper">
+        <div className="frame flex items-center justify-center gap-2 py-1.5">
+          <span aria-hidden className="inline-block h-[6px] w-[6px] shrink-0 bg-accent" />
+          <p className="text-[11.5px] leading-none text-paper/85">نموذج تصميمي — أسماء وبيانات افتراضية</p>
+        </div>
+      </div>
+
       <div className="relative z-30 border-b border-ink/15">
         <div className="frame flex items-center justify-center gap-4 py-2 sm:justify-between">
           <p className="mono hidden text-ink/65 sm:block" dir="ltr">{site.coords}</p>
@@ -53,9 +60,6 @@ export default function Header() {
           </nav>
 
           <div className="hidden items-center gap-4 lg:flex">
-            <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono text-ink/70 no-underline hover:text-accent" dir="ltr">
-              {site.phone}
-            </a>
             <Link href="/contact" className="btn btn-solid px-4 py-2.5 text-[12.5px]">
               اكتب المسألة
             </Link>
@@ -100,9 +104,6 @@ export default function Header() {
             ))}
           </nav>
           <div className="frame pb-14">
-            <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="mono block py-2 text-paper/70 no-underline" dir="ltr">
-              {site.phone}
-            </a>
             <a href={`mailto:${site.email}`} className="mono block py-2 text-paper/70 no-underline" dir="ltr">
               {site.email}
             </a>

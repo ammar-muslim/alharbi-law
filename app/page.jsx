@@ -189,7 +189,7 @@ export default function Home() {
             </div>
             <div className="lg:col-span-8">
               <p className="mono text-accent">THE LAWYER / المحامي</p>
-              <h2 className="d2 mt-3">فيصل الحربي</h2>
+              <h2 className="d2 mt-3">بدر الحربي</h2>
               <p className="mt-1 text-[13.5px] text-ink/65">{principal.degree} — محكّم في منازعات الإنشاءات</p>
               <p className="lead mt-6 max-w-2xl">
                 أعمل على منازعات المشاريع منذ أكثر من عشر سنوات. أبدأ دائمًا بالسجلات: المراسلات، محاضر
@@ -304,7 +304,7 @@ export default function Home() {
               <p className="mono text-paper/62">START / ابدأ</p>
               <h2 className="d2 mt-4 max-w-xl text-paper">اكتب المسألة في سطرين.</h2>
               <p className="mt-4 max-w-xl text-[15px] leading-[2] text-paper/70">
-                أرد خلال {site.reply}، وأقول لك بصراحة إن كان تخصصي مناسبًا لمسألتك أو تحتاج غيري.
+                أقول لك بصراحة إن كان تخصصي مناسبًا لمسألتك أو تحتاج غيري.
                 المكالمة الأولى بلا مقابل، ولا تحتاج ترتيب أي مستند قبلها.
               </p>
             </div>
@@ -314,10 +314,6 @@ export default function Home() {
                 <a href={site.whatsapp} className="btn btn-ghost flex-1" rel="noopener">واتساب</a>
               </div>
               <dl className="mt-8 space-y-3 border-t border-paper/20 pt-5">
-                <div className="flex items-baseline justify-between gap-4">
-                  <dt className="mono text-paper/60">الهاتف</dt>
-                  <dd className="mono text-paper/80" dir="ltr">{site.phone}</dd>
-                </div>
                 <div className="flex items-baseline justify-between gap-4">
                   <dt className="mono text-paper/60">البريد</dt>
                   <dd className="mono text-paper/80" dir="ltr">{site.email}</dd>
