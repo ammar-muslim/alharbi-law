@@ -4,6 +4,8 @@ import Footer from '../components/Footer';
 import WhatsAppFab from '../components/WhatsAppFab';
 import { site } from '../lib/site';
 
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#111111' };
+
 export const metadata = {
   title: { default: `${site.full} | ${site.line}`, template: `%s | ${site.name}` },
   description: site.intro,

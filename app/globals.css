@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 @layer base {
+  .grid > *, .flex > * { min-width: 0; }
+  img { max-width: 100%; }
   body { @apply bg-sand text-forest font-sans antialiased; }
   ::selection { @apply bg-copper/25; }
   h1, h2, h3, h4 { @apply font-display; }
