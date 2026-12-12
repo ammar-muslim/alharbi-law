@@ -1,8 +1,9 @@
 'use client';
 import { useState } from 'react';
 
-export default function FaqAccordion({ items }) {
+export default function FaqAccordion({ items, level = 3 }) {
   const [open, setOpen] = useState(items[0]?.id ?? null);
+  const Heading = `h${level}`;
 
   return (
     <div className="border-t-2 border-ink">
@@ -10,7 +11,7 @@ export default function FaqAccordion({ items }) {
         const isOpen = open === f.id;
         return (
           <div key={f.id} className="border-b border-ink/20">
-            <h3>
+            <Heading>
               <button
                 type="button"
                 onClick={() => setOpen(isOpen ? null : f.id)}
@@ -29,7 +30,7 @@ export default function FaqAccordion({ items }) {
                   {isOpen ? '−' : '+'}
                 </span>
               </button>
-            </h3>
+            </Heading>
             <div
               id={`faq-panel-${f.id}`}
               className="grid transition-[grid-template-rows] duration-200 ease-linear"

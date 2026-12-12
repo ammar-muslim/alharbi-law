@@ -31,7 +31,7 @@ export default function RoleServices({ showCode = true }) {
               </span>
             </span>
             {showCode ? (
-              <span className="mono col-span-8 mt-4 text-ink/50 group-hover:text-paper/64 md:col-span-3 md:mt-2" dir="ltr">
+              <span className="mono col-span-8 mt-4 text-ink/62 group-hover:text-paper/64 md:col-span-3 md:mt-2" dir="ltr">
                 {s.code}
               </span>
             ) : null}

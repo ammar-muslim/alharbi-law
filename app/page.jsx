@@ -51,7 +51,7 @@ export default function Home() {
                   {roles.map((r) => (
                     <li key={r.id} className="flex items-baseline justify-between gap-4 border-b border-ink/15 py-2">
                       <span className="text-[13px] text-ink/80">{r.full}</span>
-                      <span className="mono text-ink/45" dir="ltr">{r.code}</span>
+                      <span className="mono text-ink/58" dir="ltr">{r.code}</span>
                     </li>
                   ))}
                 </ul>
@@ -86,7 +86,7 @@ export default function Home() {
             />
             <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-ink px-3 py-2">
               <span className="mono text-ink/62">{images.hero.caption}</span>
-              <span className="mono text-ink/50" dir="ltr">UNSPLASH</span>
+              <span className="mono text-ink/62" dir="ltr">UNSPLASH</span>
             </figcaption>
           </figure>
         </div>

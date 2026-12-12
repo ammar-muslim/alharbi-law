@@ -36,7 +36,7 @@ export default function FaqPage() {
                   ['04', 'الأتعاب والمستندات'],
                 ].map(([n, v]) => (
                   <li key={n} className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
-                    <span className="mono text-ink/55" dir="ltr">{n}</span>
+                    <span className="mono text-ink/65" dir="ltr">{n}</span>
                     <span className="text-[13.5px] text-ink/80">{v}</span>
                   </li>
                 ))}
@@ -49,7 +49,7 @@ export default function FaqPage() {
       <section className="py-12 md:py-16">
         <div className="frame grid gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-8">
-            <FaqAccordion items={faqs} />
+            <FaqAccordion items={faqs} level={2} />
             <RoleNote />
           </div>
           <aside className="lg:col-span-4">
