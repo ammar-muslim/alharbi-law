@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-sand text-forest font-sans antialiased; }
+  ::selection { @apply bg-copper/25; }
+  h1, h2, h3, h4 { @apply font-display; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-wrap px-5 sm:px-8; }
+  .kicker { @apply text-[10.5px] text-copper; }
+  .h1 { @apply font-display text-[30px] leading-[1.5] sm:text-[42px] sm:leading-[1.45]; }
+  .h2 { @apply font-display text-[23px] leading-[1.6] sm:text-[30px]; }
+  .h3 { @apply font-display text-lg leading-[1.6]; }
+  .p { @apply text-[15px] leading-[2.05] text-forest/80; }
+  .small { @apply text-[12.5px] leading-[1.9] text-sage; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xs px-5 py-3 text-[13.5px] transition; }
+  .btn-solid { @apply btn bg-forest text-sand hover:bg-forest2; }
+  .btn-wa { @apply btn bg-copper text-white hover:bg-copper2; }
+  .btn-line { @apply btn border border-forest/25 text-forest hover:border-forest hover:bg-forest hover:text-sand; }
+  .panel { @apply rounded-xs border border-forest/10 bg-white/40; }
+  .hair { @apply h-px w-full bg-forest/10; }
+  .navlink { @apply text-[12.5px] text-forest/70 hover:text-copper; }
+  .prose p { @apply p mb-5; }
+  .prose h2 { @apply h3 mt-9 mb-2; }
+  .num { font-feature-settings: "tnum"; }
+}
