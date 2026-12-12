@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { team, teamBySlug } from '../../../lib/team';
+import { lat } from '../../../lib/site';
 
 export function generateStaticParams() {
   return team.map((t) => ({ slug: t.slug }));
@@ -44,7 +45,7 @@ export default async function MemberPage({ params }) {
                 </div>
                 <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
                   <dt className="mono text-ink/58">سنوات العمل</dt>
-                  <dd className="mono text-[13px]">{m.years}</dd>
+                  <dd className="mono text-[13px]" dir="ltr">{lat(m.years)}</dd>
                 </div>
               </dl>
               <p className="mono mt-4 text-ink/58">التخصص</p>
@@ -68,6 +69,13 @@ export default async function MemberPage({ params }) {
                 <p className="mt-1 text-[12.5px] opacity-65">{o.role}</p>
               </Link>
             ))}
+            <Link
+              href="/team"
+              className="group border-b border-ink/20 py-5 no-underline transition-none hover:bg-ink hover:text-paper sm:px-5"
+            >
+              <p className="font-display text-[18px] font-bold">كل الفريق ←</p>
+              <p className="mt-1 text-[12.5px] opacity-65">الأربعة ودرجات الترافع</p>
+            </Link>
           </div>
         </div>
       </section>
