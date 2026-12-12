@@ -48,8 +48,10 @@ export default function AboutPage() {
                 <span aria-hidden className="h-2 w-2 bg-accent" />
                 <p className="mono text-ink/65">THE OFFICE / المكتب</p>
               </div>
-              <h1 className="d1 mt-5 max-w-3xl">
-                مكتب فردي، <span className="text-accent">لا شركة</span> بأربعين محاميًا.
+              <h1 className="d1 mt-5 max-w-4xl">
+                مكتب فردي، <span className="text-accent">لا شركة</span>
+                <br />
+                بأربعين&nbsp;محاميًا.
               </h1>
               <p className="lead mt-6 max-w-2xl">
                 من يقرأ ملفك هو من يكتب المذكرة ومن يجلس في الجلسة. لا يوجد وسيط بينك وبين من يعمل،

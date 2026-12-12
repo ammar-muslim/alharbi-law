@@ -14,7 +14,7 @@ export default function InsightsPage() {
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / مقالات
           </p>
-          <h1 className="d1 mt-6 max-w-3xl">ملاحظات <span className="text-accent">من الملفات</span>، لا من الكتب.</h1>
+          <h1 className="d1 mt-6 max-w-3xl">ملاحظات <span className="text-accent">من الملفات</span>، لا من&nbsp;الكتب.</h1>
           <p className="lead mt-6 max-w-2xl">
             ما أكتبه هنا يخرج من مسائل تكررت: صياغة شرط تحكيم، بناء مطالبة تأخير، أو بند غرامة لم
             يُقرأ قبل التوقيع. بلا تعميم وبلا وعود.
