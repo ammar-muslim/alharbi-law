@@ -20,12 +20,12 @@ export default async function Member({ params }) {
         <div className="wrap grid gap-10 py-14 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="grid aspect-[4/5] place-items-center rounded-xs border border-forest/12 bg-white/50">
-              <span className="font-display text-5xl text-forest/20">{m.initials}</span>
+              <span className="font-display text-5xl text-forest/40">{m.initials}</span>
             </div>
           </div>
           <div className="lg:col-span-8">
             <div className="mb-5 flex items-center gap-2 text-[11.5px] text-sage">
-              <Link href="/team" className="hover:text-copper">الفريق</Link><span className="text-forest/20">/</span><span>{m.name}</span>
+              <Link href="/team" className="hover:text-copper">الفريق</Link><span className="text-forest/40">/</span><span>{m.name}</span>
             </div>
             <h1 className="h1 mb-2">{m.name}</h1>
             <p className="mb-6 text-[13.5px] text-copper">{m.role} · {m.focus}</p>

@@ -11,7 +11,7 @@ export default function About() {
         <div className="wrap grid gap-10 py-14 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="grid aspect-[4/5] place-items-center rounded-xs border border-forest/12 bg-white/50">
-              <span className="font-display text-5xl text-forest/20">{lawyer.initials}</span>
+              <span className="font-display text-5xl text-forest/40">{lawyer.initials}</span>
             </div>
           </div>
           <div className="lg:col-span-8">
