@@ -42,17 +42,37 @@ export default function AboutPage() {
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / المكتب
           </p>
-          <div className="mt-8 flex items-center gap-2">
-            <span aria-hidden className="h-2 w-2 bg-accent" />
-            <p className="mono text-ink/65">THE OFFICE / المكتب</p>
+          <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="lg:col-span-8">
+              <div className="flex items-center gap-2">
+                <span aria-hidden className="h-2 w-2 bg-accent" />
+                <p className="mono text-ink/65">THE OFFICE / المكتب</p>
+              </div>
+              <h1 className="d1 mt-5 max-w-3xl">
+                مكتب فردي، <span className="text-accent">لا شركة</span> بأربعين محاميًا.
+              </h1>
+              <p className="lead mt-6 max-w-2xl">
+                من يقرأ ملفك هو من يكتب المذكرة ومن يجلس في الجلسة. لا يوجد وسيط بينك وبين من يعمل،
+                ولا يوجد ملف يُسلَّم لشخص لم يقرأ العقد.
+              </p>
+            </div>
+            <aside className="lg:col-span-4 lg:pt-2">
+              <p className="mono border-t-2 border-ink pt-3 text-ink/58">باختصار / IN SHORT</p>
+              <dl className="mt-2">
+                {[
+                  ['التأسيس', '٢٠١٤ — مكتب فردي'],
+                  ['الموقع', 'الرياض، حي الصحافة'],
+                  ['اللغات', 'العربية والإنجليزية'],
+                  ['التخصص', 'تحكيم ومنازعات إنشاءات'],
+                ].map(([k, v]) => (
+                  <div key={k} className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
+                    <dt className="mono text-ink/58">{k}</dt>
+                    <dd className="text-[13.5px] text-ink/80">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
           </div>
-          <h1 className="d1 mt-5 max-w-3xl">
-            مكتب فردي، <span className="text-accent">لا شركة</span> بأربعين محاميًا.
-          </h1>
-          <p className="lead mt-6 max-w-2xl">
-            من يقرأ ملفك هو من يكتب المذكرة ومن يجلس في الجلسة. لا يوجد وسيط بينك وبين من يعمل،
-            ولا يوجد ملف يُسلَّم لشخص لم يقرأ العقد.
-          </p>
         </div>
       </section>
 

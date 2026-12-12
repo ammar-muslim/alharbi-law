@@ -18,11 +18,31 @@ export default function FaqPage() {
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / أسئلة
           </p>
-          <h1 className="d1 mt-6 max-w-3xl">عشرة أسئلة، <span className="text-accent">وإجابات كاملة</span>.</h1>
-          <p className="lead mt-6 max-w-2xl">
-            ليست أسئلة تسويقية. هذه هي الأسئلة التي تُسأل في أول مكالمة، مكتوبة بإجابات كاملة لأن
-            الجواب المختصر يخلق توقعًا خاطئًا.
-          </p>
+          <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="lg:col-span-7">
+              <h1 className="d1 max-w-3xl">عشرة أسئلة، <span className="text-accent">وإجابات كاملة</span>.</h1>
+              <p className="lead mt-6 max-w-2xl">
+                ليست أسئلة تسويقية. هذه هي الأسئلة التي تُسأل في أول مكالمة، مكتوبة بإجابات كاملة لأن
+                الجواب المختصر يخلق توقعًا خاطئًا.
+              </p>
+            </div>
+            <aside className="lg:col-span-5 lg:pt-3">
+              <p className="mono border-t-2 border-ink pt-3 text-ink/58">المحاور / THEMES</p>
+              <ul className="mt-2">
+                {[
+                  ['01', 'التحكيم مقابل القضاء'],
+                  ['02', 'الإشعارات والمهل'],
+                  ['03', 'التأخير والغرامات'],
+                  ['04', 'الأتعاب والمستندات'],
+                ].map(([n, v]) => (
+                  <li key={n} className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
+                    <span className="mono text-ink/55" dir="ltr">{n}</span>
+                    <span className="text-[13.5px] text-ink/80">{v}</span>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          </div>
         </div>
       </section>
 
