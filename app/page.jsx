@@ -8,6 +8,7 @@ import { roles } from '../lib/roles';
 import { process, principal } from '../lib/team';
 import { articles } from '../lib/articles';
 import { images } from '../lib/images';
+import { cases, stats, testimonials } from '../lib/cases';
 
 const ticker = ['تحكيم إنشائي', 'مطالبات تأخير', 'تمديد مدة', 'عقود مقاولات', 'غرامات تأخير', 'تحليل مسار حرج'];
 
@@ -241,12 +242,67 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ---------- cases ---------- */}
+      <section className="border-t-2 border-ink py-16 md:py-24">
+        <div className="frame">
+          <SectionHead
+            num="٠٤"
+            label="CASES / ملفات"
+            title="ثلاثة ملفات، بأرقامها."
+            href="/cases"
+            hrefLabel="كل الملفات"
+            note="نوع النزاع، وحجم العقد، ومدة الملف، والنتيجة — بلا أسماء عملاء."
+          />
+          <dl className="mt-8 grid grid-cols-2 border-t-2 border-ink md:grid-cols-4">
+            {stats.map((s) => (
+              <div key={s.v} className="border-b border-ink/20 py-5 pe-4">
+                <dt className="giant !text-[clamp(1.6rem,2.6vw,2.3rem)]">{s.k}</dt>
+                <dd className="mt-1.5 text-[12.5px] leading-[1.7] text-ink/70">{s.v}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="mt-10 grid gap-0 border-t-2 border-ink md:grid-cols-3">
+            {cases.map((c, i) => (
+              <Link
+                key={c.slug}
+                href="/cases"
+                className={`group flex flex-col justify-between border-b border-ink/20 py-6 no-underline transition-none hover:bg-ink hover:text-paper md:border-b-0 md:py-8 ${
+                  i > 0 ? 'md:border-s md:border-ink/20 md:ps-6' : 'md:pe-6'
+                }`}
+                data-reveal
+                style={{ '--d': `${i * 70}ms` }}
+              >
+                <div>
+                  <p className="mono text-accent">{String(i + 1).padStart(2, '0')} / {c.sector}</p>
+                  <h3 className="mt-4 font-display text-[18px] font-bold leading-[1.5]">{c.title}</h3>
+                  <p className="mt-3 text-[13px] leading-[1.9] text-ink/70 group-hover:text-paper/70">
+                    {c.meta[3][1]}
+                  </p>
+                </div>
+                <p className="mono mt-5 text-ink/60 group-hover:text-paper/60">{c.meta[1][1]}</p>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-10 grid gap-0 border-t-2 border-ink md:grid-cols-2">
+            {testimonials.slice(0, 2).map((t, i) => (
+              <figure
+                key={t.role}
+                className={`border-b border-ink/20 py-6 ${i > 0 ? 'md:border-s md:border-ink/20 md:ps-6' : 'md:pe-6'}`}
+              >
+                <blockquote className="text-[14px] leading-[1.95] text-ink/80">«{t.q}»</blockquote>
+                <figcaption className="mono mt-3 text-ink/58">{t.role} — {t.sector}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ---------- faq ---------- */}
       <section className="border-t-2 border-ink py-16 md:py-24">
         <div className="frame grid gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <SectionHead
-              num="٠٤"
+              num="٠٥"
               label="QUESTIONS / أسئلة"
               title="قبل أن تبدأ."
               note="أكثر ما يُسأل في أول مكالمة، مكتوبًا بإجابات كاملة لا بأسطر قصيرة."
@@ -264,7 +320,7 @@ export default function Home() {
       <section className="border-t-2 border-ink py-16 md:py-24">
         <div className="frame">
           <SectionHead
-            num="٠٥"
+            num="٠٦"
             label="NOTES / مقالات"
             title="ما أكتبه بعد الملفات."
             href="/insights"

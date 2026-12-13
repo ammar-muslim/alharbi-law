@@ -130,6 +130,17 @@ export default function AboutPage() {
             </div>
 
             <div className="mt-6">
+              <p className="mono mb-3 text-ink/58">خبرة سابقة</p>
+              <ul className="border-t-2 border-ink">
+                {principal.prior.map((x) => (
+                  <li key={x} className="border-b border-ink/20 py-3 text-[13px] leading-[1.85] text-ink/80">
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-6">
               <p className="mono mb-3 text-ink/58">التعليم</p>
               <ul className="border-t-2 border-ink">
                 {principal.education.map((e) => (

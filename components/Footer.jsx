@@ -63,10 +63,7 @@ export default function Footer() {
       <div className="border-t border-paper/15">
         <div className="frame flex flex-col gap-3 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="mono text-paper/60">© {year} {site.full}</p>
-          <p className="flex flex-wrap items-center gap-3">
-            <span className="border border-paper/30 px-2 py-0.5 mono text-paper/60">نموذج تصميمي</span>
-            <span className="text-[11.5px] text-paper/60">موقع تجريبي لأغراض العرض، ولا يمثل مكتب محاماة قائمًا.</span>
-          </p>
+          <p className="mono text-paper/60" dir="ltr">{site.coords}</p>
         </div>
       </div>
     </footer>

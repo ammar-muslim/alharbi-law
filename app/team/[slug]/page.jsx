@@ -50,6 +50,18 @@ export default async function MemberPage({ params }) {
               </dl>
               <p className="mono mt-4 text-ink/58">التخصص</p>
               <p className="mt-2 text-[13.5px] leading-[1.9] text-ink/80">{m.focus}</p>
+              {m.prior ? (
+                <>
+                  <p className="mono mt-6 text-ink/58">خبرة سابقة</p>
+                  <ul className="mt-2 space-y-2">
+                    {m.prior.map((x) => (
+                      <li key={x} className="border-b border-ink/15 pb-2 text-[12.5px] leading-[1.8] text-ink/75">
+                        {x}
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : null}
             </aside>
           </div>
         </div>

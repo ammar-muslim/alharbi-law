@@ -41,7 +41,9 @@ export default function ContactForm() {
       .filter(Boolean)
       .join('\n');
 
-    setSent(true);
+    const href = `mailto:${site.email}?subject=${encodeURIComponent('مسألة — ' + subject)}&body=${encodeURIComponent(body)}`;
+    setSent(href);
+    window.location.href = href;
   }
 
   return (
@@ -92,12 +94,14 @@ export default function ContactForm() {
 
       <div className="mt-6 flex flex-wrap items-center gap-4">
         <button type="submit" className="btn btn-accent">إرسال المسألة</button>
-        <p className="mono text-ink/60">نموذج تصميمي — لا يُرسل أي بيانات</p>
+        <p className="mono text-ink/60">يفتح تطبيق البريد لديك والرسالة جاهزة</p>
       </div>
 
       {sent ? (
         <p className="mt-4 border-2 border-ink p-4 text-[13px] leading-[1.9] text-ink/75">
-          هذا نموذج تصميمي، ولم يُرسل شيء. في الموقع الحقيقي يصل الطلب إلى المكتب. للتواصل الفعلي:{' '}
+          لم يُفتح تطبيق البريد؟{' '}
+          <a href={sent} className="ulink text-accent">اضغط هنا لإرسال المسألة</a>{' '}
+          أو راسلنا مباشرة على{' '}
           <span className="mono" dir="ltr">{site.email}</span>.
         </p>
       ) : null}

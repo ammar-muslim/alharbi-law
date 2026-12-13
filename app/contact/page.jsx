@@ -20,7 +20,7 @@ export default function ContactPage() {
           <h1 className="d1 mt-6 max-w-3xl">اكتب المسألة <span className="text-accent">في سطرين</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
             لا تحتاج ترتيب المستندات قبل أول رسالة. تحتاج أن تقول: ما المشروع، وما الحدث، ومتى
-            تقريبًا.
+            تقريبًا. الرد الأولي خلال ٢٤ ساعة عمل.
           </p>
         </div>
       </section>
@@ -30,7 +30,7 @@ export default function ContactPage() {
           <div className="lg:col-span-7">
             <div className="flex items-center gap-2">
               <span aria-hidden className="h-2 w-2 bg-accent" />
-              <p className="mono text-ink/65">FORM / نموذج</p>
+              <p className="mono text-ink/65">MESSAGE / رسالة</p>
             </div>
             <ContactForm />
           </div>

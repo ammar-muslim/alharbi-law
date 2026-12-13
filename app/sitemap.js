@@ -9,6 +9,7 @@ export default function sitemap() {
   const paths = [
     '',
     '/services',
+    '/cases',
     '/about',
     '/team',
     '/insights',
