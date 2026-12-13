@@ -68,6 +68,34 @@ export default function RootLayout({ children }) {
   return (
     <html lang="ar" dir="rtl" className={`${display.variable} ${body.variable} ${mono.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'LegalService',
+              name: site.full,
+              alternateName: site.fullEn,
+              url: SITE_URL + '/',
+              email: site.email,
+              foundingDate: '2014',
+              areaServed: 'SA',
+              knowsLanguage: ['ar', 'en'],
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: site.address,
+                addressLocality: 'الرياض',
+                addressCountry: 'SA',
+              },
+              knowsAbout: [
+                'التحكيم في منازعات الإنشاءات',
+                'مطالبات التأخير وتمديد المدة',
+                'عقود المقاولات',
+                'الغرامات والشرط الجزائي',
+              ],
+            }),
+          }}
+        />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[60] focus:border-2 focus:border-ink focus:bg-paper focus:px-4 focus:py-2 focus:text-[13px]"
