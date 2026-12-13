@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { cases, stats, testimonials } from '../../lib/cases';
 import { site } from '../../lib/site';
+import Count from '../../components/Count';
 
 export const metadata = {
   title: 'ملفات ونتائج',
@@ -31,7 +32,9 @@ export default function CasesPage() {
           <dl className="grid grid-cols-2 border-t-2 border-ink md:grid-cols-4">
             {stats.map((s) => (
               <div key={s.v} className="border-b border-ink/20 py-6 pe-4">
-                <dt className="giant !text-[clamp(1.8rem,3vw,2.6rem)]">{s.k}</dt>
+                <dt className="giant !text-[clamp(1.8rem,3vw,2.6rem)]">
+                  <Count value={s.n} from={s.from ?? 0} />
+                </dt>
                 <dd className="mt-2 text-[12.5px] leading-[1.7] text-ink/70">{s.v}</dd>
               </div>
             ))}

@@ -33,7 +33,7 @@ export default function FaqAccordion({ items, level = 3 }) {
             </Heading>
             <div
               id={`faq-panel-${f.id}`}
-              className="grid transition-[grid-template-rows] duration-200 ease-linear"
+              className="grid transition-[grid-template-rows,opacity] duration-300 ease-out"
               style={{ gridTemplateRows: isOpen ? '1fr' : '0fr' }}
             >
               <div className="overflow-hidden">

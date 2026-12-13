@@ -28,7 +28,31 @@ export default function RevealEngine() {
       if (el.getBoundingClientRect().top < window.innerHeight * 0.92) el.classList.add('in');
       else io.observe(el);
     });
-    return () => io.disconnect();
+    let raf = 0;
+    const px = Array.from(document.querySelectorAll('[data-parallax]'));
+    const onScroll = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        for (const el of px) {
+          const r = el.getBoundingClientRect();
+          if (r.bottom < -200 || r.top > window.innerHeight + 200) continue;
+          const mid = r.top + r.height / 2 - window.innerHeight / 2;
+          const amount = Number(el.dataset.parallax) || 10;
+          el.style.transform = `translate3d(0, ${(-mid * amount) / 100}px, 0)`;
+        }
+      });
+    };
+    if (px.length) {
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
+    return () => {
+      io.disconnect();
+      window.removeEventListener('scroll', onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
   }, [pathname]);
 
   return null;

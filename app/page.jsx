@@ -9,6 +9,17 @@ import { process, principal } from '../lib/team';
 import { articles } from '../lib/articles';
 import { images } from '../lib/images';
 import { cases, stats, testimonials } from '../lib/cases';
+import Count from '../components/Count';
+
+const accred = [
+  'محكّم في منازعات الإنشاءات',
+  'تحكيم مؤسسي وتحكيم مخصص',
+  'تحليل تأخير بمنهج المسار الحرج',
+  'مراجعة عقود EPC متعددة الملاحق',
+  'تمثيل أمام لجان وهيئات التحكيم',
+  'صياغة عقود المقاولات والتوريد',
+  'تقارير كميات ومخزن محتجز',
+];
 
 const ticker = ['تحكيم إنشائي', 'مطالبات تأخير', 'تمديد مدة', 'عقود مقاولات', 'غرامات تأخير', 'تحليل مسار حرج'];
 
@@ -76,8 +87,8 @@ export default function Home() {
         </div>
 
         <div className="frame mt-10 md:mt-14">
-          <figure className="border-2 border-ink" data-reveal>
-            <img
+          <figure className="overflow-hidden rounded-2xl border border-ink/10 shadow-soft" data-reveal>
+            <img data-parallax="6"
               src={a(images.hero.file)}
               alt={images.hero.alt}
               width={images.hero.w}
@@ -94,15 +105,14 @@ export default function Home() {
       </section>
 
       {/* ---------- ticker ---------- */}
-      <div className="relative z-10 border-b-2 border-ink bg-ink py-3 text-paper">
+      <div className="relative z-10 border-b border-ink/10 bg-ink py-3 text-paper">
         <div className="frame flex flex-wrap items-center gap-x-5 gap-y-1.5">
           {ticker.map((t, i) => (
             <span key={t} className="flex items-center gap-5">
-              {i > 0 ? <span className="mono text-paper/35">/</span> : null}
-              <span className="text-[12.5px] tracking-wide text-paper/80">{t}</span>
+              {i > 0 ? <span className="text-paper/30">•</span> : null}
+              <span className="text-[12.5px] text-paper/80">{t}</span>
             </span>
           ))}
-          <span className="mono ms-auto hidden text-paper/60 md:block" dir="ltr">PRACTICE INDEX</span>
         </div>
       </div>
 
@@ -256,7 +266,9 @@ export default function Home() {
           <dl className="mt-8 grid grid-cols-2 border-t-2 border-ink md:grid-cols-4">
             {stats.map((s) => (
               <div key={s.v} className="border-b border-ink/20 py-5 pe-4">
-                <dt className="giant !text-[clamp(1.6rem,2.6vw,2.3rem)]">{s.k}</dt>
+                <dt className="giant !text-[clamp(1.6rem,2.6vw,2.3rem)]">
+                  <Count value={s.n} from={s.from ?? 0} />
+                </dt>
                 <dd className="mt-1.5 text-[12.5px] leading-[1.7] text-ink/70">{s.v}</dd>
               </div>
             ))}
@@ -296,6 +308,28 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ---------- accreditations marquee ---------- */}
+      <div className="border-y border-ink/10 bg-white py-4">
+        <div className="marquee-mask">
+          <div className="marquee-track">
+            {[0, 1].map((k) => (
+              <div
+                key={k}
+                className="flex shrink-0 items-center gap-x-9 pe-9"
+                aria-hidden={k === 1 ? 'true' : undefined}
+              >
+                {accred.map((t) => (
+                  <span key={t} className="flex items-center gap-9 whitespace-nowrap text-[13px] text-ink/70">
+                    <span>{t}</span>
+                    <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
 
       {/* ---------- faq ---------- */}
       <section className="border-t-2 border-ink py-16 md:py-24">
