@@ -43,6 +43,7 @@ export default function Header() {
               <Link
                 key={n.href}
                 href={n.href}
+                aria-current={isActive(n.href) ? 'page' : undefined}
                 className={`text-[13.5px] no-underline transition-none hover:text-accent ${
                   isActive(n.href) ? 'text-accent' : 'text-ink/80'
                 }`}
@@ -61,12 +62,14 @@ export default function Header() {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
+            aria-label={open ? 'إغلاق القائمة' : 'فتح القائمة'}
+            aria-haspopup="dialog"
             aria-expanded={open}
             aria-controls="mobile-nav"
             className="flex h-10 items-center gap-2 border-2 border-ink px-3 lg:hidden"
           >
             <span className="mono text-[9.5px] text-ink">{open ? 'إغلاق' : 'القائمة'}</span>
-            <span className="flex w-4 flex-col gap-[3px]">
+            <span className="flex w-4 flex-col gap-[3px]" aria-hidden="true">
               <span className={`h-[2px] w-full bg-ink transition-transform ${open ? 'translate-y-[5px] rotate-45' : ''}`} />
               <span className={`h-[2px] w-full bg-ink ${open ? 'opacity-0' : ''}`} />
               <span className={`h-[2px] w-full bg-ink transition-transform ${open ? '-translate-y-[5px] -rotate-45' : ''}`} />
@@ -76,20 +79,34 @@ export default function Header() {
       </header>
 
       {open && (
-        <div id="mobile-nav" className="fixed inset-0 z-50 overflow-y-auto bg-ink text-paper lg:hidden">
+        <div
+          id="mobile-nav"
+          role="dialog"
+          aria-modal="true"
+          aria-label="القائمة الرئيسية"
+          className="fixed inset-0 z-50 overflow-y-auto bg-ink text-paper lg:hidden"
+        >
           <div className="frame flex h-[68px] items-center justify-between gap-4">
             <Wordmark tone="paper" compact />
-            <button type="button" onClick={() => setOpen(false)} className="btn btn-ghost shrink-0 px-3 py-2 text-[12px]">
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              className="btn btn-ghost shrink-0 px-3 py-2 text-[12px]"
+              autoFocus
+            >
               إغلاق
             </button>
           </div>
           <div className="ruler ruler-paper frame" />
-          <nav className="frame py-6" aria-label="قائمة الجوال">
+          <nav className="frame py-6" aria-label="روابط الموقع">
             {nav.map((n, i) => (
               <Link
                 key={n.href}
                 href={n.href}
-                className="flex items-baseline justify-between border-b border-paper/15 py-4 no-underline"
+                aria-current={isActive(n.href) ? 'page' : undefined}
+                className={`flex items-baseline justify-between border-b border-paper/15 py-4 no-underline ${
+                  isActive(n.href) ? 'text-accent' : 'text-paper'
+                }`}
               >
                 <span className="font-display text-[26px] font-extrabold">{n.label}</span>
                 <span className="mono text-paper/62">{String(i + 1).padStart(2, '0')}</span>
