@@ -6,7 +6,7 @@ import { Wordmark } from './Logo';
 export default function Footer() {
   const year = '٢٠٢٦';
   return (
-    <footer className="relative z-10 mt-20 bg-ink text-paper">
+    <footer className="relative z-10 bg-ink text-paper">
       <div className="ruler ruler-paper frame" />
       <div className="frame py-14 md:py-20">
         <div className="grid gap-10 md:grid-cols-12">

@@ -38,7 +38,7 @@ export default function AboutPage() {
   return (
     <>
       <section className="border-b-2 border-ink">
-        <div className="frame py-10 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / المكتب
           </p>

@@ -14,7 +14,7 @@ export default function ServicesPage() {
   return (
     <>
       <section className="border-b-2 border-ink">
-        <div className="frame py-10 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / الخدمات
           </p>
@@ -28,7 +28,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-8">

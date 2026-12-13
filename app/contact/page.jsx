@@ -13,7 +13,7 @@ export default function ContactPage() {
   return (
     <>
       <section className="border-b-2 border-ink">
-        <div className="frame py-10 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / تواصل
           </p>
@@ -25,7 +25,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame grid gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-7">
             <div className="flex items-center gap-2">

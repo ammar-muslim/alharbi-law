@@ -117,7 +117,7 @@ export default function Home() {
       </div>
 
       {/* ---------- role switcher ---------- */}
-      <section className="py-16 md:py-24">
+      <section className="py-10 md:py-14">
         <div className="frame">
           <SectionHead
             num="٠١"
@@ -132,7 +132,7 @@ export default function Home() {
       </section>
 
       {/* ---------- services ---------- */}
-      <section className="border-t-2 border-ink py-16 md:py-24">
+      <section className="border-t-2 border-ink py-10 md:py-14">
         <div className="frame">
           <SectionHead
             num="٠٢"
@@ -149,7 +149,7 @@ export default function Home() {
       </section>
 
       {/* ---------- process ---------- */}
-      <section className="border-t-2 border-ink py-16 md:py-24">
+      <section className="border-t-2 border-ink py-10 md:py-14">
         <div className="frame">
           <SectionHead
             num="٠٣"
@@ -180,7 +180,7 @@ export default function Home() {
       </section>
 
       {/* ---------- profile ---------- */}
-      <section className="border-t-2 border-ink py-16 md:py-24">
+      <section className="border-t-2 border-ink py-10 md:py-14">
         <div className="frame">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-4" data-reveal>
@@ -253,7 +253,7 @@ export default function Home() {
       </section>
 
       {/* ---------- cases ---------- */}
-      <section className="border-t-2 border-ink py-16 md:py-24">
+      <section className="border-t-2 border-ink py-10 md:py-14">
         <div className="frame">
           <SectionHead
             num="٠٤"
@@ -332,7 +332,7 @@ export default function Home() {
       </div>
 
       {/* ---------- faq ---------- */}
-      <section className="border-t-2 border-ink py-16 md:py-24">
+      <section className="border-t-2 border-ink py-10 md:py-14">
         <div className="frame grid gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <SectionHead
@@ -351,7 +351,7 @@ export default function Home() {
       </section>
 
       {/* ---------- articles ---------- */}
-      <section className="border-t-2 border-ink py-16 md:py-24">
+      <section className="border-t-2 border-ink py-10 md:py-14">
         <div className="frame">
           <SectionHead
             num="٠٦"

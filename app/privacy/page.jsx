@@ -33,7 +33,7 @@ export default function PrivacyPage() {
   return (
     <>
       <section className="border-b border-ink/10">
-        <div className="frame py-12 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / سياسة الخصوصية
           </p>
@@ -44,7 +44,7 @@ export default function PrivacyPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame max-w-3xl">
           {sections.map((s, i) => (
             <div key={s.t} className="border-b border-ink/15 py-6" data-reveal style={{ '--d': `${i * 60}ms` }}>

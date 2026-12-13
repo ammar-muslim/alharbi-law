@@ -39,7 +39,7 @@ export default async function ArticlePage({ params }) {
           </div>
         </header>
 
-        <div className="frame py-12 md:py-16">
+        <div className="frame py-9 md:py-12">
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-8">
               <div className="max-w-2xl">

@@ -15,7 +15,7 @@ export default function TeamPage() {
   return (
     <>
       <section className="border-b-2 border-ink">
-        <div className="frame py-10 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / الفريق
           </p>
@@ -53,7 +53,7 @@ export default function TeamPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame">
           <div className="border-t-2 border-ink">
             <div className="mono hidden grid-cols-12 gap-4 border-b border-ink/20 py-3 text-ink/58 md:grid">

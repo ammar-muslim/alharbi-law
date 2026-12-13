@@ -1,26 +1,36 @@
 export function Mark({ className = 'h-10 w-10', tone = 'ink' }) {
-  const bg = tone === 'paper' ? '#FAFAF7' : '#111110';
-  const slot = tone === 'paper' ? '#111110' : '#FAFAF7';
+  const bg = tone === 'paper' ? '#FBFAF6' : '#16263B';
+  const fg = tone === 'paper' ? '#16263B' : '#A9884B';
   return (
     <svg viewBox="0 0 40 40" className={className} role="img" aria-label="شعار مكتب الفواز للمحاماة">
-      <rect x="1" y="1" width="38" height="38" fill={bg} />
-      <rect x="1" y="24" width="38" height="4.5" fill={slot} />
-      <rect x="25" y="28.5" width="14" height="10.5" fill="#1F5F5B" />
+      <rect x="0" y="0" width="40" height="40" rx="10" fill={bg} />
+      <text
+        x="20"
+        y="28"
+        textAnchor="middle"
+        fontFamily="Amiri, 'Times New Roman', serif"
+        fontSize="24"
+        fontWeight="700"
+        fill={fg}
+      >
+        ف
+      </text>
     </svg>
   );
 }
 
 export function Wordmark({ tone = 'ink', compact = false }) {
   const main = tone === 'paper' ? 'text-paper' : 'text-ink';
-  const sub = tone === 'paper' ? 'text-paper/64' : 'text-ink/60';
+  const sub = tone === 'paper' ? 'text-paper/60' : 'text-ink/60';
+  const rule = tone === 'paper' ? 'bg-accent' : 'bg-accent';
   return (
-    <span className={`flex items-center gap-3 ${main}`}>
-      <Mark className={compact ? 'h-9 w-9' : 'h-10 w-10 md:h-11 md:w-11'} tone={tone} />
-      <span className="flex flex-col leading-none">
-        <span className={`font-display font-extrabold ${compact ? 'text-[19px]' : 'text-[21px] md:text-[24px]'}`}>
-          الفواز
-        </span>
-        <span className={`mono mt-1 ${sub}`} dir="ltr">LAW OFFICE</span>
+    <span className={`flex flex-col items-start leading-none ${main}`}>
+      <span className={`font-display font-bold ${compact ? 'text-[22px]' : 'text-[25px] md:text-[28px]'}`}>
+        الفواز
+      </span>
+      <span className="mt-1.5 flex items-center gap-2">
+        <span className={`h-px ${compact ? 'w-5' : 'w-7'} ${rule}`} aria-hidden="true" />
+        <span className={`mono text-[9.5px] ${sub}`} dir="ltr">LAW OFFICE</span>
       </span>
     </span>
   );

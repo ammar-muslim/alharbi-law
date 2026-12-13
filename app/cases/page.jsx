@@ -13,7 +13,7 @@ export default function CasesPage() {
   return (
     <>
       <section className="border-b-2 border-ink">
-        <div className="frame py-10 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / ملفات
           </p>
@@ -27,7 +27,7 @@ export default function CasesPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame">
           <dl className="grid grid-cols-2 border-t-2 border-ink md:grid-cols-4">
             {stats.map((s) => (
@@ -72,7 +72,7 @@ export default function CasesPage() {
         </div>
       </section>
 
-      <section className="border-t-2 border-ink py-12 md:py-16">
+      <section className="border-t-2 border-ink py-9 md:py-12">
         <div className="frame">
           <p className="mono text-ink/58">شهادات / TESTIMONIALS</p>
           <div className="mt-6 grid gap-0 border-t-2 border-ink md:grid-cols-3">

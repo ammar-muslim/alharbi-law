@@ -58,7 +58,7 @@ export default async function ServicePage({ params }) {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame grid gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-8">
             <div className="prose max-w-2xl">

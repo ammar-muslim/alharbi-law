@@ -10,7 +10,7 @@ export default function InsightsPage() {
   return (
     <>
       <section className="border-b-2 border-ink">
-        <div className="frame py-10 md:py-16">
+        <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60">
             <Link href="/" className="ulink">الرئيسية</Link> / مقالات
           </p>
@@ -22,7 +22,7 @@ export default function InsightsPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-9 md:py-12">
         <div className="frame">
           <div className="border-t-2 border-ink">
             {articles.map((x, i) => (
