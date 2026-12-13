@@ -1,5 +1,5 @@
 import './globals.css';
-import { Alexandria, IBM_Plex_Sans_Arabic, IBM_Plex_Mono } from 'next/font/google';
+import { Amiri, Cairo } from 'next/font/google';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import RevealEngine from '../components/RevealEngine';
@@ -7,22 +7,23 @@ import WhatsAppFab from '../components/WhatsAppFab';
 import { RoleProvider } from '../components/RoleProvider';
 import { site } from '../lib/site';
 
-const display = Alexandria({
+const display = Amiri({
   subsets: ['arabic', 'latin'],
+  weight: ['400', '700'],
   variable: '--font-display',
   display: 'swap',
 });
 
-const body = IBM_Plex_Sans_Arabic({
+const body = Cairo({
   subsets: ['arabic', 'latin'],
-  weight: ['300', '400', '500', '600'],
+  weight: ['300', '400', '500', '600', '700'],
   variable: '--font-body',
   display: 'swap',
 });
 
-const mono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
+const mono = Cairo({
+  subsets: ['arabic', 'latin'],
+  weight: ['600'],
   variable: '--font-mono',
   display: 'swap',
 });

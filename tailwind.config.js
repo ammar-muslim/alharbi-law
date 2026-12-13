@@ -4,18 +4,17 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#111110',
-        paper: '#FAFAF7',
-        accent: '#1F5F5B',
+        ink: '#16263B',
+        paper: '#FBFAF6',
+        accent: '#A9884B',
       },
       fontFamily: {
-        display: ['var(--font-display)', 'sans-serif'],
+        display: ['var(--font-display)', 'serif'],
         body: ['var(--font-body)', 'sans-serif'],
-        mono: ['var(--font-mono)', 'monospace'],
+        mono: ['var(--font-body)', 'sans-serif'],
       },
       maxWidth: { frame: '1440px' },
-      borderRadius: { none: '0' },
-      boxShadow: { none: 'none' },
+      boxShadow: { soft: '0 18px 40px -24px rgba(22,38,59,0.35)' },
     },
   },
   plugins: [],
