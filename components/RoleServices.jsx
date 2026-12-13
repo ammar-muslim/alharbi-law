@@ -11,7 +11,7 @@ export default function RoleServices({ showCode = true }) {
   const list = orderedServices(r.order);
 
   return (
-    <div key={r.id}>
+    <div key={r.id} className="fawaz-service-flow">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t-2 border-ink pt-3 pb-1">
         <p className="mono text-ink/60" dir="ltr">ORDERED FOR / {r.code}</p>
         <p className="tag-ar">{r.label}</p>
@@ -21,7 +21,7 @@ export default function RoleServices({ showCode = true }) {
           <Link
             key={s.slug}
             href={`/services/${s.slug}`}
-            className="group grid grid-cols-12 items-start gap-x-4 border-b border-ink/20 py-7 no-underline transition-none hover:bg-ink hover:text-paper md:px-4"
+            className="fawaz-service-row group grid grid-cols-12 items-start gap-x-4 border-b border-ink/20 py-7 no-underline transition-none hover:bg-ink hover:text-paper md:px-4"
           >
             <span className="mono col-span-2 pt-2 text-accent group-hover:text-paper md:col-span-1">{lat(s.num)}</span>
             <span className="col-span-10 md:col-span-6">
