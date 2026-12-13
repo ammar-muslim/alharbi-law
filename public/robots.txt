@@ -1,0 +1,1 @@
+# robots: see <meta name="robots"> in each page head

@@ -55,7 +55,7 @@ export const metadata = {
     description:
       'تحكيم ومنازعات إنشاءات في الرياض: مطالبات التأخير، عقود المقاولات، الغرامات والشرط الجزائي.',
   },
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
 };
 
 export const viewport = {

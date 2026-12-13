@@ -190,7 +190,7 @@ export default function Home() {
             </div>
             <div className="lg:col-span-8">
               <p className="mono text-accent">THE LAWYER / المحامي</p>
-              <h2 className="d2 mt-3">بدر الحربي</h2>
+              <h2 className="d2 mt-3">{principal.name}</h2>
               <p className="mt-1 text-[13.5px] text-ink/65">{principal.degree} — محكّم في منازعات الإنشاءات</p>
               <p className="lead mt-6 max-w-2xl">
                 أعمل على منازعات المشاريع منذ أكثر من عشر سنوات. أبدأ دائمًا بالسجلات: المراسلات، محاضر

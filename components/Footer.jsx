@@ -41,6 +41,12 @@ export default function Footer() {
                   <Link href={n.href} className="ulink text-[13.5px] text-paper/70">{n.label}</Link>
                 </li>
               ))}
+              <li>
+                <Link href="/careers" className="ulink text-[13.5px] text-paper/70">العمل معنا</Link>
+              </li>
+              <li>
+                <Link href="/privacy" className="ulink text-[13.5px] text-paper/70">سياسة الخصوصية</Link>
+              </li>
             </ul>
           </div>
 

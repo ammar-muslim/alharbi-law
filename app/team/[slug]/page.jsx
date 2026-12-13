@@ -45,7 +45,7 @@ export default async function MemberPage({ params }) {
                 </div>
                 <div className="flex items-baseline justify-between gap-4 border-b border-ink/20 py-3">
                   <dt className="mono text-ink/58">سنوات العمل</dt>
-                  <dd className="mono text-[13px]" dir="ltr">{lat(m.years)}</dd>
+                  <dd className="text-[13px]">{m.years}</dd>
                 </div>
               </dl>
               <p className="mono mt-4 text-ink/58">التخصص</p>
@@ -86,7 +86,7 @@ export default async function MemberPage({ params }) {
               className="group border-b border-ink/20 py-5 no-underline transition-none hover:bg-ink hover:text-paper sm:px-5"
             >
               <p className="font-display text-[18px] font-bold">كل الفريق ←</p>
-              <p className="mt-1 text-[12.5px] opacity-65">الأربعة ودرجات الترافع</p>
+              <p className="mt-1 text-[12.5px] opacity-65">الخمسة ودرجات الترافع</p>
             </Link>
           </div>
         </div>

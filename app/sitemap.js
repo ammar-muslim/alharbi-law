@@ -15,6 +15,8 @@ export default function sitemap() {
     '/insights',
     '/faq',
     '/contact',
+    '/careers',
+    '/privacy',
     ...services.map((s) => `/services/${s.slug}`),
     ...articles.map((a) => `/insights/${a.slug}`),
     ...team.map((t) => `/team/${t.slug}`),

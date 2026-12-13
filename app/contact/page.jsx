@@ -20,7 +20,7 @@ export default function ContactPage() {
           <h1 className="d1 mt-6 max-w-3xl">اكتب المسألة <span className="text-accent">في سطرين</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
             لا تحتاج ترتيب المستندات قبل أول رسالة. تحتاج أن تقول: ما المشروع، وما الحدث، ومتى
-            تقريبًا. الرد الأولي خلال ٢٤ ساعة عمل.
+            تقريبًا.
           </p>
         </div>
       </section>

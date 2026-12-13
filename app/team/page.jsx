@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function TeamPage() {
   const all = [
-    { ...principal, slug: 'badr-alharbi', role: 'المؤسس — محامٍ ومحكّم', langs: 'العربية، الإنجليزية', href: '/about' },
+    { ...principal, slug: 'mishari-alfawaz', role: 'المؤسس — محامٍ ومحكّم', langs: 'العربية، الإنجليزية', href: '/about' },
     ...team.map((t) => ({ ...t, href: `/team/${t.slug}` })),
   ];
 
@@ -26,7 +26,7 @@ export default function TeamPage() {
                 <p className="mono text-ink/65">THE TEAM / الفريق</p>
               </div>
               <h1 className="d1 mt-5 !text-[clamp(1.9rem,4.2vw,3.4rem)]">
-                أربعة أشخاص،
+                خمسة أشخاص،
                 <br />
                 <span className="text-accent">وحدود واضحة.</span>
               </h1>
