@@ -7,8 +7,8 @@ export default function RoleSwitch() {
   const active = roles.find((r) => r.id === role) || roles[0];
 
   return (
-    <div>
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-0">
+    <div className="fawaz-role-lab">
+      <div className="fawaz-role-options grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-0">
         {roles.map((r, i) => {
           const isOn = r.id === active.id;
           return (
@@ -35,7 +35,7 @@ export default function RoleSwitch() {
 
       <div
         key={active.id}
-        className="panel-swap relative -mt-[2px] border-2 border-ink p-6 md:p-10"
+        className="fawaz-role-panel panel-swap relative -mt-[2px] border-2 border-ink p-6 md:p-10"
         aria-live="polite"
       >
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
