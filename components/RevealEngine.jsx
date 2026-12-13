@@ -1,62 +1,24 @@
 'use client';
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
-
-export default function RevealEngine() {
-  const pathname = usePathname();
-
-  useEffect(() => {
-    const root = document.documentElement;
-    root.classList.add('reveal-armed');
-    const els = Array.from(document.querySelectorAll('[data-reveal]'));
-    const px = Array.from(document.querySelectorAll('[data-parallax]'));
-    const cleanups = [];
-    const showAll = () => els.forEach((el) => el.classList.add('in'));
-    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-
-    if (reduce || !('IntersectionObserver' in window)) {
-      showAll();
-    } else {
-      const io = new IntersectionObserver((entries) => entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      }), { rootMargin: '220px 0px 220px 0px', threshold: 0.01 });
-      els.forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight + 220 && rect.bottom > -220) el.classList.add('in');
-        else io.observe(el);
-      });
-      const safety = window.setTimeout(showAll, 2200);
-      cleanups.push(() => { io.disconnect(); window.clearTimeout(safety); });
-    }
-
-    let raf = 0;
-    const onScroll = () => {
-      if (raf) return;
-      raf = requestAnimationFrame(() => {
-        raf = 0;
-        for (const el of px) {
-          const rect = el.getBoundingClientRect();
-          if (rect.bottom < -200 || rect.top > window.innerHeight + 200) continue;
-          const amount = Number(el.dataset.parallax) || 10;
-          el.style.transform = `translate3d(0, ${(-((rect.top + rect.height / 2) - window.innerHeight / 2) * amount) / 100}px, 0)`;
-        }
-      });
-    };
-    if (px.length && !reduce) {
-      onScroll();
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll);
-      cleanups.push(() => {
-        window.removeEventListener('scroll', onScroll);
-        window.removeEventListener('resize', onScroll);
-        if (raf) cancelAnimationFrame(raf);
-      });
-    }
-    return () => cleanups.forEach((cleanup) => cleanup());
-  }, [pathname]);
-
-  return null;
+export default function RevealEngine(){
+ const pathname=usePathname();
+ useEffect(()=>{
+  const root=document.documentElement;
+  const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const targets=new Set();
+  document.querySelectorAll('[data-reveal]').forEach(el=>targets.add(el));
+  document.querySelectorAll('main > section:not(:first-child) .frame > *').forEach(el=>{if(!el.closest('[data-reveal]'))targets.add(el)});
+  document.querySelectorAll('footer .frame > .grid > *').forEach(el=>targets.add(el));
+  const nodes=[...targets];root.classList.add('fawaz-motion-ready');nodes.forEach(el=>el.classList.add('fawaz-motion-item'));
+  if(reduce||!('IntersectionObserver'in window)){nodes.forEach(el=>el.classList.add('fawaz-visible','in'));document.querySelectorAll('main > section:not(:first-child)').forEach(el=>el.classList.add('fawaz-visible'));return}
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;entry.target.classList.remove('fawaz-pending');entry.target.classList.add('fawaz-visible','in');observer.unobserve(entry.target)}),{rootMargin:'0px 0px -8% 0px',threshold:.04});
+  nodes.forEach(el=>{const rect=el.getBoundingClientRect();if(rect.top<window.innerHeight*.92&&rect.bottom>0)el.classList.add('fawaz-visible','in');else{el.classList.add('fawaz-pending');observer.observe(el)}});
+  const sections=[...document.querySelectorAll('main > section:not(:first-child)')];
+  const sectionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;entry.target.classList.add('fawaz-visible');sectionObserver.unobserve(entry.target)}),{rootMargin:'0px 0px -10% 0px',threshold:.02});
+  sections.forEach(section=>{if(section.getBoundingClientRect().top<window.innerHeight*.9)section.classList.add('fawaz-visible');else sectionObserver.observe(section)});
+  const safety=window.setTimeout(()=>{nodes.forEach(el=>el.classList.add('fawaz-visible','in'));sections.forEach(el=>el.classList.add('fawaz-visible'))},5000);
+  return()=>{observer.disconnect();sectionObserver.disconnect();window.clearTimeout(safety)};
+ },[pathname]);
+ return null;
 }
