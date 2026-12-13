@@ -276,3 +276,35 @@
   .border-s-2 { border-inline-start-width: 1px; }
   .border-e-2 { border-inline-end-width: 1px; }
 }
+
+
+/* === 2026 visual refinement: construction-law editorial === */
+:root{--ink:#10243a;--ink-soft:#29445d;--paper:#f5f2e9;--paper-2:#fffdf8;--accent:#b58b4a;--accent-deep:#8d6832;--hair:rgba(16,36,58,.16);--hair-soft:rgba(16,36,58,.08);--shadow-soft:0 24px 65px -34px rgba(16,36,58,.38)}
+body{font-size:16px;line-height:1.9;background-image:linear-gradient(rgba(181,139,74,.025) 1px,transparent 1px);background-size:100% 42px}
+.frame{max-width:1500px}
+.d1{font-size:clamp(2.5rem,5.2vw,5.1rem);line-height:1.32;letter-spacing:-.035em}
+.d2{font-size:clamp(1.85rem,3.3vw,3rem);line-height:1.42;letter-spacing:-.02em}
+.lead{font-size:clamp(1.02rem,1.35vw,1.2rem);line-height:2;color:rgba(16,36,58,.76)}
+.btn{min-height:50px;padding:.9rem 1.75rem;border-radius:5px;font-size:.9rem;letter-spacing:.01em}
+.btn:hover{transform:translateY(-3px)}
+.card{border-radius:5px;box-shadow:0 12px 32px -24px rgba(16,36,58,.35)}
+.card:hover{border-color:rgba(181,139,74,.7);box-shadow:0 25px 55px -30px rgba(16,36,58,.42)}
+section{scroll-margin-top:100px}
+figure{position:relative}
+figure img{transition:transform .9s cubic-bezier(.2,.7,.2,1);filter:saturate(.82) contrast(1.04)}
+figure:hover img{transform:scale(1.025)}
+.frame figure{background:#d8d2c4}
+.frame figure img{display:block}
+.mono{letter-spacing:.07em}
+.tag-ar{letter-spacing:.02em}
+@media(min-width:1024px){
+  .frame{padding-inline:clamp(54px,6vw,100px)}
+  .d1{max-width:13ch}
+}
+@media(max-width:767px){
+  body{font-size:15.5px}
+  .d1{font-size:clamp(2.25rem,10vw,3.45rem);line-height:1.42}
+  .frame{padding-inline:18px}
+  .btn{min-height:48px;padding:.8rem 1.15rem}
+}
+@media(prefers-reduced-motion:reduce){figure img{transition:none}}
