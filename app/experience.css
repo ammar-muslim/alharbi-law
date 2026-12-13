@@ -39,3 +39,11 @@ section{scroll-margin-top:100px}
 @media(min-width:1024px) and (min-height:760px){main>section:first-child{min-height:calc(100svh - 82px)}main>section:first-child>.frame:first-child{padding-top:1.2rem}main>section:first-child figure img{max-height:clamp(220px,30vh,350px)}}
 @media(max-width:767px){body{font-size:15.5px}main>section:first-child .d1{font-size:clamp(2.6rem,11vw,4rem);line-height:1.42}main>section:first-child .grid.gap-9{padding-top:1.2rem}main>section:first-child>.frame.mt-10{margin-top:1rem}main>section:first-child figure img{max-height:240px}.frame{padding-inline:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}main>section:first-child [data-reveal],main>section:first-child figure{animation:none!important}[data-reveal],.reveal-armed [data-reveal]{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
+
+/* Consistent display face across Tailwind typography utilities */
+.font-display,.font-serif,.display{font-family:'El Messiri','IBM Plex Sans Arabic',sans-serif}
+main .prose{max-width:70ch}
+main .prose h2{margin-block:2.5rem 1rem}
+main .prose p{font-size:1rem;line-height:2.12}
+main section{scroll-margin-top:96px}
+@media(prefers-reduced-motion:reduce){.font-display{animation:none!important}}
