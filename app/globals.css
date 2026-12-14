@@ -354,3 +354,13 @@ main>section.fawaz-home-hero figure{animation:fawazRise 1s .22s both}
  main>section.fawaz-home-hero figure img{max-height:230px}
 }
 @media(prefers-reduced-motion:reduce){main>section.fawaz-home-hero [data-reveal],main>section.fawaz-home-hero figure{animation:none!important}}
+
+
+/* Final contrast guard for every Fawaz interactive surface */
+.btn-accent:hover{color:var(--paper)!important;background:#263b35!important;border-color:#263b35!important}
+header nav a{font-family:var(--font-body),system-ui,sans-serif;font-weight:650;transition:color .25s ease,transform .25s ease}
+header nav a:hover,header nav a[aria-current="page"]{color:var(--accent-deep)!important}
+.fawaz-action-primary:hover,.fawaz-cta-contact:hover,.fawaz-cta-whatsapp:hover{
+  color:#fff!important;background:#263b35!important;border-color:#263b35!important;
+}
+.fawaz-action-secondary:hover{color:var(--accent-deep)!important}
