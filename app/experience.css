@@ -51,30 +51,30 @@ header nav a:hover:before,header nav a[aria-current=page]:before{transform:scale
 .btn-ghost:hover{background:#fff!important;color:var(--ink)!important;border-color:#fff!important}
 button:not(.btn):not(.btn-solid):not(.btn-accent):not(.btn-inverse):not(.btn-ghost){transition:background .3s,color .3s,border-color .3s,transform .3s,box-shadow .3s}
 /* Hero — editorial split, no oversized banner */
-main>section:first-child{position:relative;isolation:isolate;overflow:hidden;min-height:0!important;padding:0!important;background:radial-gradient(ellipse at 12% 18%,rgba(181,138,84,.16),transparent 34%),radial-gradient(ellipse at 76% 80%,rgba(113,135,124,.16),transparent 38%),linear-gradient(135deg,#fbf9f3 0%,#f0f0e8 58%,#e7eee9 100%)!important;border-color:var(--line)!important}
-main>section:first-child:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(32,53,68,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(32,53,68,.045) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(125deg,#000,transparent 76%)}
-main>section:first-child>.frame:first-child{position:relative;z-index:2;padding-top:clamp(1.3rem,3vh,2.5rem);padding-bottom:clamp(2rem,4vh,3.5rem);padding-inline-end:clamp(20px,5vw,72px);padding-inline-start:clamp(20px,44vw,650px)}
-main>section:first-child>.frame:first-child>.flex:first-child{border-color:var(--line)!important}
-main>section:first-child>.frame:first-child>.grid{display:block!important;padding-top:clamp(1.5rem,3vh,2.5rem)!important}
-main>section:first-child>.frame:first-child>.grid>div:first-child{max-width:760px}
-main>section:first-child>.frame:first-child>.grid>div:first-child>div:first-child{margin-bottom:1.25rem!important}
-main>section:first-child .d1{max-width:12ch;margin-inline-start:auto}
-main>section:first-child .lead{max-width:34rem;font-size:clamp(1rem,1.25vw,1.2rem)}
-main>section:first-child>.frame:first-child dl{margin-top:clamp(1.6rem,3vh,2.5rem)!important;padding-top:1.1rem;border-color:var(--line)!important;grid-template-columns:repeat(2,minmax(0,1fr))}
-main>section:first-child>.frame.mt-10{position:absolute;z-index:1;inset-inline-end:clamp(20px,5vw,72px);top:50%;transform:translateY(-50%);width:clamp(280px,37vw,540px);margin:0!important}
-main>section:first-child figure{border:1px solid rgba(255,255,255,.8)!important;border-radius:8px 64px 8px 8px!important;overflow:hidden;box-shadow:22px 22px 0 rgba(181,138,84,.16),0 34px 75px rgba(32,53,68,.2)!important;transform:perspective(1000px) rotateY(2deg)}
-main>section:first-child figure:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(255,255,255,.5);background:linear-gradient(145deg,rgba(255,255,255,.2),transparent 42%)}
-main>section:first-child figure img{width:100%;height:clamp(250px,38vw,470px)!important;max-height:none!important;object-fit:cover;filter:saturate(.72) contrast(1.06);transition:transform 1.2s var(--ease),filter .8s}
-main>section:first-child figure:hover img{transform:scale(1.055);filter:saturate(.95) contrast(1.04)}
-main>section:first-child figure figcaption{background:var(--ink)!important;color:#fff!important;border:0!important;padding:.7rem 1rem!important}
-main>section:first-child figure figcaption span{color:rgba(255,255,255,.7)!important}
-main>section:first-child>.frame.mt-10{animation:fawazHeroVisual 1.15s .15s var(--ease) both}
+main>section.fawaz-home-hero{position:relative;isolation:isolate;overflow:hidden;min-height:0!important;padding:0!important;background:radial-gradient(ellipse at 12% 18%,rgba(181,138,84,.16),transparent 34%),radial-gradient(ellipse at 76% 80%,rgba(113,135,124,.16),transparent 38%),linear-gradient(135deg,#fbf9f3 0%,#f0f0e8 58%,#e7eee9 100%)!important;border-color:var(--line)!important}
+main>section.fawaz-home-hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(32,53,68,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(32,53,68,.045) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(125deg,#000,transparent 76%)}
+main>section.fawaz-home-hero>.frame:first-child{position:relative;z-index:2;padding-top:clamp(1.3rem,3vh,2.5rem);padding-bottom:clamp(2rem,4vh,3.5rem);padding-inline-end:clamp(20px,5vw,72px);padding-inline-start:clamp(20px,44vw,650px)}
+main>section.fawaz-home-hero>.frame:first-child>.flex:first-child{border-color:var(--line)!important}
+main>section.fawaz-home-hero>.frame:first-child>.grid{display:block!important;padding-top:clamp(1.5rem,3vh,2.5rem)!important}
+main>section.fawaz-home-hero>.frame:first-child>.grid>div:first-child{max-width:760px}
+main>section.fawaz-home-hero>.frame:first-child>.grid>div:first-child>div:first-child{margin-bottom:1.25rem!important}
+main>section.fawaz-home-hero .d1{max-width:12ch;margin-inline-start:auto}
+main>section.fawaz-home-hero .lead{max-width:34rem;font-size:clamp(1rem,1.25vw,1.2rem)}
+main>section.fawaz-home-hero>.frame:first-child dl{margin-top:clamp(1.6rem,3vh,2.5rem)!important;padding-top:1.1rem;border-color:var(--line)!important;grid-template-columns:repeat(2,minmax(0,1fr))}
+main>section.fawaz-home-hero>.frame.mt-10{position:absolute;z-index:1;inset-inline-end:clamp(20px,5vw,72px);top:50%;transform:translateY(-50%);width:clamp(280px,37vw,540px);margin:0!important}
+main>section.fawaz-home-hero figure{border:1px solid rgba(255,255,255,.8)!important;border-radius:8px 64px 8px 8px!important;overflow:hidden;box-shadow:22px 22px 0 rgba(181,138,84,.16),0 34px 75px rgba(32,53,68,.2)!important;transform:perspective(1000px) rotateY(2deg)}
+main>section.fawaz-home-hero figure:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(255,255,255,.5);background:linear-gradient(145deg,rgba(255,255,255,.2),transparent 42%)}
+main>section.fawaz-home-hero figure img{width:100%;height:clamp(250px,38vw,470px)!important;max-height:none!important;object-fit:cover;filter:saturate(.72) contrast(1.06);transition:transform 1.2s var(--ease),filter .8s}
+main>section.fawaz-home-hero figure:hover img{transform:scale(1.055);filter:saturate(.95) contrast(1.04)}
+main>section.fawaz-home-hero figure figcaption{background:var(--ink)!important;color:#fff!important;border:0!important;padding:.7rem 1rem!important}
+main>section.fawaz-home-hero figure figcaption span{color:rgba(255,255,255,.7)!important}
+main>section.fawaz-home-hero>.frame.mt-10{animation:fawazHeroVisual 1.15s .15s var(--ease) both}
 @keyframes fawazHeroVisual{from{opacity:0;transform:translateY(calc(-50% + 32px)) scale(.97);filter:blur(10px)}to{opacity:1;transform:translateY(-50%) scale(1);filter:blur(0)}}
 @keyframes fawazHeroCopy{from{opacity:0;transform:translateY(28px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
-main>section:first-child [data-reveal]{animation:fawazHeroCopy .9s var(--ease) both}
-main>section:first-child [data-reveal][style*="120ms"]{animation-delay:.12s}
-main>section:first-child [data-reveal][style*="200ms"]{animation-delay:.2s}
-main>section:first-child [data-reveal][style*="260ms"]{animation-delay:.26s}
+main>section.fawaz-home-hero [data-reveal]{animation:fawazHeroCopy .9s var(--ease) both}
+main>section.fawaz-home-hero [data-reveal][style*="120ms"]{animation-delay:.12s}
+main>section.fawaz-home-hero [data-reveal][style*="200ms"]{animation-delay:.2s}
+main>section.fawaz-home-hero [data-reveal][style*="260ms"]{animation-delay:.26s}
 /* Section rhythm, elegant cards, and interactive details */
 main>section:not(:first-child){position:relative;scroll-margin-top:110px;padding-block:clamp(3.5rem,7vw,6.5rem)!important}
 main>section:not(:first-child):before{content:"";position:absolute;top:0;inset-inline-start:0;width:clamp(60px,9vw,140px);height:2px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:right;transition:transform 1s var(--ease)}
@@ -142,24 +142,24 @@ main>section:not(:first-child).fawaz-visible:before{animation:fawazAccentLine 1s
 [data-reveal] .card,[data-reveal] .service-card{transition-delay:var(--d,0ms)}
 /* Mobile */
 @media(max-width:1023px){
- main>section:first-child>.frame:first-child{padding-inline:24px!important}
- main>section:first-child>.frame.mt-10{position:relative;inset:auto;width:auto;max-width:720px;margin:0 auto 2rem!important;padding-inline:24px;transform:none}
- main>section:first-child figure{transform:none}
- main>section:first-child figure img{height:clamp(230px,48vw,360px)!important}
- main>section:first-child>.frame:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+ main>section.fawaz-home-hero>.frame:first-child{padding-inline:24px!important}
+ main>section.fawaz-home-hero>.frame.mt-10{position:relative;inset:auto;width:auto;max-width:720px;margin:0 auto 2rem!important;padding-inline:24px;transform:none}
+ main>section.fawaz-home-hero figure{transform:none}
+ main>section.fawaz-home-hero figure img{height:clamp(230px,48vw,360px)!important}
+ main>section.fawaz-home-hero>.frame:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:767px){
  body{font-size:15.5px}
  .frame{padding-inline:18px}
  .d1{font-size:clamp(2.65rem,11vw,4rem);line-height:1.35}
  .d2{font-size:clamp(1.9rem,8vw,2.65rem)}
- main>section:first-child>.frame:first-child{padding-top:1.2rem!important;padding-bottom:1.3rem!important}
- main>section:first-child>.frame:first-child>.grid{padding-top:1.5rem!important}
- main>section:first-child .d1{max-width:100%}
- main>section:first-child>.frame:first-child dl{gap:1rem;margin-top:1.5rem!important}
- main>section:first-child>.frame.mt-10{padding-inline:18px;margin-bottom:1.5rem!important}
- main>section:first-child figure{border-radius:8px 36px 8px 8px!important;box-shadow:10px 12px 0 rgba(181,138,84,.14),0 22px 44px rgba(32,53,68,.14)!important}
- main>section:first-child figure img{height:230px!important}
+ main>section.fawaz-home-hero>.frame:first-child{padding-top:1.2rem!important;padding-bottom:1.3rem!important}
+ main>section.fawaz-home-hero>.frame:first-child>.grid{padding-top:1.5rem!important}
+ main>section.fawaz-home-hero .d1{max-width:100%}
+ main>section.fawaz-home-hero>.frame:first-child dl{gap:1rem;margin-top:1.5rem!important}
+ main>section.fawaz-home-hero>.frame.mt-10{padding-inline:18px;margin-bottom:1.5rem!important}
+ main>section.fawaz-home-hero figure{border-radius:8px 36px 8px 8px!important;box-shadow:10px 12px 0 rgba(181,138,84,.14),0 22px 44px rgba(32,53,68,.14)!important}
+ main>section.fawaz-home-hero figure img{height:230px!important}
  main>section:not(:first-child){padding-block:3.2rem!important}
  .fawaz-role-options>button{min-height:118px;padding:1rem!important}
  .fawaz-role-panel{padding:1.25rem!important}
@@ -201,14 +201,14 @@ header nav a:hover,header nav a[aria-current=page]{color:#946b3d!important}
 .fawaz-wordmark .wordmark-copy small{font-size:9px;letter-spacing:.18em;color:#71837a!important}
 header .fawaz-wordmark .wordmark-copy>span:first-child{color:#173b3b!important}
 /* HERO: two independent columns. No absolute image behind text. */
-main>section:first-child{
+main>section.fawaz-home-hero{
  display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)!important;
  grid-template-rows:minmax(650px,auto)!important;align-items:stretch!important;
  min-height:0!important;height:auto!important;overflow:hidden!important;isolation:isolate;
  background:linear-gradient(135deg,#fbfaf5 0%,#f1f1e8 56%,#e8eee8 100%)!important;
  border-bottom:1px solid var(--line)!important;position:relative
 }
-main>section:first-child:before{
+main>section.fawaz-home-hero:before{
  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
  background:radial-gradient(circle at 9% 15%,rgba(181,138,84,.18),transparent 20%),
  radial-gradient(circle at 88% 85%,rgba(40,86,83,.12),transparent 26%),
@@ -217,82 +217,82 @@ main>section:first-child:before{
  background-size:auto,auto,68px 68px,68px 68px;
  mask-image:linear-gradient(135deg,#000 5%,transparent 84%)
 }
-main>section:first-child>.frame:first-child{
+main>section.fawaz-home-hero>.frame:first-child{
  grid-column:1;grid-row:1;position:relative;z-index:2;width:100%;max-width:none;
  display:flex;flex-direction:column;justify-content:center;
  padding:clamp(2rem,4vw,4.5rem) clamp(1.5rem,4.2vw,4.8rem)!important;
 }
-main>section:first-child>.frame:first-child>.flex:first-child{
+main>section.fawaz-home-hero>.frame:first-child>.flex:first-child{
  width:100%;padding-bottom:1rem!important;border-color:var(--line)!important
 }
-main>section:first-child>.frame:first-child>.grid{
+main>section.fawaz-home-hero>.frame:first-child>.grid{
  display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;
  align-items:center!important;gap:clamp(1.3rem,2.5vw,2.7rem)!important;
  padding-top:clamp(2rem,4vh,3.5rem)!important
 }
-main>section:first-child>.frame:first-child>.grid>div:first-child,
-main>section:first-child>.frame:first-child>.grid>div:nth-child(2){
+main>section.fawaz-home-hero>.frame:first-child>.grid>div:first-child,
+main>section.fawaz-home-hero>.frame:first-child>.grid>div:nth-child(2){
  grid-column:auto!important;grid-row:auto!important;max-width:none!important;min-width:0
 }
-main>section:first-child .d1{
+main>section.fawaz-home-hero .d1{
  max-width:9.5ch!important;margin:0!important;font-size:clamp(2.75rem,4.4vw,5rem)!important;
  line-height:1.38!important;letter-spacing:-.055em!important;color:#173b3b!important;
  text-wrap:balance
 }
-main>section:first-child .d1 .text-accent{color:#a97943!important}
-main>section:first-child .lead{
+main>section.fawaz-home-hero .d1 .text-accent{color:#a97943!important}
+main>section.fawaz-home-hero .lead{
  max-width:31rem!important;font-size:clamp(.98rem,1.12vw,1.12rem)!important;
  line-height:2.15!important;color:#526761!important
 }
-main>section:first-child .grid.gap-9{align-items:center!important}
-main>section:first-child .mt-7.flex{gap:.75rem!important}
-main>section:first-child .btn{min-height:54px;padding-inline:1.55rem!important;border-radius:2px!important}
-main>section:first-child>.frame:first-child dl{
+main>section.fawaz-home-hero .grid.gap-9{align-items:center!important}
+main>section.fawaz-home-hero .mt-7.flex{gap:.75rem!important}
+main>section.fawaz-home-hero .btn{min-height:54px;padding-inline:1.55rem!important;border-radius:2px!important}
+main>section.fawaz-home-hero>.frame:first-child dl{
  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
  gap:1rem 1.6rem!important;margin-top:clamp(2rem,4vh,3.5rem)!important;
  padding-top:1.5rem!important;border-top:1px solid var(--line)!important
 }
-main>section:first-child>.frame:first-child dl>div{position:relative;padding-inline-start:1rem}
-main>section:first-child>.frame:first-child dl>div:before{content:"";position:absolute;inset-inline-start:0;top:.35rem;bottom:.35rem;width:2px;background:linear-gradient(#b58a54,rgba(181,138,84,.08))}
-main>section:first-child>.frame:first-child dl dt{font-size:10px!important;color:#8c7558!important;letter-spacing:.07em}
-main>section:first-child>.frame:first-child dl dd{font-size:13px!important;color:#315653!important;line-height:1.85!important}
-main>section:first-child>.frame.mt-10{
+main>section.fawaz-home-hero>.frame:first-child dl>div{position:relative;padding-inline-start:1rem}
+main>section.fawaz-home-hero>.frame:first-child dl>div:before{content:"";position:absolute;inset-inline-start:0;top:.35rem;bottom:.35rem;width:2px;background:linear-gradient(#b58a54,rgba(181,138,84,.08))}
+main>section.fawaz-home-hero>.frame:first-child dl dt{font-size:10px!important;color:#8c7558!important;letter-spacing:.07em}
+main>section.fawaz-home-hero>.frame:first-child dl dd{font-size:13px!important;color:#315653!important;line-height:1.85!important}
+main>section.fawaz-home-hero>.frame.mt-10{
  grid-column:2;grid-row:1;position:relative!important;inset:auto!important;
  align-self:stretch;width:auto!important;max-width:none!important;
  margin:0!important;padding:clamp(2rem,4vw,4rem) clamp(1.4rem,3vw,3.5rem) clamp(2rem,4vw,4rem) 0!important;
  display:flex;align-items:center;z-index:1;transform:none!important
 }
-main>section:first-child figure{
+main>section.fawaz-home-hero figure{
  width:100%;margin:0!important;position:relative;overflow:hidden!important;
  border:1px solid rgba(255,255,255,.85)!important;border-radius:5px 76px 5px 5px!important;
  background:#d9ded6!important;box-shadow:24px 24px 0 rgba(181,138,84,.16),0 34px 80px rgba(23,59,59,.2)!important;
  transform:none!important;animation:fawazImageReveal 1.15s .18s var(--ease) both!important
 }
-main>section:first-child figure:before{
+main>section.fawaz-home-hero figure:before{
  content:"";position:absolute;z-index:2;inset:14px;border:1px solid rgba(255,255,255,.36);
  border-radius:2px 58px 2px 2px;pointer-events:none
 }
-main>section:first-child figure:after{
+main>section.fawaz-home-hero figure:after{
  content:"";position:absolute;z-index:1;inset:0;pointer-events:none;
  background:linear-gradient(180deg,rgba(17,48,48,.02) 40%,rgba(17,48,48,.22) 100%)
 }
-main>section:first-child figure img{
+main>section.fawaz-home-hero figure img{
  display:block;width:100%;height:clamp(390px,43vw,590px)!important;max-height:none!important;
  object-fit:cover;object-position:center 48%;filter:saturate(.74) contrast(1.06);
  transition:transform 1.2s var(--ease),filter .8s!important
 }
-main>section:first-child figure:hover img{transform:scale(1.045)!important;filter:saturate(.98) contrast(1.04)}
-main>section:first-child figure figcaption{
+main>section.fawaz-home-hero figure:hover img{transform:scale(1.045)!important;filter:saturate(.98) contrast(1.04)}
+main>section.fawaz-home-hero figure figcaption{
  position:relative;z-index:3;display:flex;align-items:center;padding:.9rem 1.15rem!important;
  background:#173b3b!important;color:#fff!important;border:0!important
 }
-main>section:first-child figure figcaption span{color:rgba(255,255,255,.75)!important}
+main>section.fawaz-home-hero figure figcaption span{color:rgba(255,255,255,.75)!important}
 @keyframes fawazImageReveal{from{opacity:0;transform:translateY(26px) scale(.97);filter:blur(12px)}to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes fawazTextReveal{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
-main>section:first-child [data-reveal]{animation:fawazTextReveal .8s var(--ease) both!important}
-main>section:first-child [data-reveal][style*="120ms"]{animation-delay:.12s!important}
-main>section:first-child [data-reveal][style*="200ms"]{animation-delay:.2s!important}
-main>section:first-child [data-reveal][style*="260ms"]{animation-delay:.26s!important}
+main>section.fawaz-home-hero [data-reveal]{animation:fawazTextReveal .8s var(--ease) both!important}
+main>section.fawaz-home-hero [data-reveal][style*="120ms"]{animation-delay:.12s!important}
+main>section.fawaz-home-hero [data-reveal][style*="200ms"]{animation-delay:.2s!important}
+main>section.fawaz-home-hero [data-reveal][style*="260ms"]{animation-delay:.26s!important}
 /* Make the rest of the page feel art-directed, not like a document. */
 main>section:not(:first-child){
  position:relative;isolation:isolate;scroll-margin-top:105px;
@@ -391,32 +391,32 @@ footer .btn-inverse{background:#f6f3eb!important;color:#173b3b!important;border-
 footer .btn-inverse:hover{background:#b58a54!important;color:#fff!important;border-color:#b58a54!important}
 /* Tablet and mobile: deliberately stack, never overlap or clip. */
 @media(max-width:1100px){
- main>section:first-child{display:flex!important;flex-direction:column!important;min-height:0!important}
- main>section:first-child>.frame:first-child{width:100%;padding:2rem clamp(1.25rem,4vw,3rem) 1.5rem!important}
- main>section:first-child>.frame:first-child>.grid{grid-template-columns:1fr!important;gap:1.4rem!important;padding-top:1.7rem!important}
- main>section:first-child>.frame:first-child>.grid>div:first-child{max-width:100%!important}
- main>section:first-child .d1{max-width:100%!important;font-size:clamp(2.8rem,6.5vw,4.5rem)!important}
- main>section:first-child>.frame:first-child dl{margin-top:1.8rem!important}
- main>section:first-child>.frame.mt-10{position:relative!important;inset:auto!important;width:100%!important;max-width:none!important;margin:0!important;padding:1rem clamp(1.25rem,4vw,3rem) 3rem!important;transform:none!important}
- main>section:first-child figure{width:100%;border-radius:5px 52px 5px 5px!important}
- main>section:first-child figure img{height:clamp(280px,48vw,430px)!important}
+ main>section.fawaz-home-hero{display:flex!important;flex-direction:column!important;min-height:0!important}
+ main>section.fawaz-home-hero>.frame:first-child{width:100%;padding:2rem clamp(1.25rem,4vw,3rem) 1.5rem!important}
+ main>section.fawaz-home-hero>.frame:first-child>.grid{grid-template-columns:1fr!important;gap:1.4rem!important;padding-top:1.7rem!important}
+ main>section.fawaz-home-hero>.frame:first-child>.grid>div:first-child{max-width:100%!important}
+ main>section.fawaz-home-hero .d1{max-width:100%!important;font-size:clamp(2.8rem,6.5vw,4.5rem)!important}
+ main>section.fawaz-home-hero>.frame:first-child dl{margin-top:1.8rem!important}
+ main>section.fawaz-home-hero>.frame.mt-10{position:relative!important;inset:auto!important;width:100%!important;max-width:none!important;margin:0!important;padding:1rem clamp(1.25rem,4vw,3rem) 3rem!important;transform:none!important}
+ main>section.fawaz-home-hero figure{width:100%;border-radius:5px 52px 5px 5px!important}
+ main>section.fawaz-home-hero figure img{height:clamp(280px,48vw,430px)!important}
 }
 @media(max-width:767px){
  .frame{padding-inline:18px}
  header .fawaz-mark{width:44px;height:44px}
  header nav a{font-size:14px!important}
- main>section:first-child>.frame:first-child{padding:1.2rem 18px 1rem!important}
- main>section:first-child>.frame:first-child>.flex:first-child{gap:.5rem!important;align-items:flex-start!important}
- main>section:first-child>.frame:first-child>.flex:first-child p{font-size:9px!important}
- main>section:first-child>.frame:first-child>.grid{padding-top:1.3rem!important}
- main>section:first-child .d1{font-size:clamp(2.45rem,11vw,3.65rem)!important;line-height:1.45!important}
- main>section:first-child .lead{font-size:15px!important;line-height:2!important}
- main>section:first-child .mt-7.flex{margin-top:1.3rem!important}
- main>section:first-child>.frame:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.85rem!important;margin-top:1.5rem!important;padding-top:1rem!important}
- main>section:first-child>.frame:first-child dl dd{font-size:12px!important}
- main>section:first-child>.frame.mt-10{padding:1rem 18px 2.5rem!important}
- main>section:first-child figure{border-radius:4px 34px 4px 4px!important;box-shadow:12px 13px 0 rgba(181,138,84,.14),0 22px 44px rgba(23,59,59,.14)!important}
- main>section:first-child figure img{height:240px!important}
+ main>section.fawaz-home-hero>.frame:first-child{padding:1.2rem 18px 1rem!important}
+ main>section.fawaz-home-hero>.frame:first-child>.flex:first-child{gap:.5rem!important;align-items:flex-start!important}
+ main>section.fawaz-home-hero>.frame:first-child>.flex:first-child p{font-size:9px!important}
+ main>section.fawaz-home-hero>.frame:first-child>.grid{padding-top:1.3rem!important}
+ main>section.fawaz-home-hero .d1{font-size:clamp(2.45rem,11vw,3.65rem)!important;line-height:1.45!important}
+ main>section.fawaz-home-hero .lead{font-size:15px!important;line-height:2!important}
+ main>section.fawaz-home-hero .mt-7.flex{margin-top:1.3rem!important}
+ main>section.fawaz-home-hero>.frame:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.85rem!important;margin-top:1.5rem!important;padding-top:1rem!important}
+ main>section.fawaz-home-hero>.frame:first-child dl dd{font-size:12px!important}
+ main>section.fawaz-home-hero>.frame.mt-10{padding:1rem 18px 2.5rem!important}
+ main>section.fawaz-home-hero figure{border-radius:4px 34px 4px 4px!important;box-shadow:12px 13px 0 rgba(181,138,84,.14),0 22px 44px rgba(23,59,59,.14)!important}
+ main>section.fawaz-home-hero figure img{height:240px!important}
  main>section:not(:first-child){padding-block:3.6rem!important}
  main>section:not(:first-child) .frame a.group{padding:1.4rem!important}
  .fawaz-role-options>button{min-height:130px!important;padding:1.1rem!important}
@@ -427,5 +427,5 @@ footer .btn-inverse:hover{background:#b58a54!important;color:#fff!important;bord
 }
 @media(prefers-reduced-motion:reduce){
  html:before{transform:none!important}
- main>section:first-child [data-reveal],main>section:first-child figure{animation:none!important}
+ main>section.fawaz-home-hero [data-reveal],main>section.fawaz-home-hero figure{animation:none!important}
 }
