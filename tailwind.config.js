@@ -11,10 +11,10 @@ module.exports = {
       fontFamily: {
         display: ['var(--font-display)', 'serif'],
         body: ['var(--font-body)', 'sans-serif'],
-        mono: ['var(--font-body)', 'sans-serif'],
+        mono: ['var(--font-mono)', 'monospace'],
       },
       maxWidth: { frame: '1440px' },
-      boxShadow: { soft: '0 18px 40px -24px rgba(22,38,59,0.35)' },
+      boxShadow: { soft: '0 18px 40px -24px rgba(23,61,54,0.32)' },
     },
   },
   plugins: [],
