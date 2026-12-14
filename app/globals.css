@@ -7,15 +7,15 @@
   --font-display: 'Amiri';
   --font-body: 'Cairo';
   --font-mono: 'IBM Plex Mono';
-  --ink: #16263B;
-  --ink-soft: #2A3B52;
-  --paper: #FBFAF6;
-  --paper-2: #FFFFFF;
-  --accent: #A9884B;
-  --accent-deep: #8B6C33;
-  --hair: rgba(22, 38, 59, 0.14);
-  --hair-soft: rgba(22, 38, 59, 0.07);
-  --shadow-soft: 0 18px 40px -24px rgba(22, 38, 59, 0.35);
+  --ink: #173D36;
+  --ink-soft: #244B43;
+  --paper: #F8F5EE;
+  --paper-2: #FFFDF8;
+  --accent: #B98758;
+  --accent-deep: #8F6946;
+  --hair: rgba(23, 61, 54, 0.15);
+  --hair-soft: rgba(23, 61, 54, 0.07);
+  --shadow-soft: 0 18px 40px -24px rgba(23, 61, 54, 0.32);
 }
 
 @layer base {
