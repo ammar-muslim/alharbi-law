@@ -72,7 +72,7 @@ export default function ContactForm() {
         </label>
         <label className="block">
           <span className="mono mb-2 block text-ink/65">رقم الهاتف أو البريد للرد</span>
-          <input name="reach" required minLength={5} className="field" placeholder="وسيلة التواصل المناسبة" autoComplete="email" />
+          <input name="reach" required minLength={5} className="field" placeholder="وسيلة التواصل المناسبة" autoComplete="on" />
         </label>
         <label className="block sm:col-span-2">
           <span className="mono mb-2 block text-ink/65">نوع المسألة</span>
