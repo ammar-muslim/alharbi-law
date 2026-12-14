@@ -44,7 +44,7 @@ export default function Header() {
                 key={n.href}
                 href={n.href}
                 aria-current={isActive(n.href) ? 'page' : undefined}
-                className={`text-[13.5px] no-underline transition-none hover:text-accent ${
+                className={`text-[13.5px] no-underline transition-colors duration-300 ${
                   isActive(n.href) ? 'text-accent' : 'text-ink/80'
                 }`}
               >
