@@ -4,10 +4,9 @@ import RoleSwitch from '../components/RoleSwitch';
 import RoleServices from '../components/RoleServices';
 import RoleFaq from '../components/RoleFaq';
 import ScrollNarrative from '../components/ScrollNarrative';
-import { site, a } from '../lib/site';
+import { site } from '../lib/site';
 import { process } from '../lib/team';
 import { articles } from '../lib/articles';
-import { images } from '../lib/images';
 import { cases } from '../lib/cases';
 
 const ticker = [
