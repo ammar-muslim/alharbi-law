@@ -12,7 +12,7 @@ const prompts=[
 function ChatPreview({id,onClose,selected,onSelect}) {
  const href=site.whatsapp.split('?')[0]+'?text='+encodeURIComponent(prompts[selected].text);
  return <section id={id} role="dialog" aria-label="خيارات التواصل عبر واتساب" className="fawaz-wa-card">
-  <header className="fawaz-wa-head"><span className="fawaz-wa-symbol">ف</span><span className="fawaz-wa-heading"><b>مكتب الفواز</b><small>اختر موضوع رسالتك</small></span><span className="fawaz-wa-status">متاح للتواصل</span><button type="button" onClick={onClose} aria-label="إغلاق">×</button></header>
+  <header className="fawaz-wa-head"><span className="fawaz-wa-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 25V13.5C7 8.8 10.8 5 15.5 5h1C21.2 5 25 8.8 25 13.5V25M11 25v-9.5a5 5 0 0 1 5-5h0a5 5 0 0 1 5 5V25M5 27h22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg></span><span className="fawaz-wa-heading"><b>مكتب الفواز</b><small>اختر موضوع رسالتك</small></span><span className="fawaz-wa-status">متاح للتواصل</span><button type="button" onClick={onClose} aria-label="إغلاق">×</button></header>
   <div className="fawaz-wa-body"><p className="fawaz-wa-kicker">كيف يمكننا مساعدتك؟</p>
    <div className="fawaz-wa-options">{prompts.map((item,i)=><button key={item.label} type="button" className={selected===i?'is-selected':''} onClick={()=>onSelect(i)}><span>0{i+1}</span>{item.label}<i>↗</i></button>)}</div>
    <div className="fawaz-wa-preview"><small>معاينة الرسالة</small><p>{prompts[selected].text}</p><span>لن تُرسل الرسالة إلا بعد انتقالك إلى واتساب والضغط على إرسال.</span></div>
