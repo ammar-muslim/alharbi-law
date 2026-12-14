@@ -1,12 +1,12 @@
 import Link from 'next/link';
-import { cases, stats, testimonials } from '../../lib/cases';
+import { cases, stats } from '../../lib/cases';
 import { site } from '../../lib/site';
 import Count from '../../components/Count';
 
 export const metadata = {
   title: 'ملفات ونتائج',
   description:
-    'ثلاثة ملفات من التحكيم الإنشائي: نوع النزاع، وحجم العقد، ومدة الملف، والنتيجة — بأرقام لا بعبارات عامة.',
+    'نماذج توضيحية لطبيعة ملفات التحكيم الإنشائي ومطالبات التأخير ومراجعة عقود المقاولات.',
 };
 
 export default function CasesPage() {
@@ -18,11 +18,10 @@ export default function CasesPage() {
             <Link href="/" className="ulink">الرئيسية</Link> / ملفات
           </p>
           <h1 className="d1 mt-6 max-w-3xl">
-            ثلاثة ملفات، <span className="text-accent">بأرقامها</span>.
+            نماذج ملفات، <span className="text-accent">ومنهج واضح</span>.
           </h1>
           <p className="lead mt-6 max-w-2xl">
-            كل ملف هنا مجهول الهوية: القطاع، والحجم، والمدة، والنتيجة. بلا أسماء عملاء وبلا تفاصيل
-            تُعرّف بأحد.
+            المحتوى التالي أمثلة افتراضية لشرح طريقة قراءة النزاع وبناء الملف، وليس عرضًا لقضايا فعلية أو وعدًا بنتيجة. تُستبدل هذه النماذج بملفات موثقة بعد اعتمادها من المكتب.
           </p>
         </div>
       </section>
@@ -67,27 +66,6 @@ export default function CasesPage() {
                   </div>
                 </div>
               </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t-2 border-ink py-9 md:py-12">
-        <div className="frame">
-          <p className="mono text-ink/58">شهادات / TESTIMONIALS</p>
-          <div className="mt-6 grid gap-0 border-t-2 border-ink md:grid-cols-3">
-            {testimonials.map((t, i) => (
-              <figure
-                key={t.role}
-                className={`border-b border-ink/20 py-6 md:py-8 ${
-                  i > 0 ? 'md:border-s md:border-ink/20 md:ps-6' : 'md:pe-6'
-                }`}
-              >
-                <blockquote className="text-[14.5px] leading-[1.95] text-ink/85">«{t.q}»</blockquote>
-                <figcaption className="mono mt-4 text-ink/60">
-                  {t.role} — {t.sector}
-                </figcaption>
-              </figure>
             ))}
           </div>
         </div>
