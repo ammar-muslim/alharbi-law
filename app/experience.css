@@ -924,3 +924,14 @@ h1,h2,h3{ text-wrap:pretty }
 .fawaz-hero-human figcaption{position:absolute;z-index:1;bottom:.55rem;inset-inline-start:.7rem;color:rgba(255,255,255,.78);font-size:9px;line-height:1.5}
 @media(max-width:767px){.fawaz-hero-human{height:150px}}
 @media(prefers-reduced-motion:reduce){.fawaz-hero-human img{transition:none!important}}
+
+
+/* Fawaz — add a credible regional human image to the first fold */
+.fawaz-hero-note{padding-top:1rem}
+.fawaz-hero-human{position:relative;width:100%;height:clamp(118px,16vh,164px);margin:0 0 1rem;overflow:hidden;border:1px solid rgba(229,196,154,.38);border-radius:3px;background:#263b36}
+.fawaz-hero-human:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(8,25,22,.8),transparent)}
+.fawaz-hero-human img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 34%;filter:saturate(.82) contrast(1.04);transition:transform 1.2s var(--ease)}
+.fawaz-hero-note:hover .fawaz-hero-human img{transform:scale(1.075)}
+.fawaz-hero-human figcaption{position:absolute;z-index:1;bottom:.55rem;inset-inline-start:.7rem;color:rgba(255,255,255,.78);font-size:9px;line-height:1.5}
+@media(max-width:767px){.fawaz-hero-human{height:150px}}
+@media(prefers-reduced-motion:reduce){.fawaz-hero-human img{transition:none!important}}
