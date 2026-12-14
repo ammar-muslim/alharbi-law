@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
-  <rect width="40" height="40" rx="10" fill="#16263B"/>
-  <text x="20" y="28.5" text-anchor="middle" font-family="Amiri, Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#A9884B">ف</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="15" fill="#17332F"/>
+  <path d="M11 54V30.5C11 18.1 20.8 8 33 8h.5C45.4 8 54 17.2 54 29v25" fill="none" stroke="#F5F1E8" stroke-width="2.8" stroke-linecap="square"/>
+  <path d="M19 54V33.5c0-7.2 5.8-13 13-13h5.5c6.5 0 11.5 4.8 11.5 11.2 0 6.6-5 11.3-12.1 11.3H20" fill="none" stroke="#BD8752" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 54h31" fill="none" stroke="#F5F1E8" stroke-width="1.7" opacity=".8"/>
+  <circle cx="43.5" cy="11.5" r="3.7" fill="#E5C49A"/>
 </svg>
