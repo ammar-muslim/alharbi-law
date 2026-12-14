@@ -61,7 +61,7 @@ main>section:first-child>.frame:first-child>.grid>div:first-child>div:first-chil
 main>section:first-child .d1{max-width:12ch;margin-inline-start:auto}
 main>section:first-child .lead{max-width:34rem;font-size:clamp(1rem,1.25vw,1.2rem)}
 main>section:first-child>.frame:first-child dl{margin-top:clamp(1.6rem,3vh,2.5rem)!important;padding-top:1.1rem;border-color:var(--line)!important;grid-template-columns:repeat(2,minmax(0,1fr))}
-main>section:first-child>.frame.mt-10{position:absolute;z-index:1;inset-inline-start:clamp(20px,5vw,72px);top:50%;transform:translateY(-50%);width:clamp(280px,37vw,540px);margin:0!important}
+main>section:first-child>.frame.mt-10{position:absolute;z-index:1;inset-inline-end:clamp(20px,5vw,72px);top:50%;transform:translateY(-50%);width:clamp(280px,37vw,540px);margin:0!important}
 main>section:first-child figure{border:1px solid rgba(255,255,255,.8)!important;border-radius:8px 64px 8px 8px!important;overflow:hidden;box-shadow:22px 22px 0 rgba(181,138,84,.16),0 34px 75px rgba(32,53,68,.2)!important;transform:perspective(1000px) rotateY(2deg)}
 main>section:first-child figure:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(255,255,255,.5);background:linear-gradient(145deg,rgba(255,255,255,.2),transparent 42%)}
 main>section:first-child figure img{width:100%;height:clamp(250px,38vw,470px)!important;max-height:none!important;object-fit:cover;filter:saturate(.72) contrast(1.06);transition:transform 1.2s var(--ease),filter .8s}
