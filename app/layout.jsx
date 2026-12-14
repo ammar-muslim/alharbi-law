@@ -1,6 +1,5 @@
 import './globals.css';
 import './experience.css';
-import { Amiri, Cairo } from 'next/font/google';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import RevealEngine from '../components/RevealEngine';
@@ -8,9 +7,6 @@ import WhatsAppFab from '../components/WhatsAppFab';
 import { RoleProvider } from '../components/RoleProvider';
 import { site } from '../lib/site';
 
-const display = Amiri({ subsets: ['arabic', 'latin'], weight: ['400', '700'], variable: '--font-display', display: 'swap' });
-const body = Cairo({ subsets: ['arabic', 'latin'], weight: ['300', '400', '500', '600', '700'], variable: '--font-body', display: 'swap' });
-const mono = Cairo({ subsets: ['arabic', 'latin'], weight: ['600'], variable: '--font-mono', display: 'swap' });
 const SITE_URL = 'https://ammar-muslim.github.io/alharbi-law';
 
 export const metadata = {
@@ -32,11 +28,11 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="ar" dir="rtl" className={display.variable + ' ' + body.variable + ' ' + mono.variable}>
+    <html lang="ar" dir="rtl">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
