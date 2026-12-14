@@ -1100,3 +1100,10 @@ main>section.fawaz-home-hero:before{display:none!important}
  .fawaz-about-portrait{width:min(100%,360px)!important}
  .fawaz-about-portrait img{aspect-ratio:4/5!important;max-height:430px!important;object-position:center 20%!important}
 }
+
+/* WhatsApp trigger: a deliberate plus-to-close control in the brand palette. */
+.fawaz-wa-trigger{background:#173D36!important;color:#fff!important;border-color:rgba(229,196,154,.48)!important}
+.fawaz-wa-trigger i{width:24px!important;height:24px!important;border:1px solid rgba(229,196,154,.6)!important;background:rgba(229,196,154,.12)!important;color:#E5C49A!important;font-size:18px!important;line-height:1!important;font-weight:500!important;transition:transform .35s var(--ease),background .35s,color .35s!important}
+.fawaz-wa-trigger[aria-expanded="true"] i{transform:rotate(45deg)!important;background:#E5C49A!important;color:#173D36!important}
+.fawaz-wa-trigger:hover,.fawaz-wa-trigger:focus-visible{background:#244B43!important;color:#fff!important;border-color:#E5C49A!important}
+.fawaz-wa-trigger:hover i,.fawaz-wa-trigger:focus-visible i{background:#E5C49A!important;color:#173D36!important;border-color:#E5C49A!important}
