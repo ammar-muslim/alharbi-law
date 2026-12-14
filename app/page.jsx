@@ -26,81 +26,67 @@ const ticker = ['تحكيم إنشائي', 'مطالبات تأخير', 'تمد�
 export default function Home() {
   return (
     <>
-      {/* ---------- hero ---------- */}
-      <section className="fawaz-home-hero border-b-2 border-ink">
-        <div className="frame pt-6 md:pt-9">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-ink/15 pb-3">
-            <p className="mono text-ink/62">مكتب فردي متخصص — الرياض</p>
-            <p className="mono text-ink/62" dir="ltr">EST. 2014 / 24.7736°N 46.6423°E</p>
-          </div>
-
-          <div className="grid gap-9 pt-7 md:pt-9 lg:grid-cols-12 lg:gap-8">
-            <div className="lg:col-span-7">
-              <div className="mb-6 flex items-center gap-2" data-reveal>
-                <span aria-hidden className="h-2 w-2 bg-accent" />
-                <p className="mono text-ink/65">ARBITRATION / CONSTRUCTION DISPUTES</p>
-              </div>
-              <h1 className="d1" data-reveal>
-                النزاع يُقرأ
-                <br />
-                كسجل، <span className="text-accent">لا كخطابة.</span>
-              </h1>
-            </div>
-            <div className="lg:col-span-5 lg:pt-2">
-              <p className="lead max-w-md" data-reveal style={{ '--d': '120ms' }}>
-                مكتب فردي في الرياض يعمل مع المقاولين والمالكين والاستشاريين في نزاعات المشاريع:
-                التحكيم، ومطالبات التأخير، وعقود تُراجع قبل أن تُوقَّع.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3" data-reveal style={{ '--d': '200ms' }}>
-                <a href={site.whatsapp} className="btn btn-accent" rel="noopener">
-                  واتساب
-                </a>
-                <Link href="/contact" className="btn">اكتب المسألة</Link>
-              </div>
-              <div className="mt-10 hidden lg:block" data-reveal style={{ '--d': '260ms' }}>
-                <p className="mono text-ink/58">لمن أعمل</p>
-                <ul className="mt-3 border-t border-ink/20">
-                  {roles.map((r) => (
-                    <li key={r.id} className="flex items-baseline justify-between gap-4 border-b border-ink/15 py-2">
-                      <span className="text-[13px] text-ink/80">{r.full}</span>
-                      <span className="mono text-ink/58" dir="ltr">{r.code}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-5 border-t-2 border-ink pt-5 sm:grid-cols-4 md:mt-14" data-reveal>
-            {[
-              ['التخصص', 'تحكيم ومنازعات إنشاءات'],
-              ['الموقع', 'الرياض — حي الصحافة'],
-              ['ساعات العمل', 'الأحد – الخميس ٩:٠٠ – ١٨:٠٠'],
-              ['الملفات', '٦ ملفات كحد أقصى'],
-            ].map(([k, v]) => (
-              <div key={k}>
-                <dt className="mono text-ink/58">{k}</dt>
-                <dd className="mt-1.5 text-[13.5px] leading-[1.7] text-ink/85">{v}</dd>
-              </div>
-            ))}
-          </dl>
+      {/* ---------- cinematic hero ---------- */}
+      <section className="fawaz-home-hero">
+        <div className="fawaz-hero-backdrop" aria-hidden="true">
+          <img src={a(images.hero.file)} alt="" fetchPriority="high" />
+          <span className="fawaz-hero-shade" />
+          <span className="fawaz-hero-grid" />
+          <span className="fawaz-hero-orbit fawaz-hero-orbit--one" />
+          <span className="fawaz-hero-orbit fawaz-hero-orbit--two" />
         </div>
+        <div className="frame fawaz-hero-content">
+          <div className="fawaz-hero-topline">
+            <span className="fawaz-hero-kicker"><i /> مكتب متخصص في التحكيم ومنازعات الإنشاءات</span>
+            <span className="fawaz-hero-location" dir="ltr">RIYADH · EST. 2014</span>
+          </div>
 
-        <div className="frame mt-10 md:mt-14">
-          <figure className="overflow-hidden rounded-2xl border border-ink/10 shadow-soft" data-reveal>
-            <img data-parallax="6"
-              src={a(images.hero.file)}
-              alt={images.hero.alt}
-              width={images.hero.w}
-              height={images.hero.h}
-              className="aspect-[16/9] w-full object-cover md:aspect-[21/8]"
-              fetchPriority="high"
-            />
-            <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-ink px-3 py-2">
-              <span className="mono text-ink/62">{images.hero.caption}</span>
-              <span className="mono text-ink/62" dir="ltr">UNSPLASH</span>
-            </figcaption>
-          </figure>
+          <div className="fawaz-hero-main">
+            <div className="fawaz-hero-copy">
+              <p className="fawaz-hero-eyebrow" data-reveal>CONSTRUCTION DISPUTES / ARBITRATION</p>
+              <h1 className="fawaz-hero-title" data-reveal>
+                الوقائع أولًا.
+                <br />
+                <span>والحُجّة في <em>التفاصيل.</em></span>
+              </h1>
+              <p className="fawaz-hero-lead" data-reveal style={{ '--d': '120ms' }}>
+                نعمل مع المقاولين والمالكين والاستشاريين على نزاعات المشاريع، من قراءة العقد وسجلّ التنفيذ إلى بناء المطالبة وإدارة التحكيم.
+              </p>
+              <div className="fawaz-hero-actions" data-reveal style={{ '--d': '200ms' }}>
+                <a href={site.whatsapp} className="fawaz-action-primary" target="_blank" rel="noopener noreferrer">
+                  <span>ابدأ محادثة</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+                </a>
+                <Link href="/services" className="fawaz-action-secondary">
+                  استكشف مجالات العمل
+                  <span aria-hidden="true">←</span>
+                </Link>
+              </div>
+              <div className="fawaz-hero-facts" data-reveal style={{ '--d': '280ms' }}>
+                <div><span>01</span><b>تحكيم إنشائي</b></div>
+                <div><span>02</span><b>مطالبات التأخير</b></div>
+                <div><span>03</span><b>عقود المقاولات</b></div>
+              </div>
+            </div>
+
+            <aside className="fawaz-hero-note" data-reveal style={{ '--d': '320ms' }}>
+              <div className="fawaz-hero-note-head">
+                <span>منهج العمل</span>
+                <span dir="ltr">01 — 04</span>
+              </div>
+              <div className="fawaz-hero-note-mark" aria-hidden="true">ف</div>
+              <p className="fawaz-hero-note-title">كل مستند له موضع. وكل مطالبة لها سند.</p>
+              <p className="fawaz-hero-note-copy">نرتّب الوقائع زمنيًا، ونربط كل ادعاء بما يؤيده من عقد أو مراسلة أو سجل مشروع.</p>
+              <div className="fawaz-hero-note-foot">
+                <span>ملف واضح</span><i /><span>خطوة محسوبة</span>
+              </div>
+            </aside>
+          </div>
+
+          <div className="fawaz-hero-bottom">
+            <span className="fawaz-hero-scroll"><i /> SCROLL TO EXPLORE</span>
+            <span className="fawaz-hero-bottom-caption">الرياض — المملكة العربية السعودية</span>
+          </div>
         </div>
       </section>
 
@@ -258,10 +244,10 @@ export default function Home() {
           <SectionHead
             num="٠٤"
             label="CASES / ملفات"
-            title="ثلاثة ملفات، بأرقامها."
+            title="نماذج من طبيعة الملفات."
             href="/cases"
             hrefLabel="كل الملفات"
-            note="نوع النزاع، وحجم العقد، ومدة الملف، والنتيجة — بلا أسماء عملاء."
+            note="أمثلة توضيحية لطبيعة النزاعات التي تتطلب قراءة تعاقدية وفنية مترابطة."
           />
           <dl className="mt-8 grid grid-cols-2 border-t-2 border-ink md:grid-cols-4">
             {stats.map((s) => (
@@ -295,16 +281,17 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <div className="mt-10 grid gap-0 border-t-2 border-ink md:grid-cols-2">
-            {testimonials.slice(0, 2).map((t, i) => (
-              <figure
-                key={t.role}
-                className={`border-b border-ink/20 py-6 ${i > 0 ? 'md:border-s md:border-ink/20 md:ps-6' : 'md:pe-6'}`}
-              >
-                <blockquote className="text-[14px] leading-[1.95] text-ink/80">«{t.q}»</blockquote>
-                <figcaption className="mono mt-3 text-ink/58">{t.role} — {t.sector}</figcaption>
-              </figure>
-            ))}
+          <div className="fawaz-deliverables" data-reveal>
+            <article className="fawaz-deliverable">
+              <span className="fawaz-deliverable-index">A / DOCUMENT</span>
+              <h3>تقييم مكتوب للموقف</h3>
+              <p>ملخص للوقائع، والنقاط التي تحتاج إلى إثبات، والخيارات المتاحة قبل اختيار مسار الإجراء.</p>
+            </article>
+            <article className="fawaz-deliverable">
+              <span className="fawaz-deliverable-index">B / RECORD</span>
+              <h3>سجل أدلة مرتب</h3>
+              <p>تسلسل زمني يربط المراسلات ومحاضر الاجتماعات وأوامر التغيير بأثرها على المشروع.</p>
+            </article>
           </div>
         </div>
       </section>
@@ -387,23 +374,23 @@ export default function Home() {
       </section>
 
       {/* ---------- cta ---------- */}
-      <section className="border-t-2 border-ink bg-ink text-paper">
-        <div className="frame py-14 md:py-20">
+      <section className="fawaz-final-cta">
+        <div className="frame fawaz-final-cta-inner">
           <div className="grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <p className="mono text-paper/62">START / ابدأ</p>
-              <h2 className="d2 mt-4 max-w-xl text-paper">اكتب المسألة في سطرين.</h2>
-              <p className="mt-4 max-w-xl text-[15px] leading-[2] text-paper/70">
+              <p className="fawaz-final-cta-kicker">START / ابدأ</p>
+              <h2 className="d2 mt-4 max-w-xl">ابدأ من الوقائع، لا من التخمين.</h2>
+              <p className="fawaz-final-cta-copy mt-4 max-w-xl text-[15px] leading-[2]">
                 أقول لك بصراحة إن كان تخصصي مناسبًا لمسألتك أو تحتاج غيري.
                 المكالمة الأولى بلا مقابل، ولا تحتاج ترتيب أي مستند قبلها.
               </p>
             </div>
-            <div className="lg:col-span-5 lg:pt-12">
+            <div className="lg:col-span-5 lg:pt-12 fawaz-final-cta-side">
               <div className="flex flex-col gap-3 sm:flex-row">
-                <Link href="/contact" className="btn btn-inverse flex-1">اكتب المسألة</Link>
-                <a href={site.whatsapp} className="btn btn-ghost flex-1" rel="noopener">واتساب</a>
+                <Link href="/contact" className="fawaz-cta-contact flex-1">اكتب المسألة</Link>
+                <a href={site.whatsapp} className="fawaz-cta-whatsapp flex-1" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
               </div>
-              <dl className="mt-8 space-y-3 border-t border-paper/20 pt-5">
+              <dl className="fawaz-final-cta-details mt-8 space-y-3 pt-5">
                 <div className="flex items-baseline justify-between gap-4">
                   <dt className="mono text-paper/60">البريد</dt>
                   <dd className="mono text-paper/80" dir="ltr">{site.email}</dd>
