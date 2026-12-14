@@ -61,7 +61,7 @@ export default function Home() {
 
             <aside className="fawaz-hero-note" data-reveal style={{ '--d': '320ms' }}>
               <figure className="fawaz-hero-photo">
-                <img src="https://images.pexels.com/photos/7984482/pexels-photo-7984482.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="اجتماع مهني بين مختصين بزي خليجي لمراجعة مستندات العمل" loading="eager" />
+                <img src="https://images.pexels.com/photos/8939106/pexels-photo-8939106.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="اجتماع مهني بين مختصين بزي خليجي لمراجعة مستندات العمل" loading="eager" />
                 <figcaption><span>مراجعة مهنية للمستندات</span><small dir="ltr">CONTRACT REVIEW</small></figcaption>
               </figure>
               <div className="fawaz-hero-note-head">
