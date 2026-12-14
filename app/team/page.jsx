@@ -11,7 +11,7 @@ export default function TeamPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / فريق العمل</p>
+          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / المسؤوليات المهنية</p>
           <p className="mono mt-8 text-accent">RESPONSIBILITIES / توزيع المسؤوليات</p>
           <h1 className="d1 mt-5 max-w-4xl">تعرف من يتولى <span className="text-accent">كل جزء من الملف</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
