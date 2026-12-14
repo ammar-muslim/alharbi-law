@@ -31,7 +31,7 @@ export default function Home() {
         </div>
         <div className="frame fawaz-hero-content">
           <div className="fawaz-hero-topline">
-            <span className="fawaz-hero-kicker"><i /> مكتب متخصص في التحكيم ومنازعات الإنشاءات</span>
+            
             <span className="fawaz-hero-location" dir="ltr">RIYADH · SAUDI ARABIA</span>
           </div>
 
@@ -64,7 +64,11 @@ export default function Home() {
             </div>
 
             <aside className="fawaz-hero-note" data-reveal style={{ '--d': '320ms' }}>
-              <figure className="fawaz-hero-human"><img src="https://images.pexels.com/photos/34171662/pexels-photo-34171662.jpeg?auto=compress&cs=tinysrgb&w=900" alt="رجل بزي خليجي تقليدي في مشهد أعمال، صورة تمثيلية وليست عضوًا في المكتب" loading="eager" fetchPriority="high" /><figcaption>مشهد تمثيلي · بيئة الأعمال في المنطقة</figcaption></figure>
+              <div className="fawaz-hero-dossier" aria-hidden="true">
+                <div className="fawaz-dossier-top"><span>ملف المشروع</span><span dir="ltr">CASE / 01</span></div>
+                <div className="fawaz-dossier-lines"><i/><i/><i/><i/></div>
+                <div className="fawaz-dossier-bottom"><span>العقد</span><span>المراسلات</span><span>التواريخ</span></div>
+              </div>
               <div className="fawaz-hero-note-head">
                 <span>منهج العمل</span>
                 <span dir="ltr">01 — 04</span>
