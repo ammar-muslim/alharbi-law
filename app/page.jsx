@@ -37,7 +37,7 @@ export default function Home() {
 
           <div className="fawaz-hero-main">
             <div className="fawaz-hero-copy">
-              <p className="fawaz-hero-eyebrow" data-reveal>CONSTRUCTION DISPUTES / ARBITRATION</p>
+              
               <h1 className="fawaz-hero-title" data-reveal>
                 الوقائع أولًا.
                 <br />
