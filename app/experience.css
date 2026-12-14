@@ -1092,3 +1092,11 @@ main>section.fawaz-home-hero:before{display:none!important}
 .card p,.role-card p,.service-card p,.article-card p,.prose p,.fawaz-role-panel p,.fawaz-service-row p{font-size:15px!important;line-height:1.9!important}
 .fawaz-hero-bottom{font-size:11px!important}
 .fawaz-story-stage-top,.fawaz-story-stage-foot{font-size:10.5px!important}
+
+/* Keep the About portrait tall enough to show the person, not only the head covering. */
+.fawaz-about-portrait{width:min(100%,380px)!important;margin:1.5rem auto 0!important}
+.fawaz-about-portrait img{aspect-ratio:4/5!important;max-height:480px!important;object-fit:cover!important;object-position:center 22%!important}
+@media(max-width:767px){
+ .fawaz-about-portrait{width:min(100%,360px)!important}
+ .fawaz-about-portrait img{aspect-ratio:4/5!important;max-height:430px!important;object-position:center 20%!important}
+}
