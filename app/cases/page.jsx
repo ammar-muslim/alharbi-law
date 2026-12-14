@@ -16,7 +16,7 @@ export default function CasesPage() {
           <p className="mono mt-8 text-accent">ILLUSTRATIVE SCENARIOS / سيناريوهات توضيحية</p>
           <h1 className="d1 mt-5 max-w-4xl">كيف نقرأ <span className="text-accent">مسائل المشاريع</span>؟</h1>
           <p className="lead mt-6 max-w-2xl">
-            توضح هذه السيناريوهات أسئلة الفحص والمستندات التي قد تكون ذات صلة، ولا تُعرض بوصفها وقائع ملف محدد أو ضمانًا لنتيجة أي نزاع.
+            توضح هذه السيناريوهات أسئلة الفحص والمستندات التي تساعد على تقييم المسألة قبل تحديد المسار المناسب.
           </p>
         </div>
       </section>
