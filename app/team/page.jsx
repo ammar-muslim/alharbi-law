@@ -39,7 +39,7 @@ export default function TeamPage() {
               <dl className="mt-7 grid grid-cols-3 gap-4 border-t-2 border-ink pt-4">
                 {[
                   ['٠١', 'مؤسس'],
-                  ['٠٣', 'متعاونون'],
+                  ['٠٤', 'أعضاء فريق'],
                   ['٠٢', 'لغة عمل'],
                 ].map(([k, v]) => (
                   <div key={v}>
