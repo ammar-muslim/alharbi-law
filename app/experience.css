@@ -913,3 +913,14 @@ h1,h2,h3{ text-wrap:pretty }
 @media(max-width:900px){.fawaz-story-head{grid-template-columns:1fr;gap:1rem}.fawaz-story-layout{grid-template-columns:1fr}.fawaz-story-stage{top:78px;min-height:clamp(330px,52svh,500px);max-height:540px}.fawaz-story-art{min-height:260px}.fawaz-story-step{min-height:42svh;padding-block:2rem}}
 @media(max-width:600px){.fawaz-story{padding-block:3.5rem}.fawaz-story-stage{min-height:350px;top:70px;padding:12px}.fawaz-story-art{min-height:250px}.fawaz-story-piece{width:40%;min-height:75px;padding:.65rem}.fawaz-story-piece b{font-size:11px}.fawaz-story-piece small{font-size:8px}.fawaz-story-core{width:82px;height:82px}.fawaz-story-merge{bottom:9%;font-size:10px}.fawaz-story-step{grid-template-columns:32px minmax(0,1fr) 16px;gap:.6rem;min-height:44svh}.fawaz-story-step h3{font-size:1.35rem!important}}
 @media(prefers-reduced-motion:reduce){.fawaz-story-orbit,.fawaz-story-art,.fawaz-story-piece,.fawaz-story-core{animation:none!important}.fawaz-story-step{transition:none}}
+
+
+/* Fawaz — add a credible regional human image to the first fold */
+.fawaz-hero-note{padding-top:1rem}
+.fawaz-hero-human{position:relative;width:100%;height:clamp(118px,16vh,164px);margin:0 0 1rem;overflow:hidden;border:1px solid rgba(229,196,154,.38);border-radius:3px;background:#263b36}
+.fawaz-hero-human:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(8,25,22,.8),transparent)}
+.fawaz-hero-human img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 34%;filter:saturate(.82) contrast(1.04);transition:transform 1.2s var(--ease)}
+.fawaz-hero-note:hover .fawaz-hero-human img{transform:scale(1.075)}
+.fawaz-hero-human figcaption{position:absolute;z-index:1;bottom:.55rem;inset-inline-start:.7rem;color:rgba(255,255,255,.78);font-size:9px;line-height:1.5}
+@media(max-width:767px){.fawaz-hero-human{height:150px}}
+@media(prefers-reduced-motion:reduce){.fawaz-hero-human img{transition:none!important}}
