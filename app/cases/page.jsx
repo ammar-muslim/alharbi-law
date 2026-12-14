@@ -4,7 +4,7 @@ import { site } from '../../lib/site';
 
 export const metadata = {
   title: 'أمثلة توضيحية',
-  description: 'سيناريوهات افتراضية تشرح طريقة فحص نزاعات الإنشاءات ومطالبات المشاريع والعقود.',
+  description: 'سيناريوهات توضيحية تشرح طريقة فحص نزاعات الإنشاءات ومطالبات المشاريع والعقود.',
 };
 
 export default function CasesPage() {
@@ -13,10 +13,10 @@ export default function CasesPage() {
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
           <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / أمثلة توضيحية</p>
-          <p className="mono mt-8 text-accent">ILLUSTRATIVE SCENARIOS / أمثلة افتراضية</p>
+          <p className="mono mt-8 text-accent">ILLUSTRATIVE SCENARIOS / سيناريوهات توضيحية</p>
           <h1 className="d1 mt-5 max-w-4xl">كيف نقرأ <span className="text-accent">مسائل المشاريع</span>؟</h1>
           <p className="lead mt-6 max-w-2xl">
-            الأمثلة التالية افتراضية ومعدة لشرح منهج الفحص فقط. لا تمثل قضايا حقيقية أو عملاء أو نتائج صادرة عن المكتب، ولا ينبغي قراءتها كتوقع لنتيجة أي نزاع.
+            توضح هذه السيناريوهات أسئلة الفحص والمستندات التي قد تكون ذات صلة، ولا تُعرض بوصفها وقائع ملف محدد أو ضمانًا لنتيجة أي نزاع.
           </p>
         </div>
       </section>
