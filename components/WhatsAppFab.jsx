@@ -1,11 +1,11 @@
 'use client';
 import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { site, WA_MESSAGE } from '../lib/site';
 
-function ChatPreview({ onClose }) {
+function ChatPreview({ id, onClose }) {
   return (
-    <div id="fawaz-whatsapp-preview" role="dialog" aria-label="معاينة رسالة واتساب" className="w-[min(340px,calc(100vw-32px))] overflow-hidden rounded-2xl border border-ink/15 bg-[#efe9df] text-[#202b28] shadow-2xl">
+    <div id={id} role="dialog" aria-label="معاينة رسالة واتساب" className="w-[min(340px,calc(100vw-32px))] overflow-hidden rounded-2xl border border-ink/15 bg-[#efe9df] text-[#202b28] shadow-2xl">
       <div className="flex items-center gap-3 bg-[#075e54] px-4 py-3 text-white">
         <span className="grid h-9 w-9 place-items-center rounded-full bg-white/15 text-sm font-bold">ف</span>
         <span className="min-w-0 flex-1">
@@ -31,6 +31,8 @@ function ChatPreview({ onClose }) {
 
 export default function WhatsAppFab() {
   const pathname = usePathname();
+  const desktopId = useId();
+  const mobileId = useId();
   const [open, setOpen] = useState(false);
   if (pathname && pathname.startsWith('/contact')) return null;
 
@@ -42,18 +44,18 @@ export default function WhatsAppFab() {
     <>
       <div className="fixed bottom-5 start-5 z-50 hidden md:block" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onFocus={() => setOpen(true)} onBlur={closeOnBlur}>
         <div className={'absolute bottom-full start-0 mb-3 origin-bottom-start transition duration-200 ' + (open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0')}>
-          <ChatPreview onClose={() => setOpen(false)} />
+          <ChatPreview id={desktopId} onClose={() => setOpen(false)} />
         </div>
-        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls="fawaz-whatsapp-preview" onClick={() => setOpen(!open)} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/70 bg-[#075e54] text-white shadow-xl transition hover:-translate-y-1 hover:bg-[#064b44]" aria-label="معاينة واتساب">
+        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls={desktopId} onClick={() => setOpen(true)} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/70 bg-[#075e54] text-white shadow-xl transition hover:-translate-y-1 hover:bg-[#064b44]" aria-label="معاينة واتساب">
           <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M8.5 9.2c.2 2.8 2.1 4.8 4.9 5.3"/></svg>
         </button>
       </div>
 
       <div className="fixed inset-x-0 bottom-0 z-50 border-t border-ink/15 bg-paper/95 p-3 pb-[max(12px,env(safe-area-inset-bottom))] backdrop-blur md:hidden" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onFocus={() => setOpen(true)} onBlur={closeOnBlur}>
         <div className={'absolute bottom-full start-4 mb-2 transition duration-200 ' + (open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0')}>
-          <ChatPreview onClose={() => setOpen(false)} />
+          <ChatPreview id={mobileId} onClose={() => setOpen(false)} />
         </div>
-        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls="fawaz-whatsapp-preview" onClick={() => setOpen(!open)} className="flex min-h-11 w-full items-center justify-between rounded-lg bg-[#075e54] px-4 text-white shadow-lg">
+        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls={mobileId} onClick={() => setOpen((v) => !v)} className="flex min-h-11 w-full items-center justify-between rounded-lg bg-[#075e54] px-4 text-white shadow-lg">
           <span className="text-[13px] font-bold">معاينة واتساب وبدء التواصل</span>
           <span aria-hidden="true">↗</span>
         </button>

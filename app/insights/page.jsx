@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { articles } from '../../lib/articles';
 
 export const metadata = {
-  title: 'مقالات',
-  description: 'ملاحظات عملية في التحكيم الإنشائي، ومطالبات التأخير، والغرامات والشرط الجزائي.',
+  title: 'مقالات توعوية',
+  description: 'معلومات عامة حول التحكيم الإنشائي ومطالبات التأخير وعقود المقاولات.',
 };
 
 export default function InsightsPage() {
@@ -11,29 +11,19 @@ export default function InsightsPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60">
-            <Link href="/" className="ulink">الرئيسية</Link> / مقالات
-          </p>
-          <h1 className="d1 mt-6 max-w-3xl">ملاحظات <span className="text-accent">من الملفات</span>، لا من&nbsp;الكتب.</h1>
+          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / مقالات</p>
+          <h1 className="d1 mt-6 max-w-3xl">معلومات <span className="text-accent">تساعدك على الفهم</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
-            ما أكتبه هنا يخرج من مسائل تكررت: صياغة شرط تحكيم، بناء مطالبة تأخير، أو بند غرامة لم
-            يُقرأ قبل التوقيع. بلا تعميم وبلا وعود.
+            مقالات توعوية عامة عن مسائل تتكرر في عقود ومشاريع الإنشاءات. لا تعرض هذه المقالات وقائع موكلين، ولا تغني عن مراجعة العقد والأنظمة والوقائع الخاصة بكل حالة.
           </p>
         </div>
       </section>
-
       <section className="py-9 md:py-12">
         <div className="frame">
           <div className="border-t-2 border-ink">
             {articles.map((x, i) => (
-              <Link
-                key={x.slug}
-                href={`/insights/${x.slug}`}
-                className="group grid grid-cols-12 gap-x-4 gap-y-3 border-b border-ink/20 py-7 no-underline transition-none hover:bg-ink hover:text-paper md:px-4"
-                data-reveal
-                style={{ '--d': `${i * 60}ms` }}
-              >
-                <span className="giant col-span-2 !text-[clamp(1.3rem,2.2vw,1.8rem)] md:col-span-1">{`0${i + 1}`}</span>
+              <Link key={x.slug} href={'/insights/' + x.slug} className="group grid grid-cols-12 gap-x-4 gap-y-3 border-b border-ink/20 py-7 no-underline md:px-4" data-reveal style={{ '--d': (i * 60) + 'ms' }}>
+                <span className="giant col-span-2 !text-[clamp(1.3rem,2.2vw,1.8rem)] md:col-span-1">{String(i + 1).padStart(2, '0')}</span>
                 <div className="col-span-10 md:col-span-7">
                   <div className="flex flex-wrap items-center gap-3">
                     <span className="mono text-accent">{x.topic}</span>

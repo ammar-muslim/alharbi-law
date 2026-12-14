@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { articles, articleBySlug } from '../../../lib/articles';
-import { principal } from '../../../lib/team';
 
 export function generateStaticParams() {
   return articles.map((x) => ({ slug: x.slug }));
@@ -59,15 +58,12 @@ export default async function ArticlePage({ params }) {
               </div>
 
               <div className="mt-12 border-2 border-ink p-6">
-                <p className="mono text-accent">THE AUTHOR / الكاتب</p>
-                <p className="mt-3 font-display text-[18px] font-extrabold">{principal.name}</p>
-                <p className="mt-1 text-[12.5px] text-ink/65">{principal.degree} — {principal.role}</p>
+                <p className="mono text-accent">EDITORIAL NOTE / ملاحظة</p>
                 <p className="mt-3 max-w-xl text-[13.5px] leading-[1.95] text-ink/70">
-                  يعمل على التحكيم ومنازعات الإنشاءات في الرياض. ما ورد في هذا المقال ملاحظة عملية،
-                  ولا يُغني عن قراءة العقد والمستندات في مسألة محددة.
+                  هذا المقال مادة توعوية عامة، وليس وصفًا لقضية أو رأيًا قانونيًا في واقعة محددة. تختلف المعالجة بحسب العقد والمستندات والأنظمة واجبة التطبيق.
                 </p>
                 <div className="mt-4 flex flex-wrap gap-3">
-                  <Link href="/contact" className="btn btn-solid">اكتب المسألة</Link>
+                  <Link href="/contact" className="btn btn-solid">صف المسألة</Link>
                   <Link href="/insights" className="btn">بقية المقالات</Link>
                 </div>
               </div>

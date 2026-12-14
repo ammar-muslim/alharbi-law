@@ -147,11 +147,11 @@ export default async function ServicePage({ params }) {
               </nav>
 
               <div className="mt-6 border-2 border-ink p-5">
-                <p className="mono text-accent">FIRST CALL / مكالمة أولى</p>
+                <p className="mono text-accent">INITIAL ENQUIRY / استفسار أولي</p>
                 <p className="mt-3 text-[13px] leading-[1.9] text-ink/75">
-                  عشرون دقيقة بلا مقابل: تشرح المسألة، وأقول لك إن كان تخصصي مناسبًا أو تحتاج غيري.
+                  ابدأ بوصف مختصر للمسألة. بعد مراجعة المعلومات نوضح ما إذا كانت ضمن نطاق العمل وما الخطوة التالية، ثم يُرسل نطاق الخدمة والأتعاب كتابةً قبل البدء.
                 </p>
-                <Link href="/contact" className="btn btn-solid mt-4 w-full">احجز</Link>
+                <Link href="/contact" className="btn btn-solid mt-4 w-full">اكتب المسألة</Link>
                 <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mono mt-3 block text-center text-ink/65">
                   واتساب ← رسالة جاهزة
                 </a>

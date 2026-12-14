@@ -38,10 +38,9 @@ export default function ServicesPage() {
               <div className="border-2 border-ink p-6">
                 <p className="mono text-accent">NOT SURE / لا تعرف؟</p>
                 <p className="mt-3 text-[14px] leading-[1.95] text-ink/75">
-                  كثير من الملفات تبدأ بسؤال واحد: هل هذه مسألة تحكيم أم مطالبة أم عقد؟ المكالمة
-                  الأولى، عشرون دقيقة، تحدد ذلك قبل أن تدفع أي أتعاب.
+                  كثير من الملفات تبدأ بسؤال واحد: هل هذه مسألة تحكيم أم مطالبة أم عقد؟ يساعدك التواصل الأولي على وصف المسألة وتحديد ما يلزم لفحصها، ثم يُوضح نطاق العمل والأتعاب كتابةً قبل البدء.
                 </p>
-                <Link href="/contact" className="btn btn-solid mt-5 w-full">احجز مكالمة أولى</Link>
+                <Link href="/contact" className="btn btn-solid mt-5 w-full">ابدأ بوصف المسألة</Link>
                 <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mono mt-4 block text-center text-ink/65">
                   واتساب ← رسالة جاهزة
                 </a>

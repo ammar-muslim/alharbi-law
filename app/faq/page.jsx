@@ -6,8 +6,7 @@ import { site } from '../../lib/site';
 
 export const metadata = {
   title: 'أسئلة شائعة',
-  description:
-    'عشرة أسئلة تُسأل قبل أول مكالمة: التحكيم مقابل القضاء، الإشعارات، تمديد المدة، غرامات التأخير، الأتعاب، والمستندات المطلوبة.',
+  description: 'إجابات عامة عن التحكيم ومطالبات التأخير وعقود المقاولات والأتعاب والمستندات.',
 };
 
 export default function FaqPage() {
@@ -15,15 +14,12 @@ export default function FaqPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60">
-            <Link href="/" className="ulink">الرئيسية</Link> / أسئلة
-          </p>
+          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / أسئلة شائعة</p>
           <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-7">
-              <h1 className="d1 max-w-3xl">عشرة أسئلة، <span className="text-accent">وإجابات كاملة</span>.</h1>
+              <h1 className="d1 max-w-3xl">أسئلة <span className="text-accent">قبل التواصل</span>.</h1>
               <p className="lead mt-6 max-w-2xl">
-                ليست أسئلة تسويقية. هذه هي الأسئلة التي تُسأل في أول مكالمة، مكتوبة بإجابات كاملة لأن
-                الجواب المختصر يخلق توقعًا خاطئًا.
+                معلومات أولية تساعدك على فهم بعض المسائل المتكررة في عقود ومشاريع الإنشاءات. تختلف الإجابة القانونية بحسب العقد والوقائع والأنظمة واجبة التطبيق.
               </p>
             </div>
             <aside className="lg:col-span-5 lg:pt-3">
@@ -51,12 +47,15 @@ export default function FaqPage() {
           <div className="lg:col-span-8">
             <FaqAccordion items={faqs} level={2} />
             <RoleNote />
+            <p className="mt-6 border-s-2 border-accent ps-4 text-[12.5px] leading-[1.9] text-ink/60">
+              هذه إجابات توعوية عامة وليست رأيًا قانونيًا في واقعة محددة. لا تعتمد عليها قبل مراجعة العقد والمستندات والأنظمة ذات الصلة.
+            </p>
           </div>
           <aside className="lg:col-span-4">
             <div className="lg:sticky lg:top-24 border-2 border-ink p-6">
               <p className="mono text-accent">STILL ASKING / سؤال آخر</p>
               <p className="mt-3 text-[14px] leading-[1.95] text-ink/75">
-                إذا لم يكن سؤالك هنا، اكتبه كما هو. وإذا كان السؤال خارج تخصصي أقول ذلك مباشرة.
+                إذا لم تجد سؤالك هنا، اكتب وصفًا مختصرًا للمسألة، وسنوضح لك ما المعلومات اللازمة للفحص الأولي.
               </p>
               <Link href="/contact" className="btn btn-solid mt-5 w-full">اكتب سؤالك</Link>
               <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn mt-3 w-full">واتساب</a>

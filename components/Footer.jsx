@@ -13,12 +13,10 @@ export default function Footer() {
           <div className="md:col-span-6">
             <Wordmark tone="paper" />
             <p className="mt-5 max-w-md text-[14px] leading-[1.95] text-paper/60">
-              مكتب متخصص في التحكيم ومنازعات الإنشاءات. ملفات محدودة في الوقت نفسه، وقراءة كاملة لكل ملف.
+              نطاق عمل يركز على التحكيم ومنازعات الإنشاءات ومطالبات المشاريع ومراجعة عقودها. يبدأ كل تكليف بفهم المسألة وتحديد المطلوب كتابةً.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-                واتساب
-              </a>
+              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">واتساب</a>
               <Link href="/contact" className="btn btn-inverse">اكتب المسألة</Link>
             </div>
           </div>
@@ -27,26 +25,16 @@ export default function Footer() {
             <p className="mono mb-4 text-paper/62">الخدمات</p>
             <ul className="space-y-2.5">
               {services.map((s) => (
-                <li key={s.slug}>
-                  <Link href={`/services/${s.slug}`} className="ulink text-[13.5px] text-paper/70">
-                    {s.title}
-                  </Link>
-                </li>
+                <li key={s.slug}><Link href={'/services/' + s.slug} className="ulink text-[13.5px] text-paper/70">{s.title}</Link></li>
               ))}
             </ul>
             <p className="mono mb-4 mt-8 text-paper/62">الصفحات</p>
             <ul className="space-y-2.5">
               {nav.slice(1).map((n) => (
-                <li key={n.href}>
-                  <Link href={n.href} className="ulink text-[13.5px] text-paper/70">{n.label}</Link>
-                </li>
+                <li key={n.href}><Link href={n.href} className="ulink text-[13.5px] text-paper/70">{n.label}</Link></li>
               ))}
-              <li>
-                <Link href="/careers" className="ulink text-[13.5px] text-paper/70">العمل معنا</Link>
-              </li>
-              <li>
-                <Link href="/privacy" className="ulink text-[13.5px] text-paper/70">سياسة الخصوصية</Link>
-              </li>
+              <li><Link href="/careers" className="ulink text-[13.5px] text-paper/70">العمل معنا</Link></li>
+              <li><Link href="/privacy" className="ulink text-[13.5px] text-paper/70">سياسة الخصوصية</Link></li>
             </ul>
           </div>
 
@@ -55,12 +43,9 @@ export default function Footer() {
             <ul className="space-y-3 text-[13.5px] leading-[1.85] text-paper/70">
               <li>{site.address}</li>
               <li>{site.addressLine2}</li>
-              <li className="mono pt-1 text-paper/60" dir="ltr">{site.coords}</li>
               <li className="pt-2">{site.hours}</li>
               <li className="text-paper/64">{site.hoursNote}</li>
-              <li className="pt-2">
-                <a href={`mailto:${site.email}`} className="ulink" dir="ltr">{site.email}</a>
-              </li>
+              <li className="pt-2">التواصل عبر واتساب أو نموذج الموقع.</li>
             </ul>
           </div>
         </div>
@@ -69,7 +54,7 @@ export default function Footer() {
       <div className="border-t border-paper/15">
         <div className="frame flex flex-col gap-3 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="mono text-paper/60">© {year} {site.full}</p>
-          <p className="mono text-paper/60" dir="ltr">{site.coords}</p>
+          <p className="mono text-paper/60">محتوى الموقع لا يمثل استشارة قانونية لحالة بعينها.</p>
         </div>
       </div>
     </footer>
