@@ -34,7 +34,7 @@ export default function WhatsAppFab() {
   const desktopId = useId();
   const mobileId = useId();
   const [open, setOpen] = useState(false);
-  if (pathname && pathname.startsWith('/contact')) return null;
+  if (pathname && (pathname.endsWith('/contact') || pathname.endsWith('/contact/'))) return null;
 
   const closeOnBlur = (e) => {
     if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
