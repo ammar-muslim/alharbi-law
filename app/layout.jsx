@@ -53,6 +53,7 @@ export default function RootLayout({ children }) {
         <div className="vlines" aria-hidden="true"><div className="frame"><div className="grid h-full grid-cols-4 md:grid-cols-12">{Array.from({ length: 12 }).map((_, i) => <span key={i} className={i >= 4 ? 'hidden md:block' : ''} />)}</div></div></div>
         <RoleProvider>
           <Header />
+          <div className="fawaz-demo-ribbon" role="note">نسخة عرض تجريبية · تُعتمد بيانات المكتب والفريق والعناوين ووسائل التواصل قبل الاستخدام التجاري.</div>
           <main id="main" className="relative z-10">{children}</main>
           <Footer />
           <WhatsAppFab />
