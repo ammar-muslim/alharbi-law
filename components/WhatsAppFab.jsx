@@ -55,7 +55,7 @@ export default function WhatsAppFab() {
         <div className={'absolute bottom-full start-4 mb-2 transition duration-200 ' + (open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0')}>
           <ChatPreview id={mobileId} onClose={() => setOpen(false)} />
         </div>
-        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls={mobileId} onClick={() => setOpen((v) => !v)} className="flex min-h-11 w-full items-center justify-between rounded-lg bg-[#075e54] px-4 text-white shadow-lg">
+        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls={mobileId} onClick={() => setOpen(true)} className="flex min-h-11 w-full items-center justify-between rounded-lg bg-[#075e54] px-4 text-white shadow-lg">
           <span className="text-[13px] font-bold">معاينة واتساب وبدء التواصل</span>
           <span aria-hidden="true">↗</span>
         </button>
