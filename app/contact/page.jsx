@@ -4,23 +4,18 @@ import { site } from '../../lib/site';
 
 export const metadata = {
   title: 'تواصل',
-  description: 'اكتب المسألة في سطرين، أو اتصل بالمكتب. الرياض — حي الصحافة، الأحد إلى الخميس.',
+  description: 'ابدأ بوصف مختصر لمسألة في مشروع إنشائي، ثم تعرّف إلى الخطوة التالية ونطاق العمل قبل التعاقد.',
 };
 
 export default function ContactPage() {
-  const mapHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('حي الصحافة الرياض طريق الملك عبدالعزيز')}`;
-
   return (
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60">
-            <Link href="/" className="ulink">الرئيسية</Link> / تواصل
-          </p>
-          <h1 className="d1 mt-6 max-w-3xl">اكتب المسألة <span className="text-accent">في سطرين</span>.</h1>
+          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / تواصل</p>
+          <h1 className="d1 mt-6 max-w-3xl">ابدأ بوصف المسألة، <span className="text-accent">لا بإرسال الملف كله</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
-            لا تحتاج ترتيب المستندات قبل أول رسالة. تحتاج أن تقول: ما المشروع، وما الحدث، ومتى
-            تقريبًا.
+            اذكر المشروع، ودورك فيه، وما الذي حدث، وما الذي تحتاج إلى اتخاذ قرار بشأنه. لا ترسل مستندات سرية قبل الاتفاق على قناة مناسبة لتبادلها.
           </p>
         </div>
       </section>
@@ -30,68 +25,39 @@ export default function ContactPage() {
           <div className="lg:col-span-7">
             <div className="flex items-center gap-2">
               <span aria-hidden className="h-2 w-2 bg-accent" />
-              <p className="mono text-ink/65">MESSAGE / رسالة</p>
+              <p className="mono text-ink/65">INITIAL ENQUIRY / استفسار أولي</p>
             </div>
             <ContactForm />
           </div>
 
           <aside className="lg:col-span-5">
             <div className="border-2 border-ink p-6">
-              <p className="mono text-accent">DIRECT / مباشر</p>
-              <dl className="mt-4 space-y-4">
-                <div>
-                  <dt className="mono text-ink/58">البريد</dt>
-                  <dd className="mono mt-1 text-[13px] break-all">
-                    <a href={`mailto:${site.email}`} className="ulink" dir="ltr">{site.email}</a>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="mono text-ink/58">واتساب</dt>
-                  <dd className="mt-1">
-                    <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mono ulink text-[13px]">
-                      رسالة جاهزة ←
-                    </a>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="mono text-ink/58">العنوان</dt>
-                  <dd className="mt-1 text-[13.5px] leading-[1.9] text-ink/80">
-                    {site.address}
-                    <br />
-                    {site.addressLine2}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="mono text-ink/58">الموقع</dt>
-                  <dd className="mt-1">
-                    <a href={mapHref} target="_blank" rel="noopener noreferrer" className="ulink text-[13px] text-ink/80">
-                      افتح على الخريطة ←
-                    </a>
-                  </dd>
-                </div>
-              </dl>
+              <p className="mono text-accent">WHAT HAPPENS NEXT / ماذا بعد؟</p>
+              <ol className="mt-4 space-y-4">
+                {[
+                  ['١', 'تصل الرسالة إلى واتساب بعد أن تضغط إرسال من تطبيقك.'],
+                  ['٢', 'تُراجع المعلومات الأولية لتحديد ما إذا كانت المسألة ضمن نطاق التخصص.'],
+                  ['٣', 'إذا كان المكتب مناسبًا، تُوضح المستندات المطلوبة والخطوة التالية.'],
+                  ['٤', 'يُرسل نطاق العمل والأتعاب كتابةً قبل بدء أي خدمة.'],
+                ].map(([n, t]) => (
+                  <li key={n} className="flex gap-3 border-b border-ink/15 pb-3 text-[13.5px] leading-[1.9] text-ink/80">
+                    <span className="mono text-accent">{n}</span><span>{t}</span>
+                  </li>
+                ))}
+              </ol>
             </div>
 
             <div className="mt-6 border-t-2 border-ink pt-5">
-              <p className="mono mb-3 text-ink/58">ساعات العمل</p>
-              <ul className="space-y-2 text-[13.5px]">
-                <li className="flex items-baseline justify-between border-b border-ink/15 pb-2">
-                  <span>الأحد – الخميس</span>
-                  <span className="mono" dir="ltr">09:00 — 18:00</span>
-                </li>
-                <li className="flex items-baseline justify-between border-b border-ink/15 pb-2">
-                  <span>الجمعة والسبت</span>
-                  <span className="text-ink/65">بموعد مسبق</span>
-                </li>
-              </ul>
-              <p className="mono mt-4 text-ink/58">بتوقيت الرياض (GMT+3)</p>
+              <p className="mono mb-3 text-ink/58">نطاق الموقع</p>
+              <p className="text-[14px] leading-[1.9] text-ink/80">{site.address}</p>
+              <p className="mt-2 text-[13px] leading-[1.9] text-ink/60">{site.addressLine2}</p>
+              <p className="mono mt-4 text-ink/58">{site.hours}</p>
             </div>
 
             <div className="mt-6 border-2 border-ink p-5">
-              <p className="mono text-accent">FIRST CALL / مكالمة أولى</p>
+              <p className="mono text-accent">BEFORE YOU SEND / قبل الإرسال</p>
               <p className="mt-3 text-[13.5px] leading-[1.95] text-ink/75">
-                عشرون دقيقة بلا مقابل: تشرح المسألة، وأقول لك بصراحة إن كان تخصصي مناسبًا أو تحتاج
-                غيري — قبل أي أتعاب وقبل أي مستندات.
+                إرسال استفسار لا يعني قبول التوكيل أو نشوء علاقة محاماة، ولا يُعد رأيًا قانونيًا. يبدأ التمثيل بعد فحص التعارض والاتفاق المكتوب على نطاق العمل والأتعاب.
               </p>
             </div>
           </aside>
