@@ -24,7 +24,7 @@ export default function RevealEngine(){
   document.querySelectorAll('main > section:not(:first-child) .frame > *').forEach(el=>{if(!el.closest('[data-reveal]'))targets.add(el)});
   document.querySelectorAll('footer .frame > .grid > *').forEach(el=>targets.add(el));
   const nodes=[...targets];root.classList.add('fawaz-motion-ready');nodes.forEach(el=>el.classList.add('fawaz-motion-item'));
-  if(reduce||!('IntersectionObserver'in window)){nodes.forEach(el=>el.classList.add('fawaz-visible','in'));document.querySelectorAll('main > section:not(:first-child)').forEach(el=>el.classList.add('fawaz-visible'));return}
+  if(reduce||!('IntersectionObserver'in window)){nodes.forEach(el=>el.classList.add('fawaz-visible','in'));document.querySelectorAll('main > section:not(:first-child)').forEach(el=>el.classList.add('fawaz-visible'));return()=>{window.removeEventListener('scroll',updateProgress);window.removeEventListener('resize',updateProgress);if(raf)window.cancelAnimationFrame(raf)}}
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;entry.target.classList.remove('fawaz-pending');entry.target.classList.add('fawaz-visible','in');observer.unobserve(entry.target)}),{rootMargin:'0px 0px -8% 0px',threshold:.04});
   nodes.forEach(el=>{const rect=el.getBoundingClientRect();if(rect.top<window.innerHeight*.92&&rect.bottom>0)el.classList.add('fawaz-visible','in');else{el.classList.add('fawaz-pending');observer.observe(el)}});
   const sections=[...document.querySelectorAll('main > section:not(:first-child)')];
