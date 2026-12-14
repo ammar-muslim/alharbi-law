@@ -915,27 +915,6 @@ h1,h2,h3{ text-wrap:pretty }
 @media(prefers-reduced-motion:reduce){.fawaz-story-orbit,.fawaz-story-art,.fawaz-story-piece,.fawaz-story-core{animation:none!important}.fawaz-story-step{transition:none}}
 
 
-/* Fawaz — add a credible regional human image to the first fold */
-.fawaz-hero-note{padding-top:1rem}
-.fawaz-hero-human{position:relative;width:100%;height:clamp(118px,16vh,164px);margin:0 0 1rem;overflow:hidden;border:1px solid rgba(229,196,154,.38);border-radius:3px;background:#263b36}
-.fawaz-hero-human:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(8,25,22,.8),transparent)}
-.fawaz-hero-human img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 34%;filter:saturate(.82) contrast(1.04);transition:transform 1.2s var(--ease)}
-.fawaz-hero-note:hover .fawaz-hero-human img{transform:scale(1.075)}
-.fawaz-hero-human figcaption{position:absolute;z-index:1;bottom:.55rem;inset-inline-start:.7rem;color:rgba(255,255,255,.78);font-size:9px;line-height:1.5}
-@media(max-width:767px){.fawaz-hero-human{height:150px}}
-@media(prefers-reduced-motion:reduce){.fawaz-hero-human img{transition:none!important}}
-
-
-/* Fawaz — add a credible regional human image to the first fold */
-.fawaz-hero-note{padding-top:1rem}
-.fawaz-hero-human{position:relative;width:100%;height:clamp(118px,16vh,164px);margin:0 0 1rem;overflow:hidden;border:1px solid rgba(229,196,154,.38);border-radius:3px;background:#263b36}
-.fawaz-hero-human:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(8,25,22,.8),transparent)}
-.fawaz-hero-human img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 34%;filter:saturate(.82) contrast(1.04);transition:transform 1.2s var(--ease)}
-.fawaz-hero-note:hover .fawaz-hero-human img{transform:scale(1.075)}
-.fawaz-hero-human figcaption{position:absolute;z-index:1;bottom:.55rem;inset-inline-start:.7rem;color:rgba(255,255,255,.78);font-size:9px;line-height:1.5}
-@media(max-width:767px){.fawaz-hero-human{height:150px}}
-@media(prefers-reduced-motion:reduce){.fawaz-hero-human img{transition:none!important}}
-
 .fawaz-demo-ribbon{position:relative;z-index:25;padding:.42rem 1rem;background:#e9e3d6;color:#43554f;border-bottom:1px solid rgba(23,59,59,.12);text-align:center;font-size:10px;line-height:1.6;letter-spacing:.01em}
 @media(max-width:767px){.fawaz-demo-ribbon{font-size:9px;padding:.4rem .7rem}}
 
@@ -948,7 +927,7 @@ main>section:first-child:not(.fawaz-home-hero){
 main>section:first-child:not(.fawaz-home-hero):after{
   content:"";position:absolute;z-index:-1;inset-block:0;inset-inline-start:0;
   width:clamp(180px,28vw,390px);
-  background:linear-gradient(90deg,rgba(246,243,235,.02),rgba(246,243,235,.94)),url("https://images.pexels.com/photos/34171662/pexels-photo-34171662.jpeg?auto=compress&cs=tinysrgb&w=900") center 34%/cover;
+  background:radial-gradient(circle at 28% 38%,rgba(181,138,84,.2),transparent 58%),linear-gradient(135deg,rgba(232,238,232,.55),rgba(255,253,248,.15));
   opacity:.18;pointer-events:none;filter:saturate(.55);
   mask-image:linear-gradient(90deg,#000,transparent);
 }
@@ -1008,3 +987,9 @@ main>section.fawaz-home-hero>.fawaz-hero-content{padding-block:clamp(1rem,2vh,1.
 .fawaz-story-head>p{font-size:15.5px!important;color:rgba(255,253,248,.82)!important}
 @media(max-width:900px){main>section.fawaz-home-hero{min-height:0!important}.fawaz-hero-main{grid-template-columns:1fr!important}.fawaz-hero-note{max-width:620px;width:100%;justify-self:start}.fawaz-hero-bottom{margin-top:1rem!important}}
 @media(max-width:767px){.fawaz-wa-widget{bottom:max(14px,env(safe-area-inset-bottom))!important}.fawaz-hero-title{font-size:clamp(2.35rem,10vw,3.6rem)!important;line-height:1.4!important}.fawaz-hero-facts{gap:.6rem!important}.fawaz-hero-facts b{font-size:13px!important}.fawaz-story-piece b{font-size:12.5px!important}.fawaz-story-step p{font-size:14.5px!important}}
+
+/* Fawaz about-page portrait: unique Pexels image, used once */
+.fawaz-about-portrait{margin-top:1.5rem;overflow:hidden;border:1px solid rgba(23,61,54,.18);background:#e9e4d9}
+.fawaz-about-portrait img{display:block;width:100%;aspect-ratio:5/3;object-fit:cover;object-position:center 34%;filter:saturate(.82)}
+.fawaz-about-portrait figcaption{padding:.65rem .85rem;color:#66766d;font-size:10px;letter-spacing:.04em}
+@media(max-width:767px){.fawaz-about-portrait img{aspect-ratio:16/10;object-position:center 30%}}
