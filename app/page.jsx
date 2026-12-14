@@ -189,7 +189,7 @@ export default function Home() {
             label="PROJECT MATTERS / مسائل المشاريع"
             title="مسائل قد تحتاج إلى فحص قانوني وفني."
             href="/cases"
-            hrefLabel="كل الأمثلة"
+            hrefLabel="كل مسائل المشاريع"
             note="توضح هذه المسائل طريقة فحص التأخير والتغييرات والمخاطر التعاقدية، وتختلف المعالجة بحسب الوقائع والمستندات."
           />
           <div className="mt-10 grid gap-5 md:grid-cols-3">
