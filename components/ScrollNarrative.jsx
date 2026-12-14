@@ -2,9 +2,9 @@
 import {useEffect,useState} from 'react';
 const steps=[
  {n:'01',tag:'READ THE FACTS',title:'نبدأ من الوقائع.',copy:'نجمع صورة واضحة عن المشروع والأطراف والعقد والحدث الذي بدأ منه الخلاف.',result:'خط زمني موحّد',image:'https://images.pexels.com/photos/7594092/pexels-photo-7594092.jpeg?auto=compress&w=1260&h=750&dpr=1',alt:'مختص خليجي يراجع مستندات العمل في مكتبه'},
- {n:'02',tag:'CONNECT THE EVIDENCE',title:'نربط كل قول بدليله.',copy:'نراجع العقود والمراسلات ومحاضر الاجتماعات وسجلات المشروع، ونميز بين ما تثبته المستندات وما يحتاج إلى استكمال.',result:'مستندات مترابطة',image:'https://images.pexels.com/photos/8939042/pexels-photo-8939042.jpeg?auto=compress&w=1260&h=750&dpr=1',alt:'مختص خليجي يعمل على مستندات وحاسوب محمول'},
+ {n:'02',tag:'CONNECT THE EVIDENCE',title:'نربط كل قول بدليله.',copy:'نراجع العقود والمراسلات ومحاضر الاجتماعات وسجلات المشروع، ونميز بين ما تثبته المستندات وما يحتاج إلى استكمال.',result:'مستندات مترابطة',image:'https://images.pexels.com/photos/8939111/pexels-photo-8939111.jpeg?auto=compress&w=1260&h=750&dpr=1',alt:'مختص خليجي يعمل على مستندات وحاسوب محمول'},
  {n:'03',tag:'MAP THE OPTIONS',title:'نقارن المسارات قبل اختيارها.',copy:'نوضح الخيارات التعاقدية والإجرائية، ونقارن أثر كل مسار ومخاطره وحدوده قبل اتخاذ القرار.',result:'خيارات واضحة للمقارنة',image:'https://images.pexels.com/photos/8939103/pexels-photo-8939103.jpeg?auto=compress&w=1260&h=750&dpr=1',alt:'اجتماع مهني لمناقشة مستندات قانونية'},
- {n:'04',tag:'DEFINE THE NEXT MOVE',title:'نحدد الخطوة التالية.',copy:'يتضح نطاق العمل والمخرجات المطلوبة والمسؤوليات وما يلزم قبل اتخاذ أي إجراء أو التزام.',result:'خطة عمل محددة',image:'https://images.pexels.com/photos/7984482/pexels-photo-7984482.jpeg?auto=compress&w=1260&h=750&dpr=1',alt:'اجتماع عمل بين مختصين لمراجعة مستندات'},
+ {n:'04',tag:'DEFINE THE NEXT MOVE',title:'نحدد الخطوة التالية.',copy:'يتضح نطاق العمل والمخرجات المطلوبة والمسؤوليات وما يلزم قبل اتخاذ أي إجراء أو التزام.',result:'خطة عمل محددة',image:'https://images.pexels.com/photos/8939108/pexels-photo-8939108.jpeg?auto=compress&w=1260&h=750&dpr=1',alt:'اجتماع عمل بين مختصين لمراجعة مستندات'},
 ];
 export default function ScrollNarrative(){
  const[active,setActive]=useState(0);
