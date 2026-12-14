@@ -3,8 +3,8 @@ import { cases } from '../../lib/cases';
 import { site } from '../../lib/site';
 
 export const metadata = {
-  title: 'أمثلة توضيحية',
-  description: 'سيناريوهات توضيحية تشرح طريقة فحص نزاعات الإنشاءات ومطالبات المشاريع والعقود.',
+  title: 'مسائل المشاريع',
+  description: 'مسائل في تسليم المواقع والأعمال الإضافية ومراجعة عقود المشاريع، مع توضيح عناصر الفحص.',
 };
 
 export default function CasesPage() {
@@ -12,11 +12,11 @@ export default function CasesPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / أمثلة توضيحية</p>
-          <p className="mono mt-8 text-accent">ILLUSTRATIVE SCENARIOS / سيناريوهات توضيحية</p>
+          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / مسائل المشاريع</p>
+          <p className="mono mt-8 text-accent">PROJECT MATTERS / مسائل المشاريع</p>
           <h1 className="d1 mt-5 max-w-4xl">كيف نقرأ <span className="text-accent">مسائل المشاريع</span>؟</h1>
           <p className="lead mt-6 max-w-2xl">
-            توضح هذه السيناريوهات أسئلة الفحص والمستندات التي تساعد على تقييم المسألة قبل تحديد المسار المناسب.
+            توضح هذه المسائل الوقائع والمستندات والأسئلة التي تساعد على تقييم الموقف قبل تحديد المسار المناسب.
           </p>
         </div>
       </section>
