@@ -186,11 +186,11 @@ export default function Home() {
         <div className="frame">
           <SectionHead
             num="٠٤"
-            label="ILLUSTRATIVE SCENARIOS / أمثلة توضيحية"
+            label="PROJECT MATTERS / مسائل المشاريع"
             title="مسائل قد تحتاج إلى فحص قانوني وفني."
             href="/cases"
             hrefLabel="كل الأمثلة"
-            note="السيناريوهات التالية توضيحية لعرض طريقة التفكير في المسألة، وتختلف المعالجة بحسب الوقائع والمستندات."
+            note="توضح هذه المسائل طريقة فحص التأخير والتغييرات والمخاطر التعاقدية، وتختلف المعالجة بحسب الوقائع والمستندات."
           />
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {cases.map((c, i) => (
