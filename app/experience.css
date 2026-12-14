@@ -816,3 +816,15 @@ main>section.fawaz-final-cta:not(.fawaz-home-hero):not(:first-child) .fawaz-fina
   opacity:.9;transition:opacity .35s ease;
 }
 @media(max-width:820px){.fawaz-hero-backdrop:after{display:none}}
+
+
+/* Final wordmark alignment and small-screen fit */
+.fawaz-wordmark{display:flex;align-items:center;gap:.72rem;min-width:0;line-height:1}
+.fawaz-wordmark .wordmark-copy{display:block;min-width:0;line-height:1.1}
+.fawaz-wordmark .wordmark-copy small{display:block;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:8px;font-weight:600;letter-spacing:.11em;line-height:1.2;white-space:nowrap}
+.fawaz-wordmark .fawaz-mark{display:block;flex:none}
+@media(max-width:420px){
+ .fawaz-wordmark{gap:.55rem}
+ .fawaz-wordmark .wordmark-copy small{font-size:7px;letter-spacing:.07em}
+ header .fawaz-mark{width:40px;height:40px}
+}
