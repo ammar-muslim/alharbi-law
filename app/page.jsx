@@ -27,7 +27,7 @@ export default function Home() {
   return (
     <>
       {/* ---------- hero ---------- */}
-      <section className="border-b-2 border-ink">
+      <section className="fawaz-home-hero border-b-2 border-ink">
         <div className="frame pt-6 md:pt-9">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-ink/15 pb-3">
             <p className="mono text-ink/62">مكتب فردي متخصص — الرياض</p>
