@@ -935,3 +935,6 @@ h1,h2,h3{ text-wrap:pretty }
 .fawaz-hero-human figcaption{position:absolute;z-index:1;bottom:.55rem;inset-inline-start:.7rem;color:rgba(255,255,255,.78);font-size:9px;line-height:1.5}
 @media(max-width:767px){.fawaz-hero-human{height:150px}}
 @media(prefers-reduced-motion:reduce){.fawaz-hero-human img{transition:none!important}}
+
+.fawaz-demo-ribbon{position:relative;z-index:25;padding:.42rem 1rem;background:#e9e3d6;color:#43554f;border-bottom:1px solid rgba(23,59,59,.12);text-align:center;font-size:10px;line-height:1.6;letter-spacing:.01em}
+@media(max-width:767px){.fawaz-demo-ribbon{font-size:9px;padding:.4rem .7rem}}
