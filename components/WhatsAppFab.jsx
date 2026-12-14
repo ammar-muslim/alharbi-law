@@ -1,65 +1,34 @@
 'use client';
-import { usePathname } from 'next/navigation';
-import { useId, useState } from 'react';
-import { site, WA_MESSAGE } from '../lib/site';
+import {useEffect,useId,useState} from 'react';
+import {usePathname} from 'next/navigation';
+import {site,WA_MESSAGE} from '../lib/site';
 
-function ChatPreview({ id, onClose }) {
-  return (
-    <div id={id} role="dialog" aria-label="معاينة رسالة واتساب" className="w-[min(340px,calc(100vw-32px))] overflow-hidden rounded-2xl border border-ink/15 bg-[#efe9df] text-[#202b28] shadow-2xl">
-      <div className="flex items-center gap-3 bg-[#075e54] px-4 py-3 text-white">
-        <span className="grid h-9 w-9 place-items-center rounded-full bg-white/15 text-sm font-bold">ف</span>
-        <span className="min-w-0 flex-1">
-          <b className="block text-sm">مكتب الفواز</b>
-          <small className="block text-[10px] text-white/75">معاينة توضيحية للمحادثة</small>
-        </span>
-        <button type="button" onClick={onClose} aria-label="إغلاق المعاينة" className="grid h-8 w-8 place-items-center rounded-full text-white/80 hover:bg-white/15">×</button>
-      </div>
-      <div className="space-y-3 p-3">
-        <p className="mx-auto w-fit rounded-full bg-white/75 px-3 py-1 text-[10px] text-[#59645f]">رسالة مقترحة لبدء التواصل</p>
-        <div className="ms-auto max-w-[88%] rounded-xl rounded-se-sm bg-[#d9fdd3] px-3 py-2 text-[12px] leading-[1.8] shadow-sm">
-          {WA_MESSAGE}
-          <span className="mt-1 block text-end text-[9px] text-[#68806f]">معاينة فقط · لم تُرسل بعد</span>
-        </div>
-        <p className="text-center text-[10px] leading-[1.7] text-[#68716d]">ستنتقل إلى واتساب عند الضغط على الزر التالي، ويمكنك تعديل الرسالة قبل إرسالها.</p>
-        <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-center rounded-full bg-[#075e54] px-4 text-[13px] font-bold text-white no-underline transition hover:bg-[#064b44]">
-          فتح واتساب ومتابعة الرسالة
-        </a>
-      </div>
-    </div>
-  );
+const prompts=[
+ {label:'استفسار أولي',text:WA_MESSAGE},
+ {label:'نزاع إنشائي',text:'السلام عليكم، لدي نزاع مرتبط بمشروع إنشائي وأرغب في معرفة المستندات اللازمة للفحص الأولي.'},
+ {label:'مراجعة عقد',text:'السلام عليكم، أرغب في الاستفسار عن مراجعة عقد مقاولات أو مستندات تعاقدية.'},
+ {label:'مطالبة مالية',text:'السلام عليكم، لدي استفسار بشأن مطالبة مالية أو مستحقات في مشروع إنشائي.'},
+];
+function ChatPreview({id,onClose,selected,onSelect}) {
+ const href=site.whatsapp.split('?')[0]+'?text='+encodeURIComponent(prompts[selected].text);
+ return <section id={id} role="dialog" aria-label="خيارات التواصل عبر واتساب" className="fawaz-wa-card">
+  <header className="fawaz-wa-head"><span className="fawaz-wa-symbol">ف</span><span className="fawaz-wa-heading"><b>مكتب الفواز</b><small>اختر موضوع رسالتك</small></span><span className="fawaz-wa-status">متاح للتواصل</span><button type="button" onClick={onClose} aria-label="إغلاق">×</button></header>
+  <div className="fawaz-wa-body"><p className="fawaz-wa-kicker">كيف يمكننا مساعدتك؟</p>
+   <div className="fawaz-wa-options">{prompts.map((item,i)=><button key={item.label} type="button" className={selected===i?'is-selected':''} onClick={()=>onSelect(i)}><span>0{i+1}</span>{item.label}<i>↗</i></button>)}</div>
+   <div className="fawaz-wa-preview"><small>معاينة الرسالة</small><p>{prompts[selected].text}</p><span>لن تُرسل الرسالة إلا بعد انتقالك إلى واتساب والضغط على إرسال.</span></div>
+   <a className="fawaz-wa-send" href={href} target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M8.5 9.2c.3 2.8 2.1 4.8 4.9 5.3"/></svg> متابعة إلى واتساب <b>↗</b></a>
+  </div>
+ </section>
 }
-
-export default function WhatsAppFab() {
-  const pathname = usePathname();
-  const desktopId = useId();
-  const mobileId = useId();
-  const [open, setOpen] = useState(false);
-  if (pathname && (pathname.endsWith('/contact') || pathname.endsWith('/contact/'))) return null;
-
-  const closeOnBlur = (e) => {
-    if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
-  };
-
-  return (
-    <>
-      <div className="fixed bottom-5 start-5 z-50 hidden md:block" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onFocus={() => setOpen(true)} onBlur={closeOnBlur}>
-        <div className={'absolute bottom-full start-0 mb-3 origin-bottom-start transition duration-200 ' + (open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0')}>
-          <ChatPreview id={desktopId} onClose={() => setOpen(false)} />
-        </div>
-        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls={desktopId} onClick={() => setOpen(true)} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/70 bg-[#075e54] text-white shadow-xl transition hover:-translate-y-1 hover:bg-[#064b44]" aria-label="معاينة واتساب">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M8.5 9.2c.2 2.8 2.1 4.8 4.9 5.3"/></svg>
-        </button>
-      </div>
-
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-ink/15 bg-paper/95 p-3 pb-[max(12px,env(safe-area-inset-bottom))] backdrop-blur md:hidden" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onFocus={() => setOpen(true)} onBlur={closeOnBlur}>
-        <div className={'absolute bottom-full start-4 mb-2 transition duration-200 ' + (open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0')}>
-          <ChatPreview id={mobileId} onClose={() => setOpen(false)} />
-        </div>
-        <button type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls={mobileId} onClick={() => setOpen(true)} className="flex min-h-11 w-full items-center justify-between rounded-lg bg-[#075e54] px-4 text-white shadow-lg">
-          <span className="text-[13px] font-bold">معاينة واتساب وبدء التواصل</span>
-          <span aria-hidden="true">↗</span>
-        </button>
-      </div>
-    </>
-  );
+export default function WhatsAppFab(){
+ const pathname=usePathname()||'';const id=useId();const[open,setOpen]=useState(false);const[selected,setSelected]=useState(0);
+ useEffect(()=>{if(!open)return;const onKey=e=>{if(e.key==='Escape')setOpen(false)};window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)},[open]);
+ if(pathname.replace(/\/$/,'').endsWith('/contact'))return null;
+ const closeOnBlur=e=>{if(!e.currentTarget.contains(e.relatedTarget))setOpen(false)};
+ return <div className="fawaz-wa-widget" onMouseEnter={()=>setOpen(true)} onMouseLeave={()=>setOpen(false)} onFocus={()=>setOpen(true)} onBlur={closeOnBlur}>
+  <div className={'fawaz-wa-popover '+(open?'is-open':'')} aria-hidden={!open}><ChatPreview id={id} onClose={()=>setOpen(false)} selected={selected} onSelect={setSelected}/></div>
+  <button type="button" className="fawaz-wa-trigger" aria-label="اختيار رسالة واتساب" aria-haspopup="dialog" aria-expanded={open} aria-controls={id} onClick={()=>setOpen(v=>!v)}>
+   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26.5 15.5a10.5 10.5 0 0 1-15.4 9.3L5 27l2-5.8a10.5 10.5 0 1 1 19.5-5.7Z"/><path d="M11.1 11.1c.4-.8.8-.8 1.3-.8h.5c.3 0 .5.1.7.5l1 2.3c.2.3.1.6-.1.8l-.8.9c-.2.2-.2.5 0 .8.6 1.1 1.8 2.2 3.1 2.8.3.2.6.1.8-.1l1-1.1c.2-.2.5-.3.8-.1l2.3 1.1c.4.2.5.4.5.7 0 .7-.4 1.5-1 1.9"/></svg><span>واتساب</span><i aria-hidden="true">+</i>
+  </button>
+ </div>
 }
