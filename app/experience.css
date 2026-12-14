@@ -1082,3 +1082,7 @@ main>section.fawaz-home-hero{
 @media(prefers-reduced-motion:reduce){
  .fawaz-hero-photo img,.fawaz-story-photo img{transition:none!important}
 }
+
+
+/* Hide the legacy decorative grid; the hero now uses a real editorial photograph. */
+main>section.fawaz-home-hero:before{display:none!important}
