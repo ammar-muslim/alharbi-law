@@ -22,3 +22,98 @@ section{scroll-margin-top:100px}
 @media(min-width:1024px) and (min-height:760px){main>section:first-child{min-height:calc(100svh - 144px)}main>section:first-child>.frame:first-child{padding-top:1rem}main>section:first-child figure img{max-height:clamp(220px,30vh,350px)}}
 @media(max-width:767px){body{font-size:15.5px}.frame{padding-inline:18px}.d1{font-size:clamp(2.35rem,10vw,3.8rem);line-height:1.43}main>section:first-child .grid.gap-9{padding-top:1.25rem}main>section:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}main>section:first-child>.frame.mt-10{margin-top:1rem}main>section:first-child figure img{max-height:230px}.fawaz-role-options>button{min-height:112px}.fawaz-role-panel{padding:1.2rem!important}.fawaz-service-row{padding-block:1.2rem}.fawaz-service-row:hover{padding-inline:.45rem}footer .grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}html.fawaz-motion-ready .fawaz-motion-item,html.fawaz-motion-ready [data-reveal]{opacity:1!important;transform:none!important;filter:none!important}}
+
+
+/* 2026 redesign pass — one palette, explicit interaction states, layered motion */
+:root{
+ --ink:#263a38;--ink-soft:#405451;--paper:#f6f4ee;--paper-2:#fffefa;
+ --accent:#b47758;--accent-deep:#92583f;--accent-bright:#d39a78;
+ --hair:rgba(38,58,56,.16);--hair-soft:rgba(38,58,56,.075);
+ --shadow-soft:0 24px 65px -36px rgba(38,58,56,.28);
+ --ease:cubic-bezier(.2,.75,.25,1)
+}
+body{background:var(--paper);color:var(--ink)}
+.site-header,header.sticky{background:rgba(246,244,238,.9)!important;border-color:var(--hair)!important;box-shadow:0 8px 30px rgba(38,58,56,.055)}
+/* A real symbol beside the wordmark */
+.fawaz-wordmark{display:flex;align-items:center;gap:.8rem}
+.fawaz-mark{width:42px;height:42px;flex:none;filter:drop-shadow(0 5px 10px rgba(38,58,56,.12))}
+.fawaz-wordmark .wordmark-copy{display:flex;flex-direction:column;gap:.35rem}
+.fawaz-wordmark .wordmark-copy>span:first-child{font-family:'El Messiri',serif;font-size:1.55rem;font-weight:700;line-height:1}
+.fawaz-wordmark .wordmark-copy small{font:600 9px 'IBM Plex Sans Arabic',sans-serif;letter-spacing:.16em;color:rgba(38,58,56,.55)}
+/* Nav typography and active indicator */
+header nav a{position:relative;font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important;padding-block:.65rem;transition:color .25s ease!important}
+header nav a:after{content:"";position:absolute;inset-inline:0;bottom:.2rem;height:1.5px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+header nav a:hover:after,header nav a[aria-current="page"]:after{transform:scaleX(1)}
+header nav a:hover,header nav a[aria-current="page"]{color:var(--accent-deep)!important}
+/* No dark surface with unreadable dark text */
+.btn,.btn-solid,.btn-accent,.btn-inverse,.btn-ghost,
+button,a[role="button"],.fawaz-role-options>button,.fawaz-service-row{
+ transition:color .35s var(--ease),background-color .35s var(--ease),border-color .35s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease)
+}
+.btn:hover,.btn:focus-visible{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.btn:hover *, .btn:focus-visible *{color:#fff!important}
+.btn-accent:hover,.btn-solid:hover{background:var(--accent-deep)!important;border-color:var(--accent-deep)!important;color:#fff!important}
+.btn-accent:hover *,.btn-solid:hover *{color:#fff!important}
+.btn-inverse:hover{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.btn-ghost:hover{background:#fff!important;border-color:#fff!important;color:var(--ink)!important}
+.fawaz-role-options>button{padding:1.35rem 1.25rem!important;min-height:164px}
+.fawaz-role-options>button:hover{background:var(--ink)!important;color:#fff!important;box-shadow:inset 0 -3px var(--accent)}
+.fawaz-role-options>button:hover *{color:#fff!important}
+.fawaz-role-options>button[aria-pressed=true]{background:var(--ink)!important;color:#fff!important}
+.fawaz-role-options>button[aria-pressed=true] *{color:#fff!important}
+.fawaz-service-row{padding:1.35rem 1.2rem!important}
+.fawaz-service-row:hover{background:var(--ink)!important;color:#fff!important;padding-inline:1.6rem!important}
+.fawaz-service-row:hover *{color:#fff!important}
+.fawaz-service-row:hover .mono{color:#e4b18e!important}
+/* Comfortable internal spacing: no copy touching card edges */
+.card,.role-card,.service-card,.article-card,.fawaz-role-panel,
+.fawaz-role-options>button,.fawaz-service-row{box-sizing:border-box}
+.card,.role-card,.service-card,.article-card{padding:clamp(1.25rem,2.5vw,2rem)}
+.fawaz-role-panel{padding:clamp(1.5rem,3vw,2.5rem)!important}
+.fawaz-role-options>button{padding:1.35rem 1.35rem!important}
+.fawaz-role-panel p,.card p,.role-card p,.service-card p,.article-card p{line-height:1.95}
+.fawaz-role-panel h3,.card h3,.role-card h3,.service-card h3,.article-card h3{margin-bottom:.7rem}
+/* Richer page rhythm */
+main>section:first-child{background:radial-gradient(ellipse at 82% 18%,rgba(180,119,88,.16),transparent 34%),radial-gradient(ellipse at 10% 85%,rgba(90,135,120,.12),transparent 34%),linear-gradient(135deg,#f6f4ee 0%,#ecefe8 55%,#e7eee9 100%)}
+main>section:first-child:before{background-size:54px 54px;opacity:.7}
+main>section:first-child figure{border-radius:8px 54px 8px 8px;box-shadow:18px 18px 0 rgba(180,119,88,.13),0 28px 70px rgba(38,58,56,.14)}
+main>section:first-child figure:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(255,255,255,.45);background:linear-gradient(145deg,rgba(255,255,255,.12),transparent 48%)}
+main>section:first-child figure img{max-height:clamp(270px,42vh,470px);filter:saturate(.88) contrast(1.02)}
+main>section:first-child .d1{line-height:1.28;max-width:12ch}
+main>section:first-child .lead{max-width:39rem}
+main>section:not(:first-child){padding-block:clamp(3.5rem,7vw,7rem)}
+main>section:not(:first-child) .frame{position:relative}
+main>section:not(:first-child) .frame>h2,main>section:not(:first-child) .frame>.d2{margin-bottom:1.5rem}
+.card,.role-card,.service-card,.article-card{border-radius:10px;background:rgba(255,254,250,.92);box-shadow:0 14px 40px -32px rgba(38,58,56,.36)}
+.card:hover,.role-card:hover,.service-card:hover,.article-card:hover{transform:translateY(-8px);border-color:rgba(180,119,88,.55);box-shadow:0 28px 60px -34px rgba(38,58,56,.32)}
+/* Motion system: blur reveal, stagger, animated accents, and restrained floating details */
+@keyframes fawazTextIn{0%{opacity:0;transform:translateY(32px);filter:blur(9px)}100%{opacity:1;transform:none;filter:blur(0)}}
+@keyframes fawazImageIn{0%{opacity:0;clip-path:inset(0 0 18% 12%);transform:translateY(24px) scale(.98);filter:blur(5px)}100%{opacity:1;clip-path:inset(0);transform:none;filter:blur(0)}}
+@keyframes fawazFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes fawazLine{0%{transform:scaleX(0);opacity:.3}100%{transform:scaleX(1);opacity:1}}
+@keyframes fawazGlow{0%,100%{box-shadow:0 0 0 rgba(180,119,88,0)}50%{box-shadow:0 12px 38px rgba(180,119,88,.16)}}
+main>section:first-child [data-reveal]{animation:fawazTextIn .95s var(--ease) both}
+main>section:first-child [data-reveal]:nth-child(2){animation-delay:.1s}
+main>section:first-child [data-reveal]:nth-child(3){animation-delay:.2s}
+main>section:first-child figure{animation:fawazImageIn 1.25s .18s var(--ease) both}
+.fawaz-role-options>button:after{animation:fawazLine .7s .2s var(--ease) both}
+.fawaz-role-panel{animation:fawazTextIn .75s var(--ease) both}
+main>section:not(:first-child) .fawaz-visible .card,
+main>section:not(:first-child).fawaz-visible .card{animation:fawazTextIn .8s var(--ease) both;animation-delay:calc(var(--i,0)*90ms)}
+main>section:not(:first-child).fawaz-visible:before{animation:fawazLine 1s .12s var(--ease) both}
+.fawaz-role-panel:after{content:"";position:absolute;inset:auto 1.5rem 0 auto;width:100px;height:100px;border:1px solid rgba(180,119,88,.25);border-radius:50%;pointer-events:none}
+figure:hover img{transform:scale(1.055) rotate(.25deg);filter:saturate(1.03)}
+footer{background:#263a38!important}
+footer a{padding-block:.12rem;transition:color .25s,transform .25s}
+footer a:hover{color:#e4b18e!important;transform:translateX(-3px)}
+@media(max-width:767px){
+ .fawaz-role-options>button{min-height:116px;padding:1rem!important}
+ .card,.role-card,.service-card,.article-card{padding:1.15rem}
+ .fawaz-role-panel{padding:1.2rem!important}
+ .fawaz-service-row{padding:1.1rem .7rem!important}
+ .fawaz-service-row:hover{padding-inline:1rem!important}
+ main>section:not(:first-child){padding-block:3rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
