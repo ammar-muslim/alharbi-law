@@ -1086,3 +1086,9 @@ main>section.fawaz-home-hero{
 
 /* Hide the legacy decorative grid; the hero now uses a real editorial photograph. */
 main>section.fawaz-home-hero:before{display:none!important}
+
+/* Readability floor across Fawaz content */
+.small,small,.mono,.tag-ar{font-size:12px!important;line-height:1.75!important}
+.card p,.role-card p,.service-card p,.article-card p,.prose p,.fawaz-role-panel p,.fawaz-service-row p{font-size:15px!important;line-height:1.9!important}
+.fawaz-hero-bottom{font-size:11px!important}
+.fawaz-story-stage-top,.fawaz-story-stage-foot{font-size:10.5px!important}
