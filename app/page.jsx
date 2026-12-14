@@ -3,6 +3,7 @@ import SectionHead from '../components/SectionHead';
 import RoleSwitch from '../components/RoleSwitch';
 import RoleServices from '../components/RoleServices';
 import RoleFaq from '../components/RoleFaq';
+import ScrollNarrative from '../components/ScrollNarrative';
 import { site, a } from '../lib/site';
 import { process } from '../lib/team';
 import { articles } from '../lib/articles';
@@ -93,6 +94,8 @@ export default function Home() {
           ))}
         </div>
       </div>
+
+      <ScrollNarrative />
 
       <section className="py-10 md:py-14">
         <div className="frame">
