@@ -13,7 +13,7 @@ export default function Footer() {
           <div className="md:col-span-6">
             <Wordmark tone="paper" />
             <p className="mt-5 max-w-md text-[14px] leading-[1.95] text-paper/60">
-              مكتب فردي متخصص في التحكيم ومنازعات الإنشاءات. ملفات محدودة في الوقت نفسه، وقراءة كاملة لكل ملف.
+              مكتب متخصص في التحكيم ومنازعات الإنشاءات. ملفات محدودة في الوقت نفسه، وقراءة كاملة لكل ملف.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
