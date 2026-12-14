@@ -173,3 +173,259 @@ main>section:not(:first-child).fawaz-visible:before{animation:fawazAccentLine 1s
  *,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
  html.fawaz-motion-ready .fawaz-motion-item,html.fawaz-motion-ready [data-reveal]{opacity:1!important;transform:none!important;filter:none!important}
 }
+
+
+/* =========================================================
+   AL-FAWWAZ — ART DIRECTION REBUILD / HERO + EDITORIAL SYSTEM
+   ========================================================= */
+:root{
+ --ink:#173b3b;--ink-2:#285653;--paper:#f6f3eb;--paper-2:#fffdf7;
+ --accent:#b58a54;--accent-deep:#946b3d;--sage:#82958a;
+ --line:rgba(23,59,59,.16);--muted:rgba(23,59,59,.68);
+ --shadow:0 28px 70px -38px rgba(19,53,54,.34);
+ --ease:cubic-bezier(.19,.78,.22,1)
+}
+body{background:#f6f3eb!important;color:#193b3a!important}
+h1,h2,h3,h4,.d1,.d2,.d3,.d4,.font-display{font-family:'El Messiri','IBM Plex Sans Arabic',sans-serif!important}
+::selection{background:#b58a54!important;color:#fff!important}
+html:before{content:"";position:fixed;z-index:1000;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#b58a54,#d8bc8c);transform:scaleX(var(--fawaz-scroll,0));transform-origin:right;pointer-events:none}
+body{background-image:radial-gradient(ellipse at 8% 18%,rgba(181,138,84,.075),transparent 27%),radial-gradient(ellipse at 92% 46%,rgba(130,149,138,.08),transparent 24%),linear-gradient(rgba(23,59,59,.018) 1px,transparent 1px)!important;background-size:auto,auto,100% 52px!important}
+.frame{max-width:1540px}
+/* Header: calmer typography and a clearer signature */
+header.sticky{background:rgba(246,243,235,.94)!important;border-bottom:1px solid rgba(23,59,59,.14)!important;box-shadow:0 8px 32px rgba(23,59,59,.055)!important}
+header nav{gap:clamp(1.15rem,2.1vw,2.1rem)!important}
+header nav a{font-family:'El Messiri','IBM Plex Sans Arabic',sans-serif!important;font-size:15px!important;font-weight:700!important;letter-spacing:0!important;color:#315653!important}
+header nav a:hover,header nav a[aria-current=page]{color:#946b3d!important}
+.fawaz-mark{width:54px;height:54px;filter:drop-shadow(0 8px 14px rgba(23,59,59,.13))}
+.fawaz-wordmark .wordmark-copy>span:first-child{font-size:1.7rem!important;color:#173b3b!important}
+.fawaz-wordmark .wordmark-copy small{font-size:9px;letter-spacing:.18em;color:#71837a!important}
+header .fawaz-wordmark .wordmark-copy>span:first-child{color:#173b3b!important}
+/* HERO: two independent columns. No absolute image behind text. */
+main>section:first-child{
+ display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)!important;
+ grid-template-rows:minmax(650px,auto)!important;align-items:stretch!important;
+ min-height:0!important;height:auto!important;overflow:hidden!important;isolation:isolate;
+ background:linear-gradient(135deg,#fbfaf5 0%,#f1f1e8 56%,#e8eee8 100%)!important;
+ border-bottom:1px solid var(--line)!important;position:relative
+}
+main>section:first-child:before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background:radial-gradient(circle at 9% 15%,rgba(181,138,84,.18),transparent 20%),
+ radial-gradient(circle at 88% 85%,rgba(40,86,83,.12),transparent 26%),
+ linear-gradient(90deg,rgba(23,59,59,.045) 1px,transparent 1px),
+ linear-gradient(rgba(23,59,59,.045) 1px,transparent 1px);
+ background-size:auto,auto,68px 68px,68px 68px;
+ mask-image:linear-gradient(135deg,#000 5%,transparent 84%)
+}
+main>section:first-child>.frame:first-child{
+ grid-column:1;grid-row:1;position:relative;z-index:2;width:100%;max-width:none;
+ display:flex;flex-direction:column;justify-content:center;
+ padding:clamp(2rem,4vw,4.5rem) clamp(1.5rem,4.2vw,4.8rem)!important;
+}
+main>section:first-child>.frame:first-child>.flex:first-child{
+ width:100%;padding-bottom:1rem!important;border-color:var(--line)!important
+}
+main>section:first-child>.frame:first-child>.grid{
+ display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;
+ align-items:center!important;gap:clamp(1.3rem,2.5vw,2.7rem)!important;
+ padding-top:clamp(2rem,4vh,3.5rem)!important
+}
+main>section:first-child>.frame:first-child>.grid>div:first-child,
+main>section:first-child>.frame:first-child>.grid>div:nth-child(2){
+ grid-column:auto!important;grid-row:auto!important;max-width:none!important;min-width:0
+}
+main>section:first-child .d1{
+ max-width:9.5ch!important;margin:0!important;font-size:clamp(2.75rem,4.4vw,5rem)!important;
+ line-height:1.38!important;letter-spacing:-.055em!important;color:#173b3b!important;
+ text-wrap:balance
+}
+main>section:first-child .d1 .text-accent{color:#a97943!important}
+main>section:first-child .lead{
+ max-width:31rem!important;font-size:clamp(.98rem,1.12vw,1.12rem)!important;
+ line-height:2.15!important;color:#526761!important
+}
+main>section:first-child .grid.gap-9{align-items:center!important}
+main>section:first-child .mt-7.flex{gap:.75rem!important}
+main>section:first-child .btn{min-height:54px;padding-inline:1.55rem!important;border-radius:2px!important}
+main>section:first-child>.frame:first-child dl{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:1rem 1.6rem!important;margin-top:clamp(2rem,4vh,3.5rem)!important;
+ padding-top:1.5rem!important;border-top:1px solid var(--line)!important
+}
+main>section:first-child>.frame:first-child dl>div{position:relative;padding-inline-start:1rem}
+main>section:first-child>.frame:first-child dl>div:before{content:"";position:absolute;inset-inline-start:0;top:.35rem;bottom:.35rem;width:2px;background:linear-gradient(#b58a54,rgba(181,138,84,.08))}
+main>section:first-child>.frame:first-child dl dt{font-size:10px!important;color:#8c7558!important;letter-spacing:.07em}
+main>section:first-child>.frame:first-child dl dd{font-size:13px!important;color:#315653!important;line-height:1.85!important}
+main>section:first-child>.frame.mt-10{
+ grid-column:2;grid-row:1;position:relative!important;inset:auto!important;
+ align-self:stretch;width:auto!important;max-width:none!important;
+ margin:0!important;padding:clamp(2rem,4vw,4rem) clamp(1.4rem,3vw,3.5rem) clamp(2rem,4vw,4rem) 0!important;
+ display:flex;align-items:center;z-index:1;transform:none!important
+}
+main>section:first-child figure{
+ width:100%;margin:0!important;position:relative;overflow:hidden!important;
+ border:1px solid rgba(255,255,255,.85)!important;border-radius:5px 76px 5px 5px!important;
+ background:#d9ded6!important;box-shadow:24px 24px 0 rgba(181,138,84,.16),0 34px 80px rgba(23,59,59,.2)!important;
+ transform:none!important;animation:fawazImageReveal 1.15s .18s var(--ease) both!important
+}
+main>section:first-child figure:before{
+ content:"";position:absolute;z-index:2;inset:14px;border:1px solid rgba(255,255,255,.36);
+ border-radius:2px 58px 2px 2px;pointer-events:none
+}
+main>section:first-child figure:after{
+ content:"";position:absolute;z-index:1;inset:0;pointer-events:none;
+ background:linear-gradient(180deg,rgba(17,48,48,.02) 40%,rgba(17,48,48,.22) 100%)
+}
+main>section:first-child figure img{
+ display:block;width:100%;height:clamp(390px,43vw,590px)!important;max-height:none!important;
+ object-fit:cover;object-position:center 48%;filter:saturate(.74) contrast(1.06);
+ transition:transform 1.2s var(--ease),filter .8s!important
+}
+main>section:first-child figure:hover img{transform:scale(1.045)!important;filter:saturate(.98) contrast(1.04)}
+main>section:first-child figure figcaption{
+ position:relative;z-index:3;display:flex;align-items:center;padding:.9rem 1.15rem!important;
+ background:#173b3b!important;color:#fff!important;border:0!important
+}
+main>section:first-child figure figcaption span{color:rgba(255,255,255,.75)!important}
+@keyframes fawazImageReveal{from{opacity:0;transform:translateY(26px) scale(.97);filter:blur(12px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes fawazTextReveal{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+main>section:first-child [data-reveal]{animation:fawazTextReveal .8s var(--ease) both!important}
+main>section:first-child [data-reveal][style*="120ms"]{animation-delay:.12s!important}
+main>section:first-child [data-reveal][style*="200ms"]{animation-delay:.2s!important}
+main>section:first-child [data-reveal][style*="260ms"]{animation-delay:.26s!important}
+/* Make the rest of the page feel art-directed, not like a document. */
+main>section:not(:first-child){
+ position:relative;isolation:isolate;scroll-margin-top:105px;
+ padding-block:clamp(4.5rem,8vw,7.5rem)!important;
+ border-color:var(--line)!important
+}
+main>section:not(:first-child):nth-of-type(even){background:rgba(231,236,228,.56)!important}
+main>section:not(:first-child):nth-of-type(odd){background:rgba(255,253,247,.54)!important}
+main>section:not(:first-child):after{
+ content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.55;
+ background:radial-gradient(circle at 96% 10%,rgba(181,138,84,.11),transparent 16%),
+ radial-gradient(circle at 3% 88%,rgba(40,86,83,.07),transparent 18%)
+}
+main>section:not(:first-child) .frame{position:relative;z-index:1}
+main>section:not(:first-child) .frame>div:first-child>.d2,
+main>section:not(:first-child) .frame>.d2{max-width:18ch}
+main>section:not(:first-child) .frame .d2{letter-spacing:-.045em!important}
+main>section:not(:first-child) .frame>div:first-child{margin-bottom:1.5rem}
+main>section:not(:first-child) .frame .lead,
+main>section:not(:first-child) .frame p{ text-wrap:pretty }
+main>section:not(:first-child) .frame .grid.border-t-2>div{
+ padding:clamp(1.4rem,2.2vw,2.1rem)!important;
+ transition:background .45s var(--ease),transform .45s var(--ease),box-shadow .45s var(--ease)
+}
+main>section:not(:first-child) .frame .grid.border-t-2>div:hover{
+ background:rgba(255,253,247,.88);transform:translateY(-5px);
+ box-shadow:0 20px 44px -32px rgba(23,59,59,.3)
+}
+main>section:not(:first-child) .frame a.group{
+ position:relative;isolation:isolate;overflow:hidden;
+ padding:1.8rem clamp(1.25rem,2vw,2rem)!important;
+ border:1px solid rgba(23,59,59,.13)!important;border-radius:5px!important;
+ background:rgba(255,253,247,.68)!important;
+ transition:transform .5s var(--ease),background .4s,color .35s,box-shadow .5s!important
+}
+main>section:not(:first-child) .frame a.group:before{
+ content:"";position:absolute;z-index:-1;inset:0;background:#173b3b;
+ transform:scaleY(0);transform-origin:bottom;transition:transform .55s var(--ease)
+}
+main>section:not(:first-child) .frame a.group:hover:before{transform:scaleY(1)}
+main>section:not(:first-child) .frame a.group:hover{
+ transform:translateY(-7px)!important;background:#173b3b!important;
+ box-shadow:0 24px 50px -30px rgba(23,59,59,.42)!important
+}
+main>section:not(:first-child) .frame a.group:hover *{color:#fff!important}
+main>section:not(:first-child) .frame a.group:hover .mono,
+main>section:not(:first-child) .frame a.group:hover p:first-child{color:#e8c99d!important}
+.card,.role-card,.service-card,.article-card,.fawaz-role-panel,
+main .frame aside>div.border-2,main .frame figure:not(:first-child){
+ box-sizing:border-box;padding:clamp(1.4rem,2.4vw,2.2rem)!important;
+ border:1px solid rgba(23,59,59,.14)!important;border-radius:8px!important;
+ background:rgba(255,253,247,.88)!important;box-shadow:0 16px 42px -34px rgba(23,59,59,.3);
+ transition:transform .5s var(--ease),box-shadow .5s,border-color .4s
+}
+.card:hover,.role-card:hover,.service-card:hover,.article-card:hover{
+ transform:translateY(-8px);border-color:rgba(181,138,84,.65)!important;
+ box-shadow:0 28px 58px -32px rgba(23,59,59,.25)
+}
+.card h3,.role-card h3,.service-card h3,.article-card h3{margin-bottom:.7rem}
+.card p,.role-card p,.service-card p,.article-card p{line-height:2.05}
+main>section:not(:first-child) .frame .grid.gap-10>div>figure{
+ padding:0!important;overflow:hidden;border-radius:6px!important
+}
+main>section:not(:first-child) .frame .grid.gap-10>div>figure img{width:100%;display:block}
+main>section:not(:first-child) .frame .grid.gap-10>div>figure figcaption{padding:1rem 1.2rem!important;background:#fffdf7}
+.fawaz-role-options>button{padding:clamp(1.25rem,2.2vw,2rem)!important;min-height:180px!important}
+.fawaz-role-options>button .font-display{font-family:'El Messiri',sans-serif!important;font-size:clamp(1.6rem,2.4vw,2.1rem)!important}
+.fawaz-role-panel{padding:clamp(1.7rem,3.4vw,3rem)!important}
+.fawaz-service-row{padding:1.8rem clamp(1rem,2vw,1.8rem)!important}
+.fawaz-service-row:hover{padding-inline:2.2rem!important}
+.fawaz-service-row .d3{font-family:'El Messiri',sans-serif!important}
+.btn,.btn-solid,.btn-accent,.btn-inverse,.btn-ghost{
+ min-height:52px!important;padding:.9rem 1.55rem!important;border-radius:3px!important;
+ font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:13px!important;font-weight:700!important;
+ letter-spacing:0!important;box-shadow:0 8px 20px rgba(23,59,59,.07)
+}
+.btn:hover,.btn:focus-visible{background:#173b3b!important;color:#fff!important;border-color:#173b3b!important}
+.btn-solid,.btn-accent{background:#a97943!important;border-color:#a97943!important;color:#fff!important}
+.btn-solid:hover,.btn-accent:hover{background:#173b3b!important;border-color:#173b3b!important;color:#fff!important}
+.btn:hover *,.btn-solid:hover *,.btn-accent:hover *,.btn-inverse:hover *{color:#fff!important}
+/* Richer section reveals and continuous detail motion */
+.fawaz-motion-item{transition:opacity .95s var(--ease),transform .95s var(--ease),filter .95s var(--ease)}
+html.fawaz-motion-ready .fawaz-motion-item.fawaz-pending{opacity:0;transform:translateY(42px) scale(.975);filter:blur(12px)}
+html.fawaz-motion-ready .fawaz-motion-item.fawaz-visible{opacity:1;transform:none;filter:blur(0)}
+main>section:not(:first-child).fawaz-visible:before{animation:fawazAccentLine 1.1s .1s var(--ease) both}
+@keyframes fawazAccentLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.marquee-mask{background:#173b3b!important;padding-block:1rem}
+.marquee-mask span{color:rgba(255,255,255,.83)!important}
+.marquee-mask span>span:last-child{color:#d9b986!important}
+.marquee-track{animation-duration:42s!important}
+footer{background:#173b3b!important;color:#f6f3eb!important;border-top:4px solid #b58a54!important}
+footer .fawaz-wordmark .wordmark-copy>span:first-child{color:#f6f3eb!important}
+footer .fawaz-wordmark .wordmark-copy small{color:rgba(246,243,235,.68)!important}
+footer a:hover{color:#e8c99d!important}
+footer .btn-inverse{background:#f6f3eb!important;color:#173b3b!important;border-color:#f6f3eb!important}
+footer .btn-inverse:hover{background:#b58a54!important;color:#fff!important;border-color:#b58a54!important}
+/* Tablet and mobile: deliberately stack, never overlap or clip. */
+@media(max-width:1100px){
+ main>section:first-child{display:flex!important;flex-direction:column!important;min-height:0!important}
+ main>section:first-child>.frame:first-child{width:100%;padding:2rem clamp(1.25rem,4vw,3rem) 1.5rem!important}
+ main>section:first-child>.frame:first-child>.grid{grid-template-columns:1fr!important;gap:1.4rem!important;padding-top:1.7rem!important}
+ main>section:first-child>.frame:first-child>.grid>div:first-child{max-width:100%!important}
+ main>section:first-child .d1{max-width:100%!important;font-size:clamp(2.8rem,6.5vw,4.5rem)!important}
+ main>section:first-child>.frame:first-child dl{margin-top:1.8rem!important}
+ main>section:first-child>.frame.mt-10{position:relative!important;inset:auto!important;width:100%!important;max-width:none!important;margin:0!important;padding:1rem clamp(1.25rem,4vw,3rem) 3rem!important;transform:none!important}
+ main>section:first-child figure{width:100%;border-radius:5px 52px 5px 5px!important}
+ main>section:first-child figure img{height:clamp(280px,48vw,430px)!important}
+}
+@media(max-width:767px){
+ .frame{padding-inline:18px}
+ header .fawaz-mark{width:44px;height:44px}
+ header nav a{font-size:14px!important}
+ main>section:first-child>.frame:first-child{padding:1.2rem 18px 1rem!important}
+ main>section:first-child>.frame:first-child>.flex:first-child{gap:.5rem!important;align-items:flex-start!important}
+ main>section:first-child>.frame:first-child>.flex:first-child p{font-size:9px!important}
+ main>section:first-child>.frame:first-child>.grid{padding-top:1.3rem!important}
+ main>section:first-child .d1{font-size:clamp(2.45rem,11vw,3.65rem)!important;line-height:1.45!important}
+ main>section:first-child .lead{font-size:15px!important;line-height:2!important}
+ main>section:first-child .mt-7.flex{margin-top:1.3rem!important}
+ main>section:first-child>.frame:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.85rem!important;margin-top:1.5rem!important;padding-top:1rem!important}
+ main>section:first-child>.frame:first-child dl dd{font-size:12px!important}
+ main>section:first-child>.frame.mt-10{padding:1rem 18px 2.5rem!important}
+ main>section:first-child figure{border-radius:4px 34px 4px 4px!important;box-shadow:12px 13px 0 rgba(181,138,84,.14),0 22px 44px rgba(23,59,59,.14)!important}
+ main>section:first-child figure img{height:240px!important}
+ main>section:not(:first-child){padding-block:3.6rem!important}
+ main>section:not(:first-child) .frame a.group{padding:1.4rem!important}
+ .fawaz-role-options>button{min-height:130px!important;padding:1.1rem!important}
+ .fawaz-role-panel{padding:1.3rem!important}
+ .fawaz-service-row{padding:1.25rem .65rem!important}
+ .fawaz-service-row:hover{padding-inline:1rem!important}
+ footer .grid{grid-template-columns:1fr!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html:before{transform:none!important}
+ main>section:first-child [data-reveal],main>section:first-child figure{animation:none!important}
+}
