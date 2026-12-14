@@ -282,16 +282,16 @@
 
 
 /* === 2026 visual refinement: construction-law editorial === */
-:root{--ink:#10243a;--ink-soft:#29445d;--paper:#f5f2e9;--paper-2:#fffdf8;--accent:#b58b4a;--accent-deep:#8d6832;--hair:rgba(16,36,58,.16);--hair-soft:rgba(16,36,58,.08);--shadow-soft:0 24px 65px -34px rgba(16,36,58,.38)}
+:root{--ink:#173D36;--ink-soft:#244B43;--paper:#F8F5EE;--paper-2:#FFFDF8;--accent:#B98758;--accent-deep:#8F6946;--hair:rgba(23,61,54,.15);--hair-soft:rgba(23,61,54,.07);--shadow-soft:0 24px 65px -34px rgba(23,61,54,.32)}
 body{font-size:16px;line-height:1.9;background-image:linear-gradient(rgba(181,139,74,.025) 1px,transparent 1px);background-size:100% 42px}
 .frame{max-width:1500px}
 .d1{font-size:clamp(2.5rem,5.2vw,5.1rem);line-height:1.32;letter-spacing:-.035em}
 .d2{font-size:clamp(1.85rem,3.3vw,3rem);line-height:1.42;letter-spacing:-.02em}
-.lead{font-size:clamp(1.02rem,1.35vw,1.2rem);line-height:2;color:rgba(16,36,58,.76)}
+.lead{font-size:clamp(1.02rem,1.35vw,1.2rem);line-height:2;color:rgba(23,61,54,.76)}
 .btn{min-height:50px;padding:.9rem 1.75rem;border-radius:5px;font-size:.9rem;letter-spacing:.01em}
 .btn:hover{transform:translateY(-3px)}
-.card{border-radius:5px;box-shadow:0 12px 32px -24px rgba(16,36,58,.35)}
-.card:hover{border-color:rgba(181,139,74,.7);box-shadow:0 25px 55px -30px rgba(16,36,58,.42)}
+.card{border-radius:5px;box-shadow:0 12px 32px -24px rgba(23,61,54,.32)}
+.card:hover{border-color:rgba(181,139,74,.7);box-shadow:0 25px 55px -30px rgba(23,61,54,.38)}
 section{scroll-margin-top:100px}
 figure{position:relative}
 figure img{transition:transform .9s cubic-bezier(.2,.7,.2,1);filter:saturate(.82) contrast(1.04)}
@@ -314,17 +314,17 @@ figure:hover img{transform:scale(1.025)}
 
 
 /* === AL-FAWWAZ / specialist arbitration identity === */
-:root{--ink:#222b2b;--ink-soft:#3b4b49;--paper:#f4f0e8;--paper-2:#fffdf8;--accent:#b45d3c;--accent-deep:#8e432c;--hair:rgba(34,43,43,.17);--hair-soft:rgba(34,43,43,.08);--shadow-soft:0 22px 55px -30px rgba(34,43,43,.32)}
-body{background:#f4f0e8;color:#222b2b;font-family:'IBM Plex Sans Arabic','Cairo',sans-serif}
+:root{--ink:#173D36;--ink-soft:#244B43;--paper:#F8F5EE;--paper-2:#FFFDF8;--accent:#B98758;--accent-deep:#8F6946;--hair:rgba(23,61,54,.15);--hair-soft:rgba(23,61,54,.07);--shadow-soft:0 22px 55px -30px rgba(23,61,54,.3)}
+body{background:#F8F5EE;color:#173D36;font-family:'IBM Plex Sans Arabic','Cairo',sans-serif}
 h1,h2,h3,h4,.d1,.d2,.d3{font-family:'Noto Kufi Arabic','Cairo',sans-serif}
-::selection{background:#b45d3c;color:#fffdf8}
+::selection{background:#B98758;color:#FFFDF8}
 .btn{border-radius:4px;min-height:48px}
-.btn-accent{background:#b45d3c;border-color:#b45d3c}
-.btn-accent:hover{background:#222b2b;border-color:#222b2b}
+.btn-accent{background:#B98758;border-color:#B98758}
+.btn-accent:hover{background:#173D36;border-color:#173D36}
 .card{border-radius:6px}
 .frame{max-width:1520px}
 main>section.fawaz-home-hero{background:linear-gradient(135deg,#f4f0e8 0%,#ebe5d9 100%);position:relative;overflow:hidden}
-main>section.fawaz-home-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(180,93,60,.035) 1px,transparent 1px),linear-gradient(rgba(180,93,60,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000,transparent 88%)}
+main>section.fawaz-home-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(185,135,88,.035) 1px,transparent 1px),linear-gradient(rgba(180,93,60,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000,transparent 88%)}
 main>section.fawaz-home-hero>.frame{position:relative;z-index:1}
 main>section.fawaz-home-hero>.frame:first-child{padding-top:clamp(1rem,2.5vh,2rem)}
 main>section.fawaz-home-hero .d1{font-size:clamp(2.6rem,5.2vw,5.5rem);line-height:1.45;letter-spacing:-.045em;max-width:12ch}
