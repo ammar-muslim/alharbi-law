@@ -32,7 +32,7 @@ export default function AboutPage() {
             <p className="mono text-accent">FILE OVERSIGHT / إدارة الملف</p>
             <h2 className="d2 mt-4">مسؤولية واضحة عن كل تكليف</h2>
             <p className="mt-3 text-[13px] text-ink/60">إدارة الملف والمراجعة القانونية</p>
-            <figure className="fawaz-about-portrait"><img src="https://images.pexels.com/photos/8939103/pexels-photo-8939103.jpeg?auto=compress&amp;w=1260&amp;h=750&amp;dpr=1" alt="رجل بزي تقليدي داخل مكان عمل" loading="lazy" /><figcaption>مشهد عمل مهني</figcaption></figure>
+            <figure className="fawaz-about-portrait"><img src="https://images.pexels.com/photos/7129583/pexels-photo-7129583.jpeg?auto=compress&amp;w=1260&amp;h=750&amp;dpr=1" alt="رجل من الشرق الأوسط بزي تقليدي أبيض يقف داخل مكان مغلق" loading="lazy" /><figcaption>مشهد عمل مهني</figcaption></figure>
           </div>
           <div className="lg:col-span-7">
             <p className="max-w-2xl text-[14px] leading-[2] text-ink/75">
