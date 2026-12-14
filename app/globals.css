@@ -4,6 +4,9 @@
 
 /* ---------- tokens ---------- */
 :root {
+  --font-display: 'Amiri';
+  --font-body: 'Cairo';
+  --font-mono: 'IBM Plex Mono';
   --ink: #16263B;
   --ink-soft: #2A3B52;
   --paper: #FBFAF6;
