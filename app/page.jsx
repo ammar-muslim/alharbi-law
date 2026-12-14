@@ -64,7 +64,7 @@ export default function Home() {
             </div>
 
             <aside className="fawaz-hero-note" data-reveal style={{ '--d': '320ms' }}>
-              <figure className="fawaz-hero-human"><img src="https://images.pexels.com/photos/34171662/pexels-photo-34171662.jpeg?auto=compress&cs=tinysrgb&w=900" alt="رجل بزي خليجي تقليدي في مشهد أعمال، صورة تمثيلية وليست عضوًا في المكتب" loading="lazy" /><figcaption>مشهد تمثيلي · بيئة الأعمال في المنطقة</figcaption></figure>
+              <figure className="fawaz-hero-human"><img src="https://images.pexels.com/photos/34171662/pexels-photo-34171662.jpeg?auto=compress&cs=tinysrgb&w=900" alt="رجل بزي خليجي تقليدي في مشهد أعمال، صورة تمثيلية وليست عضوًا في المكتب" loading="eager" fetchPriority="high" /><figcaption>مشهد تمثيلي · بيئة الأعمال في المنطقة</figcaption></figure>
               <div className="fawaz-hero-note-head">
                 <span>منهج العمل</span>
                 <span dir="ltr">01 — 04</span>
