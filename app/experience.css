@@ -438,3 +438,351 @@ footer .btn-inverse:hover{background:#b58a54!important;color:#fff!important;bord
 main a:not(.group):not(.btn):not(.btn-solid):not(.btn-accent):not(.btn-ghost):not(.btn-inverse){text-underline-offset:5px;transition:color .3s,opacity .3s}
 main a:not(.group):not(.btn):not(.btn-solid):not(.btn-accent):not(.btn-ghost):not(.btn-inverse):hover{color:#946b3d!important}
 main .frame .border-2.border-ink.p-6{padding:clamp(1.5rem,2.6vw,2.4rem)!important}
+
+
+/* =========================================================
+   AL-FAWWAZ — VISUAL SYSTEM 2.0
+   Cinematic image hero, precise typography, tactile interaction
+   ========================================================= */
+:root{
+  --ink:#17332f;
+  --ink-2:#234b43;
+  --paper:#f5f1e8;
+  --paper-2:#fffdf7;
+  --accent:#bd8752;
+  --accent-light:#e5c49a;
+  --accent-deep:#8d6038;
+  --sage:#91a297;
+  --line:rgba(23,51,47,.16);
+  --muted:rgba(23,51,47,.68);
+  --ease:cubic-bezier(.2,.78,.2,1);
+  --shadow:0 28px 75px -38px rgba(13,35,31,.35);
+}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{
+  color:var(--ink)!important;
+  background-color:var(--paper)!important;
+  background-image:
+    radial-gradient(ellipse at 4% 12%,rgba(189,135,82,.075),transparent 24%),
+    radial-gradient(ellipse at 96% 64%,rgba(145,162,151,.10),transparent 25%),
+    linear-gradient(rgba(23,51,47,.018) 1px,transparent 1px)!important;
+  background-size:auto,auto,100% 48px!important;
+  font-family:'IBM Plex Sans Arabic','Cairo',sans-serif!important;
+  font-feature-settings:"kern";
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+h1,h2,h3,h4,.d1,.d2,.d3,.d4,.font-display,.font-serif{
+  font-family:'IBM Plex Sans Arabic','Cairo',sans-serif!important;
+  font-weight:700;
+  letter-spacing:-.035em;
+}
+.d1{font-size:clamp(2.7rem,5.3vw,5.5rem);line-height:1.28;letter-spacing:-.05em}
+.d2{font-size:clamp(1.9rem,3.4vw,3.25rem);line-height:1.42}
+.d3{font-size:clamp(1.2rem,2vw,1.75rem);line-height:1.5}
+.lead{font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:clamp(1rem,1.25vw,1.16rem);line-height:2.05;color:rgba(23,51,47,.76)!important}
+.frame{max-width:1480px}
+::selection{background:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent)!important;outline-offset:4px}
+.mono{font-family:'IBM Plex Sans Arabic',sans-serif!important;letter-spacing:.035em}
+
+/* Header: one consistent visual language and clear hit areas */
+header.sticky{
+  min-height:74px;
+  background:rgba(245,241,232,.92)!important;
+  border-bottom:1px solid var(--line)!important;
+  box-shadow:0 8px 34px rgba(23,51,47,.065)!important;
+  backdrop-filter:blur(20px) saturate(150%)!important;
+  -webkit-backdrop-filter:blur(20px) saturate(150%)!important;
+}
+header nav{gap:clamp(.8rem,1.65vw,1.65rem)!important}
+header nav a{
+  padding:.65rem .08rem!important;
+  color:rgba(23,51,47,.78)!important;
+  font-family:'IBM Plex Sans Arabic',sans-serif!important;
+  font-size:13px!important;font-weight:650!important;
+}
+header nav a:hover,header nav a[aria-current=page]{color:var(--accent-deep)!important}
+.fawaz-wordmark{gap:.7rem}
+.fawaz-mark{width:48px;height:48px;transition:transform .55s var(--ease),filter .55s}
+.fawaz-wordmark:hover .fawaz-mark{transform:rotate(-6deg) translateY(-2px);filter:drop-shadow(0 12px 18px rgba(189,135,82,.22))}
+.fawaz-wordmark .wordmark-copy>span:first-child{font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:1.55rem!important;letter-spacing:-.04em}
+.fawaz-wordmark .wordmark-copy small{font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:9px;letter-spacing:.13em}
+
+/* Buttons: explicit readable color pairs, including all hover states */
+.btn,.btn-solid,.btn-accent,.btn-inverse,.btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  min-height:50px!important;padding:.82rem 1.35rem!important;
+  border-radius:5px!important;font-family:'IBM Plex Sans Arabic',sans-serif!important;
+  font-size:13px!important;font-weight:700!important;
+  transition:background .32s var(--ease),color .32s var(--ease),border-color .32s var(--ease),transform .32s var(--ease),box-shadow .32s var(--ease)!important;
+}
+.btn{background:transparent!important;color:var(--ink)!important;border:1px solid rgba(23,51,47,.36)!important}
+.btn:hover,.btn:focus-visible{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important;transform:translateY(-3px);box-shadow:0 12px 25px rgba(23,51,47,.16)}
+.btn-solid,.btn-accent{background:var(--accent)!important;color:#fff!important;border:1px solid var(--accent)!important}
+.btn-solid:hover,.btn-accent:hover{background:var(--accent-deep)!important;color:#fff!important;border-color:var(--accent-deep)!important;transform:translateY(-3px)}
+.btn-inverse{background:var(--paper-2)!important;color:var(--ink)!important;border:1px solid var(--paper-2)!important}
+.btn-inverse:hover{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+.btn-ghost{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.58)!important}
+.btn-ghost:hover{background:#fff!important;color:var(--ink)!important;border-color:#fff!important}
+.btn svg,.btn-solid svg,.btn-accent svg,.btn-inverse svg,.btn-ghost svg{flex:none}
+a,button{-webkit-tap-highlight-color:transparent}
+
+/* Full-bleed hero: the photograph is the environment, not a card beside copy */
+main>section.fawaz-home-hero{
+  position:relative;isolation:isolate;display:flex!important;align-items:stretch;
+  min-height:clamp(680px,calc(100svh - 112px),940px)!important;
+  height:auto!important;overflow:hidden!important;padding:0!important;
+  color:#fff!important;background:#102723!important;border:0!important;
+}
+.fawaz-hero-backdrop{position:absolute;z-index:-3;inset:0;overflow:hidden;background:#102723}
+.fawaz-hero-backdrop>img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;
+  opacity:.9;filter:brightness(.68) saturate(.68) contrast(1.08);
+  transform:scale(1.025);animation:fawazBackgroundDrift 28s ease-in-out infinite alternate;
+}
+.fawaz-hero-shade{
+  position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(270deg,rgba(8,25,22,.96) 0%,rgba(8,25,22,.89) 38%,rgba(8,25,22,.64) 70%,rgba(8,25,22,.34) 100%),
+    linear-gradient(0deg,rgba(8,25,22,.82) 0%,transparent 34%,rgba(8,25,22,.12) 100%);
+}
+.fawaz-hero-grid{
+  position:absolute;inset:0;z-index:2;opacity:.25;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.075) 1px,transparent 1px);
+  background-size:76px 76px;
+  mask-image:linear-gradient(270deg,#000 0%,transparent 82%);
+}
+.fawaz-hero-orbit{position:absolute;z-index:2;display:block;border:1px solid rgba(229,196,154,.23);border-radius:50%;pointer-events:none}
+.fawaz-hero-orbit--one{width:min(48vw,650px);aspect-ratio:1;left:-12%;top:-34%;box-shadow:0 0 0 22px rgba(229,196,154,.025),0 0 0 58px rgba(229,196,154,.02);animation:fawazOrbit 36s linear infinite}
+.fawaz-hero-orbit--two{width:min(24vw,330px);aspect-ratio:1;left:10%;bottom:-30%;border-style:dashed;opacity:.65;animation:fawazOrbit 52s linear infinite reverse}
+.fawaz-hero-content{
+  position:relative;z-index:3;display:flex;flex-direction:column;justify-content:space-between;
+  width:100%;max-width:1480px;min-height:inherit;margin-inline:auto;
+  padding-block:clamp(1.6rem,4vh,3rem) clamp(1.3rem,3vh,2.2rem);
+  padding-inline:clamp(22px,6vw,100px);
+}
+.fawaz-hero-topline{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding-bottom:1.1rem;border-bottom:1px solid rgba(255,255,255,.22);
+  color:rgba(255,255,255,.72);font-size:11px;letter-spacing:.04em
+}
+.fawaz-hero-kicker{display:inline-flex;align-items:center;gap:.7rem}
+.fawaz-hero-kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent-light);box-shadow:0 0 0 5px rgba(229,196,154,.13);animation:fawazPulse 2.6s ease-in-out infinite}
+.fawaz-hero-location{font-size:10px;letter-spacing:.16em;color:rgba(255,255,255,.55)}
+.fawaz-hero-main{
+  display:grid;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr);
+  align-items:center;gap:clamp(2rem,7vw,7rem);padding-block:clamp(2.5rem,7vh,5.5rem);
+}
+.fawaz-hero-copy{max-width:800px;min-width:0}
+.fawaz-hero-eyebrow{display:flex;align-items:center;gap:.8rem;margin-bottom:1.4rem;color:var(--accent-light);font-size:10px;letter-spacing:.15em}
+.fawaz-hero-eyebrow:before{content:"";display:block;width:34px;height:1px;background:var(--accent-light)}
+.fawaz-hero-title{
+  max-width:14ch;margin:0!important;color:#fff!important;
+  font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:clamp(3.2rem,6.4vw,6.6rem)!important;
+  font-weight:700!important;line-height:1.24!important;letter-spacing:-.065em!important;
+  text-wrap:balance;text-shadow:0 5px 32px rgba(0,0,0,.16)
+}
+.fawaz-hero-title span{display:inline-block;margin-top:.12em}
+.fawaz-hero-title em{font-style:normal;color:var(--accent-light);position:relative;white-space:nowrap}
+.fawaz-hero-title em:after{content:"";position:absolute;inset-inline:0;bottom:-.08em;height:2px;background:linear-gradient(90deg,transparent,var(--accent-light),transparent);transform:scaleX(.0);transform-origin:right;animation:fawazUnderline 1.2s .9s var(--ease) forwards}
+.fawaz-hero-lead{max-width:600px;margin-top:1.7rem;color:rgba(255,255,255,.78)!important;font-size:clamp(1rem,1.28vw,1.17rem);line-height:2.15}
+.fawaz-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.85rem;margin-top:2rem}
+.fawaz-action-primary,.fawaz-action-secondary{
+  min-height:54px;display:inline-flex;align-items:center;justify-content:center;gap:.9rem;
+  padding:.9rem 1.4rem;border-radius:4px;font-size:13px;font-weight:700;text-decoration:none;
+  transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s,box-shadow .35s;
+}
+.fawaz-action-primary{background:var(--accent-light);border:1px solid var(--accent-light);color:#1d302a!important;box-shadow:0 12px 30px rgba(0,0,0,.16)}
+.fawaz-action-primary:hover{transform:translateY(-4px);background:#fff;border-color:#fff;color:#1d302a!important;box-shadow:0 18px 36px rgba(0,0,0,.24)}
+.fawaz-action-primary svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s}
+.fawaz-action-primary:hover svg{transform:translate(-3px,-3px)}
+.fawaz-action-secondary{color:#fff!important;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.045);backdrop-filter:blur(8px)}
+.fawaz-action-secondary:hover{transform:translateY(-4px);border-color:var(--accent-light);background:rgba(229,196,154,.12);color:var(--accent-light)!important}
+.fawaz-action-secondary span{font-size:18px;transition:transform .3s}
+.fawaz-action-secondary:hover span{transform:translateX(-5px)}
+.fawaz-hero-facts{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,3vw,2.8rem);margin-top:clamp(2.1rem,5vh,3.5rem);padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.18)}
+.fawaz-hero-facts>div{display:flex;align-items:center;gap:.55rem;color:rgba(255,255,255,.85);font-size:12px}
+.fawaz-hero-facts span{font-size:9px;letter-spacing:.12em;color:var(--accent-light)}
+.fawaz-hero-facts b{font-weight:600}
+.fawaz-hero-note{
+  position:relative;isolation:isolate;overflow:hidden;max-width:340px;justify-self:end;
+  padding:clamp(1.35rem,2.4vw,2rem);border:1px solid rgba(255,255,255,.25);
+  background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.035));
+  box-shadow:0 28px 70px rgba(0,0,0,.2);backdrop-filter:blur(14px) saturate(125%);
+  transform:translateY(12px);transition:transform .55s var(--ease),border-color .45s,background .45s;
+}
+.fawaz-hero-note:hover{transform:translateY(0);border-color:rgba(229,196,154,.7);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.055))}
+.fawaz-hero-note:after{content:"";position:absolute;z-index:-1;width:190px;height:190px;left:-80px;bottom:-110px;border:1px solid rgba(229,196,154,.35);border-radius:50%;box-shadow:0 0 0 18px rgba(229,196,154,.04),0 0 0 38px rgba(229,196,154,.025)}
+.fawaz-hero-note-head,.fawaz-hero-note-foot{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.fawaz-hero-note-head{padding-bottom:.85rem;border-bottom:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.65);font-size:10px}
+.fawaz-hero-note-mark{display:grid;place-items:center;width:58px;height:58px;margin:1.5rem 0 1rem;border:1px solid rgba(229,196,154,.55);border-radius:50%;color:var(--accent-light);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:30px;box-shadow:0 0 0 8px rgba(229,196,154,.06);transition:transform .65s var(--ease)}
+.fawaz-hero-note:hover .fawaz-hero-note-mark{transform:rotate(-12deg) scale(1.06)}
+.fawaz-hero-note-title{max-width:18ch;color:#fff;font-size:clamp(1.2rem,1.8vw,1.55rem);font-weight:700;line-height:1.7}
+.fawaz-hero-note-copy{margin-top:.65rem;color:rgba(255,255,255,.68);font-size:12.5px;line-height:2}
+.fawaz-hero-note-foot{justify-content:flex-start;margin-top:1.35rem;padding-top:.9rem;border-top:1px solid rgba(255,255,255,.16);color:var(--accent-light);font-size:10px}
+.fawaz-hero-note-foot i{width:22px;height:1px;background:rgba(229,196,154,.65)}
+.fawaz-hero-bottom{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.52);font-size:9px;letter-spacing:.12em}
+.fawaz-hero-scroll{display:inline-flex;align-items:center;gap:.65rem}
+.fawaz-hero-scroll i{display:block;width:1px;height:24px;background:var(--accent-light);transform-origin:top;animation:fawazScrollPulse 1.8s ease-in-out infinite}
+.fawaz-hero-bottom-caption{font-size:10px;letter-spacing:.04em}
+
+/* Content sections: clear rhythm and interactive surfaces */
+main>section:not(.fawaz-home-hero){
+  position:relative;isolation:isolate;scroll-margin-top:108px;
+  padding-block:clamp(3.8rem,7vw,6.5rem)!important;border-color:var(--line)!important;
+}
+main>section:not(.fawaz-home-hero):nth-of-type(even){background:rgba(229,235,226,.64)!important}
+main>section:not(.fawaz-home-hero):nth-of-type(odd){background:rgba(255,253,247,.82)!important}
+main>section:not(.fawaz-home-hero):after{
+  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.65;
+  background:radial-gradient(circle at 96% 12%,rgba(189,135,82,.11),transparent 17%),radial-gradient(circle at 4% 88%,rgba(35,75,67,.065),transparent 19%)
+}
+main>section:not(.fawaz-home-hero) .frame{position:relative;z-index:1}
+main>section:not(.fawaz-home-hero) .frame>div:first-child{margin-bottom:1.25rem}
+main>section:not(.fawaz-home-hero) .frame p{ text-wrap:pretty }
+.card,.role-card,.service-card,.article-card,.fawaz-role-panel{
+  box-sizing:border-box;padding:clamp(1.25rem,2.3vw,2rem)!important;
+  border:1px solid var(--line)!important;border-radius:10px!important;
+  background:rgba(255,253,247,.94)!important;box-shadow:0 14px 40px -32px rgba(23,51,47,.34);
+  transition:transform .48s var(--ease),box-shadow .48s,border-color .4s,background .4s!important
+}
+.card:hover,.role-card:hover,.service-card:hover,.article-card:hover{
+  transform:translateY(-7px);border-color:rgba(189,135,82,.68)!important;
+  box-shadow:0 24px 54px -32px rgba(23,51,47,.28)
+}
+.card p,.role-card p,.service-card p,.article-card p{line-height:2}
+.fawaz-role-options>button{transition:color .35s,background .4s,transform .4s,box-shadow .4s!important}
+.fawaz-role-options>button:hover{transform:translateY(-3px)}
+.fawaz-role-options>button[aria-pressed=true]{box-shadow:inset 0 -3px var(--accent-light),0 14px 28px rgba(23,51,47,.13)!important}
+.fawaz-role-panel{animation:fawazPanelIn .55s var(--ease) both}
+.fawaz-service-row{transition:padding .4s var(--ease),color .35s,transform .4s!important}
+.fawaz-service-row:hover{transform:translateX(-4px)}
+main a.group{
+  transition:transform .45s var(--ease),background .4s,color .35s,box-shadow .45s!important
+}
+main a.group:hover{box-shadow:0 22px 48px -30px rgba(23,51,47,.35)!important}
+main a.group:hover *{color:#fff!important}
+main a.group:hover .mono,main a.group:hover p:first-child{color:var(--accent-light)!important}
+main a.group:hover h3{color:#fff!important}
+.section-head a,.ulink{transition:color .3s,background-size .3s,transform .3s}
+.section-head a:hover,.ulink:hover{color:var(--accent-deep)!important}
+.marquee-mask{background:var(--ink)!important;padding-block:1rem}
+.marquee-mask span{color:rgba(255,255,255,.86)!important}
+.marquee-mask span>span:last-child{color:var(--accent-light)!important}
+.marquee-track{animation-duration:38s!important}
+.marquee-mask:hover .marquee-track{animation-play-state:paused}
+footer{background:#17332f!important;color:#f5f1e8!important;border-top:3px solid var(--accent)!important}
+footer .fawaz-wordmark .wordmark-copy>span:first-child{color:#f5f1e8!important}
+footer .fawaz-wordmark .wordmark-copy small{color:rgba(245,241,232,.7)!important}
+footer a:hover{color:var(--accent-light)!important}
+footer .btn-inverse{background:#f5f1e8!important;color:#17332f!important;border-color:#f5f1e8!important}
+footer .btn-inverse:hover{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+
+/* Homepage final CTA: controlled contrast, no inherited white-on-white states */
+.fawaz-final-cta{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding-block:clamp(3.5rem,7vw,6.5rem)!important;
+  color:#fff!important;background:#17332f!important;border-top:1px solid rgba(189,135,82,.5)!important;
+}
+.fawaz-final-cta:before{
+  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 12% 40%,rgba(189,135,82,.18),transparent 28%),linear-gradient(120deg,transparent 45%,rgba(255,255,255,.035) 45.1%,transparent 45.4%);
+}
+.fawaz-final-cta:after{
+  content:"";position:absolute;z-index:-1;inset-inline-end:-110px;top:-180px;width:460px;height:460px;border:1px solid rgba(229,196,154,.19);border-radius:50%;box-shadow:0 0 0 24px rgba(229,196,154,.025),0 0 0 56px rgba(229,196,154,.018);pointer-events:none
+}
+.fawaz-final-cta-inner{padding-block:0!important}
+.fawaz-final-cta .d2{color:#fff!important}
+.fawaz-final-cta-kicker{color:var(--accent-light)!important;font-size:10px;letter-spacing:.16em}
+.fawaz-final-cta-copy{color:rgba(255,255,255,.76)!important}
+.fawaz-final-cta-side{position:relative}
+.fawaz-final-cta-side>div:first-child{display:flex;flex-wrap:wrap;gap:.8rem}
+.fawaz-cta-contact,.fawaz-cta-whatsapp{
+  min-height:54px;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  padding:.85rem 1.3rem;border-radius:4px;font-size:13px;font-weight:700;text-decoration:none;
+  transition:transform .32s var(--ease),background .32s,color .32s,border-color .32s,box-shadow .32s
+}
+.fawaz-cta-contact{background:#f5f1e8!important;color:#17332f!important;border:1px solid #f5f1e8!important}
+.fawaz-cta-contact:hover{background:var(--accent-light)!important;color:#17332f!important;border-color:var(--accent-light)!important;transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.fawaz-cta-whatsapp{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.62)!important}
+.fawaz-cta-whatsapp:hover{background:#fff!important;color:#17332f!important;border-color:#fff!important;transform:translateY(-3px)}
+.fawaz-final-cta-details{border-top:1px solid rgba(255,255,255,.22)!important;color:#fff}
+.fawaz-final-cta-details dt{color:rgba(255,255,255,.6)!important}
+.fawaz-final-cta-details dd{color:rgba(255,255,255,.86)!important;max-width:70%;text-align:end}
+
+/* Global interaction polish and accessible motion */
+a:not(.btn):not(.btn-solid):not(.btn-accent):not(.btn-inverse):not(.btn-ghost):not(.fawaz-action-primary):not(.fawaz-action-secondary):not(.fawaz-cta-contact):not(.fawaz-cta-whatsapp){text-underline-offset:5px}
+.fawaz-motion-item{transition:opacity .85s var(--ease),transform .85s var(--ease),filter .85s var(--ease)}
+html.fawaz-motion-ready .fawaz-motion-item.fawaz-pending{opacity:0;transform:translateY(34px) scale(.985);filter:blur(9px)}
+html.fawaz-motion-ready .fawaz-motion-item.fawaz-visible{opacity:1;transform:none;filter:blur(0)}
+html.fawaz-motion-ready [data-reveal]:not(.in){opacity:0;transform:translateY(24px);filter:blur(7px)}
+html.fawaz-motion-ready [data-reveal].in{opacity:1;transform:none;filter:none;transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+@keyframes fawazBackgroundDrift{from{transform:scale(1.025) translate3d(0,0,0)}to{transform:scale(1.11) translate3d(-1.2%,.6%,0)}}
+@keyframes fawazOrbit{to{transform:rotate(360deg)}}
+@keyframes fawazPulse{0%,100%{box-shadow:0 0 0 5px rgba(229,196,154,.12)}50%{box-shadow:0 0 0 9px rgba(229,196,154,.025)}}
+@keyframes fawazUnderline{to{transform:scaleX(1)}}
+@keyframes fawazScrollPulse{0%,100%{transform:scaleY(.5);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+@media(max-width:1100px){
+  main>section.fawaz-home-hero{min-height:clamp(680px,calc(100svh - 100px),880px)!important}
+  .fawaz-hero-main{grid-template-columns:minmax(0,1fr) minmax(230px,.55fr);gap:2rem}
+  .fawaz-hero-title{font-size:clamp(3rem,6.5vw,5.4rem)!important}
+}
+@media(max-width:820px){
+  main>section.fawaz-home-hero{min-height:0!important}
+  .fawaz-hero-content{min-height:0;padding-block:1.4rem 1.2rem;padding-inline:clamp(18px,4vw,32px)}
+  .fawaz-hero-main{grid-template-columns:minmax(0,1fr);gap:2rem;padding-block:3.2rem}
+  .fawaz-hero-copy{max-width:760px}
+  .fawaz-hero-title{font-size:clamp(3rem,8.5vw,5.2rem)!important;max-width:13ch}
+  .fawaz-hero-note{justify-self:start;max-width:520px;width:100%;padding:1.25rem}
+  .fawaz-hero-note-mark{width:46px;height:46px;margin:.9rem 0 .7rem;font-size:24px}
+  .fawaz-hero-note-title{font-size:1.2rem}
+  .fawaz-hero-bottom{margin-top:auto}
+  .fawaz-hero-orbit--one{width:75vw;left:-25%;top:-12%}
+  .fawaz-hero-orbit--two{width:44vw;left:-6%;bottom:2%}
+}
+@media(max-width:600px){
+  .frame{padding-inline:18px}
+  header.sticky .frame{padding-inline:14px}
+  header .fawaz-mark{width:42px;height:42px}
+  header .wordmark-copy>span:first-child{font-size:1.35rem!important}
+  header .wordmark-copy small{font-size:8px!important}
+  .fawaz-hero-content{padding-inline:18px;padding-block:1rem}
+  .fawaz-hero-topline{align-items:flex-start;flex-direction:column;gap:.55rem;padding-bottom:.8rem}
+  .fawaz-hero-kicker{font-size:10px}
+  .fawaz-hero-location{font-size:9px}
+  .fawaz-hero-main{gap:1.5rem;padding-block:2.3rem}
+  .fawaz-hero-eyebrow{font-size:8px;margin-bottom:1rem}
+  .fawaz-hero-title{font-size:clamp(2.55rem,11.3vw,3.65rem)!important;line-height:1.34!important;letter-spacing:-.055em!important}
+  .fawaz-hero-title span{margin-top:.08em}
+  .fawaz-hero-lead{font-size:14px;margin-top:1.1rem;line-height:2.05}
+  .fawaz-hero-actions{display:grid;grid-template-columns:1fr;gap:.65rem;margin-top:1.4rem}
+  .fawaz-action-primary,.fawaz-action-secondary{width:100%;min-height:50px}
+  .fawaz-hero-facts{gap:.7rem 1rem;margin-top:1.5rem;padding-top:.9rem}
+  .fawaz-hero-facts>div{font-size:10px}
+  .fawaz-hero-note{padding:1.05rem}
+  .fawaz-hero-note-copy{font-size:12px}
+  .fawaz-hero-bottom{font-size:8px}
+  .fawaz-hero-bottom-caption{font-size:9px}
+  main>section:not(.fawaz-home-hero){padding-block:3.4rem!important}
+  .fawaz-role-options>button{min-height:118px!important;padding:.9rem!important}
+  .fawaz-role-panel{padding:1.15rem!important}
+  .fawaz-service-row{padding:1.1rem .65rem!important}
+  .fawaz-final-cta{padding-block:3.4rem!important}
+  .fawaz-final-cta-side>div:first-child{display:grid;grid-template-columns:1fr}
+  .fawaz-cta-contact,.fawaz-cta-whatsapp{width:100%}
+  .fawaz-final-cta-details dd{max-width:66%;overflow-wrap:anywhere}
+  footer .grid{grid-template-columns:1fr!important}
+  body{padding-bottom:72px}
+}
+@media(max-width:380px){
+  .fawaz-hero-title{font-size:2.4rem!important}
+  .fawaz-hero-facts{display:grid;grid-template-columns:1fr 1fr}
+  .fawaz-hero-bottom-caption{max-width:50%;text-align:end}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .fawaz-hero-backdrop>img,.fawaz-hero-orbit,.fawaz-hero-kicker i,.fawaz-hero-title em:after,.fawaz-hero-scroll i{animation:none!important}
+  *,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}
+  html.fawaz-motion-ready .fawaz-motion-item,html.fawaz-motion-ready [data-reveal]{opacity:1!important;transform:none!important;filter:none!important}
+}
