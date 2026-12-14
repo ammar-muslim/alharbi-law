@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { principal } from '../../lib/team';
 
 export const metadata = {
   title: 'منهج المكتب',
@@ -23,6 +24,24 @@ export default function AboutPage() {
           <p className="lead mt-6 max-w-2xl">
             يتركز نطاق العمل على التحكيم ومنازعات الإنشاءات ومطالبات المشاريع ومراجعة عقودها. لا يبدأ التقييم من حجم المطالبة أو وصف النزاع، بل من العقد والوقائع والمستندات المتاحة.
           </p>
+        </div>
+      </section>
+
+      <section className="border-b border-ink/20 py-10 md:py-14">
+        <div className="frame grid gap-8 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-5">
+            <p className="mono text-accent">RESPONSIBLE COUNSEL / المحامي المسؤول</p>
+            <h2 className="d2 mt-4">{principal.name}</h2>
+            <p className="mt-3 text-[13px] text-ink/60">{principal.role}</p>
+          </div>
+          <div className="lg:col-span-7">
+            <p className="max-w-2xl text-[14px] leading-[2] text-ink/75">
+              يتولى المحامي المسؤول فهم المسألة ومراجعة العقد والمستندات المتاحة وتحديد نطاق العمل. وقد تُطلب مراجعة فنية أو بحثية عند الحاجة، مع بقاء التواصل القانوني ومسؤولية التكليف واضحة للعميل.
+            </p>
+            <p className="mt-3 text-[11.5px] leading-[1.8] text-ink/50">
+              الاسم المعروض جزء من النموذج الافتراضي، وتُستبدل بيانات المحامي وسيرته المهنية بالبيانات المعتمدة قبل إطلاق الموقع لمكتب فعلي.
+            </p>
+          </div>
         </div>
       </section>
 
