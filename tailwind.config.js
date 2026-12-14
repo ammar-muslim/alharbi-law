@@ -4,9 +4,9 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#16263B',
-        paper: '#FBFAF6',
-        accent: '#A9884B',
+        ink: '#173D36',
+        paper: '#F8F5EE',
+        accent: '#B98758',
       },
       fontFamily: {
         display: ['var(--font-display)', 'serif'],
