@@ -62,7 +62,7 @@ export default function Header() {
       </header>
 
       {open && (
-        <div id="mobile-nav" role="dialog" aria-modal="true" aria-label="القائمة الرئيسية" className="fixed inset-0 z-50 overflow-y-auto bg-ink text-paper xl:hidden">
+        <div id="mobile-nav" role="dialog" aria-modal="true" aria-label="القائمة الرئيسية" className="fixed inset-0 z-[60] overflow-y-auto bg-ink text-paper xl:hidden">
           <div className="frame flex h-[68px] items-center justify-between gap-4">
             <Wordmark tone="paper" compact />
             <button type="button" onClick={() => setOpen(false)} className="btn btn-ghost shrink-0 px-3 py-2 text-[12px]" autoFocus>إغلاق</button>
