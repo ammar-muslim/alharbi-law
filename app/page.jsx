@@ -23,11 +23,7 @@ export default function Home() {
     <>
       <section className="fawaz-home-hero">
         <div className="fawaz-hero-backdrop" aria-hidden="true">
-          <img src={a(images.hero.file)} alt="" fetchPriority="high" />
           <span className="fawaz-hero-shade" />
-          <span className="fawaz-hero-grid" />
-          <span className="fawaz-hero-orbit fawaz-hero-orbit--one" />
-          <span className="fawaz-hero-orbit fawaz-hero-orbit--two" />
         </div>
         <div className="frame fawaz-hero-content">
           <div className="fawaz-hero-topline">
@@ -64,16 +60,14 @@ export default function Home() {
             </div>
 
             <aside className="fawaz-hero-note" data-reveal style={{ '--d': '320ms' }}>
-              <div className="fawaz-hero-dossier" aria-hidden="true">
-                <div className="fawaz-dossier-top"><span>ملف المشروع</span><span dir="ltr">CASE / 01</span></div>
-                <div className="fawaz-dossier-lines"><i/><i/><i/><i/></div>
-                <div className="fawaz-dossier-bottom"><span>العقد</span><span>المراسلات</span><span>التواريخ</span></div>
-              </div>
+              <figure className="fawaz-hero-photo">
+                <img src="https://images.pexels.com/photos/7984482/pexels-photo-7984482.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="اجتماع مهني بين مختصين بزي خليجي لمراجعة مستندات العمل" loading="eager" />
+                <figcaption><span>مراجعة مهنية للمستندات</span><small dir="ltr">CONTRACT REVIEW</small></figcaption>
+              </figure>
               <div className="fawaz-hero-note-head">
                 <span>منهج العمل</span>
                 <span dir="ltr">01 — 04</span>
               </div>
-              <div className="fawaz-hero-note-mark" aria-hidden="true">ف</div>
               <p className="fawaz-hero-note-title">كل ادعاء يحتاج إلى واقعة، وكل واقعة تحتاج إلى مستند.</p>
               <p className="fawaz-hero-note-copy">نرتب الأحداث زمنيًا، ونراجع ما يسندها من عقد أو مراسلة أو سجل مشروع.</p>
               <div className="fawaz-hero-note-foot">
