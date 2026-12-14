@@ -431,7 +431,7 @@ footer .btn-inverse:hover{background:#b58a54!important;color:#fff!important;bord
 }
 
 /* Final spacing pass: remove duplicated audience list from the hero */
-.fawaz-home-hero .mt-10.hidden.lg\\:block{display:none!important}
+.fawaz-home-hero .mt-10.hidden[class~="lg:block"]{display:none!important}
 .fawaz-home-hero>.frame:first-child{row-gap:0}
 .fawaz-home-hero>.frame:first-child>.grid>div:nth-child(2){align-self:center}
 .fawaz-home-hero>.frame:first-child dl{margin-top:clamp(1.5rem,3vh,2.5rem)!important}
