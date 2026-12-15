@@ -1230,3 +1230,8 @@ a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:
  .fawaz-story-steps{margin-bottom:-7rem!important}
  .fawaz-role-lab{margin-bottom:-6.5rem!important}
 }
+
+
+/* Mobile menu contrast: active link and sequence numbers only. */
+#mobile-nav a[aria-current="page"],
+#mobile-nav .mono{color:#E1B18E!important}
