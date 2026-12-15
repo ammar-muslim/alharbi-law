@@ -5,6 +5,7 @@ import { faqs } from '../../lib/faq';
 import { site } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/faq/' },
   title: 'أسئلة شائعة',
   description: 'إجابات عامة عن التحكيم ومطالبات التأخير وعقود المقاولات والأتعاب والمستندات.',
 };

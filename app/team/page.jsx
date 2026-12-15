@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { teamStructure } from '../../lib/team';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/team/' },
   title: 'المسؤوليات المهنية',
   description: 'الأدوار التي قد تشارك في مراجعة ملف قانوني أو نزاع إنشائي بحسب طبيعة المسألة.',
 };

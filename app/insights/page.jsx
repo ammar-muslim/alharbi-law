@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { articles } from '../../lib/articles';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/insights/' },
   title: 'مقالات توعوية',
   description: 'معلومات عامة حول التحكيم الإنشائي ومطالبات التأخير وعقود المقاولات.',
 };

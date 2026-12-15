@@ -3,6 +3,7 @@ import ContactForm from '../../components/ContactForm';
 import { site } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/contact/' },
   title: 'تواصل',
   description: 'ابدأ بوصف مختصر لمسألة في مشروع إنشائي، ثم تعرّف إلى الخطوة التالية ونطاق العمل قبل التعاقد.',
 };

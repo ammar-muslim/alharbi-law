@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/privacy/' },
   title: 'سياسة الخصوصية',
   description: 'معلومات عن البيانات التي يكتبها الزائر في نموذج التواصل وكيفية انتقالها إلى واتساب.',
 };

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/about/' },
   title: 'منهج المكتب',
   description: 'كيف يُفحص النزاع الإنشائي، وما الذي يسبق قبول الملف أو تقديم الرأي القانوني.',
 };

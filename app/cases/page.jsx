@@ -3,6 +3,7 @@ import { cases } from '../../lib/cases';
 import { site } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/cases/' },
   title: 'مسائل المشاريع',
   description: 'مسائل في تسليم المواقع والأعمال الإضافية ومراجعة عقود المشاريع، مع توضيح عناصر الفحص.',
 };

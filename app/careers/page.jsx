@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/careers/' },
   title: 'العمل معنا',
   description: 'معلومات عن فرص التعاون المهني في مكتب الفواز للمحاماة.',
 };

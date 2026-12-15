@@ -9,6 +9,8 @@ import { process } from '../lib/team';
 import { articles } from '../lib/articles';
 import { cases } from '../lib/cases';
 
+
+export const metadata = { alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/' } };
 const ticker = [
   'التحكيم في منازعات الإنشاءات',
   'مطالبات التأخير وتمديد المدة',

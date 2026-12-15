@@ -5,6 +5,7 @@ import { services } from '../../lib/services';
 import { site } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/services/' },
   title: 'الخدمات',
   description:
     'أربع خدمات في نزاعات الإنشاءات: التحكيم، مطالبات التأخير وتمديد المدة، صياغة ومراجعة العقود، والغرامات والشرط الجزائي.',
