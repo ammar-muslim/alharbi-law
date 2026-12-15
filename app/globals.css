@@ -632,3 +632,13 @@ main>section.fawaz-home-hero .fawaz-hero-facts{
 }
 main>section.fawaz-home-hero .fawaz-hero-facts span{color:#76512F!important;font-weight:800!important}
 main>section.fawaz-home-hero .fawaz-hero-facts b{color:#173D36!important;font-weight:800!important}
+
+
+/* Keep every first-screen Fawaz hero element visible even if the reveal observer fails. */
+main>section.fawaz-home-hero [data-reveal]{
+  opacity:1!important;
+  visibility:visible!important;
+}
+@media(max-width:767px){
+  main>section.fawaz-home-hero [data-reveal]{opacity:1!important;visibility:visible!important}
+}
