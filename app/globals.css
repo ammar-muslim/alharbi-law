@@ -505,3 +505,34 @@ main>section.fawaz-home-hero figure.fawaz-hero-photo img{
   box-shadow:none!important;
   background:transparent!important;
 }
+
+/* Fawaz hero: remove every visual frame from the editorial image. */
+main>section.fawaz-home-hero figure.fawaz-hero-photo,
+main>section.fawaz-home-hero figure.fawaz-hero-photo *{
+  border:none!important;
+  outline:none!important;
+  box-shadow:none!important;
+}
+main>section.fawaz-home-hero figure.fawaz-hero-photo{
+  background:transparent!important;
+  padding-inline-start:0;
+}
+main>section.fawaz-home-hero figure.fawaz-hero-photo img{
+  display:block;
+  background:transparent!important;
+  border-radius:0!important;
+}
+main>section.fawaz-home-hero .fawaz-hero-facts{
+  background:#F8F5EE;
+  border:1px solid rgba(23,61,54,.2);
+  padding:.75rem .9rem;
+  color:#173D36;
+}
+main>section.fawaz-home-hero .fawaz-hero-facts span{
+  color:#76512F;
+  font-weight:700;
+}
+main>section.fawaz-home-hero .fawaz-hero-facts b{
+  color:#173D36;
+  font-weight:750;
+}
