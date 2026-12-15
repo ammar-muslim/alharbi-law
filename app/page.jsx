@@ -21,27 +21,19 @@ export default function Home() {
   return (
     <>
       <section className="fawaz-home-hero">
-        <div className="fawaz-hero-backdrop" aria-hidden="true">
-          <span className="fawaz-hero-shade" />
-        </div>
         <div className="frame fawaz-hero-content">
-          <div className="fawaz-hero-topline">
-            
-            <span className="fawaz-hero-location" dir="ltr">RIYADH · SAUDI ARABIA</span>
-          </div>
-
           <div className="fawaz-hero-main">
             <div className="fawaz-hero-copy">
-              
+              <span className="fawaz-hero-location" dir="ltr">RIYADH · SAUDI ARABIA</span>
               <h1 className="fawaz-hero-title" data-reveal>
                 الوقائع أولًا.
                 <br />
                 <span>والحُجّة في <em>التفاصيل.</em></span>
               </h1>
-              <p className="fawaz-hero-lead" data-reveal style={{ '--d': '120ms' }}>
+              <p className="fawaz-hero-lead" data-reveal style={{ '--d': '100ms' }}>
                 نساعدك على فهم موقفك في نزاع المشروع، ومراجعة العقد والمراسلات، وتحديد الخطوة القانونية المناسبة قبل الالتزام بأي إجراء.
               </p>
-              <div className="fawaz-hero-actions" data-reveal style={{ '--d': '200ms' }}>
+              <div className="fawaz-hero-actions" data-reveal style={{ '--d': '180ms' }}>
                 <Link href="/contact" className="fawaz-action-primary">
                   <span>صف المسألة</span>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
@@ -51,32 +43,19 @@ export default function Home() {
                   <span aria-hidden="true">←</span>
                 </Link>
               </div>
-              <div className="fawaz-hero-facts" data-reveal style={{ '--d': '280ms' }}>
+              <div className="fawaz-hero-facts" data-reveal style={{ '--d': '260ms' }}>
                 <div><span>01</span><b>افهم موقفك</b></div>
                 <div><span>02</span><b>راجع المستندات</b></div>
                 <div><span>03</span><b>حدد الخطوة التالية</b></div>
               </div>
             </div>
-
-            <aside className="fawaz-hero-note" data-reveal style={{ '--d': '320ms' }}>
-              <figure className="fawaz-hero-photo">
-                <img src="https://images.pexels.com/photos/8939106/pexels-photo-8939106.jpeg?auto=compress&cs=tinysrgb&w=700&h=1200&fit=crop" alt="رجل بزي تقليدي يناقش أعمالًا داخل مكتب" loading="eager" />
-                <figcaption><span>نقاش مهني داخل بيئة مكتبية</span><small dir="ltr">CONTRACT REVIEW</small></figcaption>
-              </figure>
-              <div className="fawaz-hero-note-head">
-                <span>منهج العمل</span>
-                <span dir="ltr">01 — 04</span>
-              </div>
-              <p className="fawaz-hero-note-title">كل ادعاء يحتاج إلى واقعة، وكل واقعة تحتاج إلى مستند.</p>
-              <p className="fawaz-hero-note-copy">نرتب الأحداث زمنيًا، ونراجع ما يسندها من عقد أو مراسلة أو سجل مشروع.</p>
-              <div className="fawaz-hero-note-foot">
-                <span>فهم واضح</span><i /><span>خطوة محسوبة</span>
-              </div>
-            </aside>
+            <figure className="fawaz-hero-photo" data-reveal style={{ '--d': '220ms' }}>
+              <img src="https://images.pexels.com/photos/8939106/pexels-photo-8939106.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1300&fit=crop" alt="نقاش مهني حول مستندات مشروع" loading="eager" />
+              <figcaption><span>قراءة المستندات قبل اتخاذ القرار</span><small dir="ltr">CONTRACT REVIEW</small></figcaption>
+            </figure>
           </div>
-
           <div className="fawaz-hero-bottom">
-            <span className="fawaz-hero-scroll"><i /> SCROLL TO EXPLORE</span>
+            <span>CONSTRUCTION · ARBITRATION · CONTRACTS</span>
             <span className="fawaz-hero-bottom-caption">الرياض — المملكة العربية السعودية</span>
           </div>
         </div>
