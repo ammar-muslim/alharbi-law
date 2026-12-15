@@ -408,3 +408,69 @@ main>section.fawaz-home-hero:before{opacity:.7}
  .fawaz-hero-photo{display:none}
  .fawaz-hero-bottom{font-size:8px;flex-wrap:wrap}
 }
+
+
+/* Al-Fawaz measured live-fold corrections */
+main>section.fawaz-home-hero{
+  min-height:auto;
+  padding-top:1rem;
+  padding-bottom:1rem;
+}
+main>section.fawaz-home-hero>.fawaz-hero-content{
+  padding-top:0;
+}
+.fawaz-hero-copy{
+  justify-content:flex-start;
+  padding-top:0;
+}
+.fawaz-hero-title{
+  font-size:clamp(2.5rem,4.6vw,4.55rem);
+  line-height:1.17;
+}
+.fawaz-hero-lead{
+  margin-top:.5rem;
+  line-height:1.75;
+}
+.fawaz-hero-actions{
+  margin-top:.75rem;
+  position:relative;
+  z-index:5;
+}
+.fawaz-hero-photo{
+  border:0;
+  border-inline-start:1px solid var(--accent);
+  border-radius:0;
+  box-shadow:none;
+  background:transparent;
+  padding-inline-start:1.1rem;
+  margin-block:0;
+}
+.fawaz-hero-photo img{
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:transparent;
+  height:clamp(260px,36vh,340px);
+  max-height:none;
+}
+.fawaz-hero-photo figcaption{
+  background:transparent;
+  box-shadow:none;
+}
+@media(min-width:1024px){
+  .fawaz-hero-photo{
+    margin-inline-end:calc((min(1520px,100vw) - 100vw)/2 - clamp(54px,6vw,100px));
+    padding-inline-end:0;
+  }
+}
+@media(max-width:767px){
+  main>section.fawaz-home-hero{padding-top:.75rem}
+  .fawaz-hero-title{font-size:clamp(2.3rem,9.5vw,3.35rem);line-height:1.28}
+  .fawaz-hero-actions{margin-top:.65rem}
+}
+/* Keep the floating WhatsApp control clear of the hero's action row. */
+body:has(.fawaz-home-hero) a[href*="wa.me"][style*="position: fixed"],
+body:has(.fawaz-home-hero) a[href*="wa.me"][style*="position:fixed"]{
+  inset-inline-start:1rem;
+  inset-inline-end:auto;
+}
