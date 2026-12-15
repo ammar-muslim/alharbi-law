@@ -344,7 +344,7 @@ main>section.fawaz-home-hero figure{animation:fawazRise 1s .22s both}
 .card,.role-card,.service-card,.article-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s}
 .card:hover,.role-card:hover,.service-card:hover,.article-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px -30px rgba(23,61,54,.38)}
 @media(min-width:1024px) and (min-height:760px){
- main>section.fawaz-home-hero{min-height:calc(100svh - 144px)}
+ main>section.fawaz-home-hero{min-height:auto}
  main>section.fawaz-home-hero>.frame:first-child{padding-top:1rem}
  main>section.fawaz-home-hero>.frame.mt-10{margin-top:1.2rem}
  main>section.fawaz-home-hero figure img{max-height:clamp(210px,27vh,300px)}
