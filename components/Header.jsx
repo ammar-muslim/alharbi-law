@@ -34,7 +34,7 @@ export default function Header() {
 
       <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
         <div className="frame flex h-[68px] items-center justify-between gap-4 md:h-[76px]">
-          <Link href="/" className="group flex min-w-0 items-center no-underline" aria-label={site.full}>
+          <Link href="/" className="group flex min-h-[44px] min-w-0 items-center no-underline" aria-label={site.full}>
             <Wordmark />
           </Link>
 
