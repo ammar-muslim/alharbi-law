@@ -1214,3 +1214,10 @@ main>section.fawaz-home-hero{min-height:auto;padding-block:8px 1.25rem;overflow:
 /* Expanded hit area for the centered ready-message CTA link; visual layout unchanged. */
 a.mono.mt-4{position:relative}
 a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:-12px}
+
+/* Desktop-only spacing correction: fawaz story to position section */
+@media(min-width:1024px){
+ .fawaz-story{padding-bottom:2.5rem!important}
+ .fawaz-story-steps>.fawaz-story-step:last-child{padding-bottom:.8rem!important}
+ main>.fawaz-story+section.py-10{padding-top:2.5rem!important}
+}
