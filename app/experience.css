@@ -1235,3 +1235,11 @@ a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:
 /* Mobile menu contrast: active link and sequence numbers only. */
 #mobile-nav a[aria-current="page"],
 #mobile-nav .mono{color:#E1B18E!important}
+
+/* Mobile WhatsApp popover: enlarge touch targets without changing visible geometry. */
+@media(max-width:767px){
+  .fawaz-wa-head button{position:relative!important}
+  .fawaz-wa-head button::after{content:"";position:absolute;inset:-8px}
+  .fawaz-wa-options button{position:relative!important}
+  .fawaz-wa-options button::after{content:"";position:absolute;inset:-1px 0}
+}
