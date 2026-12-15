@@ -531,7 +531,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 /* Full-bleed hero: the photograph is the environment, not a card beside copy */
 main>section.fawaz-home-hero{
   position:relative;isolation:isolate;display:flex!important;align-items:stretch;
-  min-height:clamp(680px,calc(100svh - 112px),940px)!important;
+  min-height:auto;
   height:auto!important;overflow:hidden!important;padding:0!important;
   color:#fff!important;background:#102723!important;border:0!important;
 }
@@ -724,7 +724,7 @@ html.fawaz-motion-ready [data-reveal].in{opacity:1;transform:none;filter:none;tr
 @keyframes fawazUnderline{to{transform:scaleX(1)}}
 @keyframes fawazScrollPulse{0%,100%{transform:scaleY(.5);opacity:.5}50%{transform:scaleY(1);opacity:1}}
 @media(max-width:1100px){
-  main>section.fawaz-home-hero{min-height:clamp(680px,calc(100svh - 100px),880px)!important}
+  main>section.fawaz-home-hero{min-height:auto}
   .fawaz-hero-main{grid-template-columns:minmax(0,1fr) minmax(230px,.55fr);gap:2rem}
   .fawaz-hero-title{font-size:clamp(3rem,6.5vw,5.4rem)!important}
 }
@@ -939,8 +939,7 @@ main>section:first-child:not(.fawaz-home-hero) .lead{max-width:65ch;line-height:
 }
 
 /* Final first-fold correction: remove unnecessary banner/image height and keep both actions in view */
-main>section.fawaz-home-hero{min-height:clamp(620px,calc(100svh - 96px),790px)!important}
-main>section.fawaz-home-hero>.fawaz-hero-content{padding-block:clamp(1rem,2vh,1.4rem)!important}
+main>section.fawaz-home-hero{min-height:auto}
 .fawaz-hero-topline{min-height:22px;margin-bottom:clamp(.7rem,1.4vh,1rem)!important}
 .fawaz-hero-topline .fawaz-hero-location{font-size:10px;letter-spacing:.14em}
 .fawaz-hero-main{grid-template-columns:minmax(0,1.1fr) minmax(280px,.72fr)!important;gap:clamp(1.5rem,4vw,3.5rem)!important;align-items:center!important}
@@ -995,7 +994,7 @@ main>section.fawaz-home-hero>.fawaz-hero-content{padding-block:clamp(1rem,2vh,1.
 
 /* FINAL ART DIRECTION — compact first fold, real photography, readable journey */
 main>section.fawaz-home-hero{
-  min-height:clamp(590px,calc(100svh - 82px),790px)!important;
+  min-height:auto;
   height:auto!important;display:flex!important;align-items:stretch!important;
   background:#102b27!important;overflow:hidden!important
 }
@@ -1109,31 +1108,10 @@ main>section.fawaz-home-hero:before{display:none!important}
 .fawaz-wa-trigger:hover i,.fawaz-wa-trigger:focus-visible i{background:#E5C49A!important;color:#173D36!important;border-color:#E5C49A!important}
 
 
-/* Hero portrait correction: use the vertical Pexels crop inside the original tall card. */
-.fawaz-hero-photo{
-  position:relative!important;
-  display:block!important;
-  width:100%!important;
-  aspect-ratio:296 / 590!important;
-  height:auto!important;
-  min-height:0!important;
-  max-height:none!important;
-  overflow:hidden!important;
-}
-.fawaz-hero-photo img{
-  display:block!important;
-  width:100%!important;
-  height:100%!important;
-  aspect-ratio:auto!important;
-  object-fit:cover!important;
-  object-position:center 22%!important;
-}
-@media(max-width:950px){
-  .fawaz-hero-photo{aspect-ratio:296 / 590!important;height:auto!important;max-height:none!important}
-}
-@media(max-width:700px){
-  .fawaz-hero-photo{aspect-ratio:296 / 590!important;height:auto!important;max-height:none!important}
-}
+/* Editorial portrait: standalone image, no card treatment or shadow. */
+.fawaz-hero-photo{position:relative;display:flex;width:100%;min-width:0;aspect-ratio:4/5;height:auto;max-height:none;overflow:hidden;border:0;border-inline-start:1px solid var(--accent);border-radius:0;box-shadow:none;background:transparent}
+.fawaz-hero-photo img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 38%;border:0;border-radius:0;box-shadow:none;background:transparent}
+@media(max-width:767px){.fawaz-hero-photo{display:flex;aspect-ratio:16/10;margin-top:.2rem;padding-inline-start:.75rem}.fawaz-hero-photo img{height:auto;min-height:210px;max-height:250px}}
 
 
 /* Responsive QA — keep floating contact controls clear of mobile/tablet content */
@@ -1192,4 +1170,29 @@ main>section.fawaz-home-hero:before{display:none!important}
     right:auto!important;
     bottom:max(14px,env(safe-area-inset-bottom))!important;
   }
+}
+
+/* Final first-fold guard: compact asymmetrical editorial composition. */
+main>section.fawaz-home-hero{min-height:auto;padding-block:8px 1.25rem;overflow:hidden}
+.fawaz-hero-content{padding-block:0}
+.fawaz-hero-main{grid-template-columns:minmax(0,1.12fr) minmax(260px,.88fr);gap:clamp(1rem,3vw,3rem);align-items:center}
+.fawaz-hero-copy{min-width:0;padding-block:.25rem}
+.fawaz-hero-title{font-size:clamp(2.55rem,4.6vw,4.5rem);line-height:1.2}
+.fawaz-hero-lead{max-width:56ch;line-height:1.8;margin-top:.45rem}
+.fawaz-hero-actions{margin-top:.75rem;gap:.65rem}
+.fawaz-hero-facts{margin-top:.75rem;padding-top:.65rem;gap:.55rem}
+.fawaz-hero-photo{margin-inline-end:calc((min(1520px,100vw) - 100vw)/2 - clamp(36px,5vw,76px));padding-inline-end:0}
+.fawaz-hero-photo figcaption{background:transparent;box-shadow:none}
+@media(max-width:767px){
+ main>section.fawaz-home-hero{padding-block:8px 1rem}
+ .fawaz-hero-content{padding-inline:18px}
+ .fawaz-hero-main{grid-template-columns:minmax(0,1fr);gap:.9rem}
+ .fawaz-hero-title{font-size:clamp(2.25rem,9.4vw,3.3rem);line-height:1.27}
+ .fawaz-hero-lead{font-size:14px;line-height:1.8}
+ .fawaz-hero-actions{display:flex;flex-wrap:wrap;margin-top:.65rem}
+ .fawaz-hero-actions>a{min-height:46px}
+ .fawaz-hero-facts{gap:.4rem;margin-top:.7rem}
+ .fawaz-hero-facts b{font-size:11px}
+ .fawaz-hero-photo{margin-inline-end:0;padding-inline-start:.7rem}
+ .fawaz-hero-bottom{margin-top:.6rem}
 }
