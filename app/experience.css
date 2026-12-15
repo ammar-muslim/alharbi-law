@@ -1201,7 +1201,6 @@ main>section.fawaz-home-hero{min-height:auto;padding-block:8px 1.25rem;overflow:
 @media(max-width:900px){
   .fawaz-wa-popover{
     left:0!important;right:auto!important;
-    inset-inline-start:auto!important;inset-inline-end:auto!important;
     width:min(340px,calc(100vw - 28px))!important;
     max-width:calc(100vw - 28px)!important;
     max-height:calc(100vh - 140px)!important;
