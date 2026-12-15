@@ -1107,3 +1107,30 @@ main>section.fawaz-home-hero:before{display:none!important}
 .fawaz-wa-trigger[aria-expanded="true"] i{transform:rotate(45deg)!important;background:#E5C49A!important;color:#173D36!important}
 .fawaz-wa-trigger:hover,.fawaz-wa-trigger:focus-visible{background:#244B43!important;color:#fff!important;border-color:#E5C49A!important}
 .fawaz-wa-trigger:hover i,.fawaz-wa-trigger:focus-visible i{background:#E5C49A!important;color:#173D36!important;border-color:#E5C49A!important}
+
+
+/* Hero portrait correction: use the vertical Pexels crop inside the original tall card. */
+.fawaz-hero-photo{
+  position:relative!important;
+  display:block!important;
+  width:100%!important;
+  aspect-ratio:296 / 590!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:hidden!important;
+}
+.fawaz-hero-photo img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  aspect-ratio:auto!important;
+  object-fit:cover!important;
+  object-position:center 22%!important;
+}
+@media(max-width:950px){
+  .fawaz-hero-photo{aspect-ratio:296 / 590!important;height:auto!important;max-height:none!important}
+}
+@media(max-width:700px){
+  .fawaz-hero-photo{aspect-ratio:296 / 590!important;height:auto!important;max-height:none!important}
+}
