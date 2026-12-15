@@ -1134,3 +1134,30 @@ main>section.fawaz-home-hero:before{display:none!important}
 @media(max-width:700px){
   .fawaz-hero-photo{aspect-ratio:296 / 590!important;height:auto!important;max-height:none!important}
 }
+
+
+/* Responsive QA — keep floating contact controls clear of mobile/tablet content */
+@media(max-width:1023px){
+  main>section.fawaz-home-hero,
+  main>section.fawaz-home-hero>.frame:first-child,
+  main>section.fawaz-home-hero>.frame:first-child>.grid,
+  main>section.fawaz-home-hero>.frame.mt-10{min-width:0;max-width:100%}
+  .fawaz-wa-widget{
+    inset-inline-start:auto!important;inset-inline-end:14px!important;
+    left:auto!important;right:14px!important;
+    bottom:max(14px,env(safe-area-inset-bottom))!important;
+  }
+  .fawaz-wa-trigger{
+    width:54px!important;min-width:54px!important;height:54px!important;
+    padding:0!important;justify-content:center!important;gap:0!important;
+    border-radius:50%!important;
+  }
+  .fawaz-wa-trigger span,.fawaz-wa-trigger i{display:none!important}
+  .fawaz-wa-popover{width:min(350px,calc(100vw - 28px))!important}
+}
+@media(max-width:767px){
+  main>section.fawaz-home-hero>.frame:first-child>.grid{grid-template-columns:minmax(0,1fr)!important}
+  main>section.fawaz-home-hero>.frame:first-child dl{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  main>section.fawaz-home-hero figure,
+  main>section.fawaz-home-hero figure img{max-width:100%}
+}
