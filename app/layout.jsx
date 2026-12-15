@@ -21,7 +21,9 @@ export const metadata = {
     siteName: site.full,
     title: site.full + ' — ' + site.line,
     description: 'معلومات عن خدمات التحكيم ومنازعات الإنشاءات ومراجعة عقود المشاريع.',
+    images: [{ url: 'https://ammar-muslim.github.io/alharbi-law/images/hero.jpg', width: 1400, height: 933, alt: 'واجهة مبنى مكتبي حديث — مكتب الفواز للمحاماة' }],
   },
+  twitter: { card: 'summary_large_image', title: site.full + ' — ' + site.line, description: 'معلومات عن خدمات التحكيم ومنازعات الإنشاءات ومراجعة عقود المشاريع.', images: ['https://ammar-muslim.github.io/alharbi-law/images/hero.jpg'] },
   robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
 };
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#17332f' };
