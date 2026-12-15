@@ -4,7 +4,7 @@ import { articles } from '../../lib/articles';
 export const metadata = {
   alternates: { canonical: 'https://ammar-muslim.github.io/alharbi-law/insights/' },
   title: 'مقالات توعوية',
-  description: 'معلومات عامة حول التحكيم الإنشائي ومطالبات التأخير وعقود المقاولات.',
+  description: 'معلومات عامة حول التحكيم الإنشائي ومطالبات التأخير وعقود المقاولات، وما يحتاجه الملف قبل اللجوء إلى التحكيم.',
 };
 
 export default function InsightsPage() {
