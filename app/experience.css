@@ -632,8 +632,8 @@ main>section:not(.fawaz-home-hero){
   position:relative;isolation:isolate;scroll-margin-top:108px;
   padding-block:clamp(3.8rem,7vw,6.5rem)!important;border-color:var(--line)!important;
 }
-main>section:not(.fawaz-home-hero):nth-of-type(even){background:rgba(229,235,226,.64)!important}
-main>section:not(.fawaz-home-hero):nth-of-type(odd){background:rgba(255,253,247,.82)!important}
+main>section:not(.fawaz-home-hero):not(.fawaz-story):nth-of-type(even){background:rgba(229,235,226,.64)!important}
+main>section:not(.fawaz-home-hero):not(.fawaz-story):nth-of-type(odd){background:rgba(255,253,247,.82)!important}
 main>section:not(.fawaz-home-hero):after{
   content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.65;
   background:radial-gradient(circle at 96% 12%,rgba(189,135,82,.11),transparent 17%),radial-gradient(circle at 4% 88%,rgba(35,75,67,.065),transparent 19%)
