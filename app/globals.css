@@ -495,3 +495,13 @@ main>section.fawaz-home-hero .fawaz-hero-photo figcaption{
   background:transparent;
   box-shadow:none;
 }
+
+
+/* No frame, border or shadow on the Fawaz editorial figure or its image. */
+main>section.fawaz-home-hero figure.fawaz-hero-photo,
+main>section.fawaz-home-hero figure.fawaz-hero-photo img{
+  border:none!important;
+  outline:none!important;
+  box-shadow:none!important;
+  background:transparent!important;
+}
