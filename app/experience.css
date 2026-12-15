@@ -1026,8 +1026,8 @@ main>section.fawaz-home-hero{
   background:rgba(255,255,255,.075)!important;box-shadow:0 24px 60px rgba(0,0,0,.2)!important;
   backdrop-filter:blur(8px)
 }
-.fawaz-hero-photo{position:relative!important;margin:0 0 .8rem!important;height:clamp(165px,24vh,250px)!important;overflow:hidden!important;border-radius:5px!important;background:#263d37!important}
-.fawaz-hero-photo img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 56%!important;filter:saturate(.82) contrast(1.04)!important;transition:transform .8s var(--ease)!important}
+.fawaz-hero-photo{position:relative!important;display:block!important;width:100%!important;aspect-ratio:3 / 2!important;height:auto!important;max-height:none!important;margin:0 0 .8rem!important;overflow:hidden!important;border-radius:5px!important;background:#263d37!important}
+.fawaz-hero-photo img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center center!important;filter:saturate(.82) contrast(1.04)!important;transition:transform .8s var(--ease)!important}
 .fawaz-hero-photo:hover img{transform:scale(1.045)!important}
 .fawaz-hero-photo figcaption{position:absolute!important;inset:auto 0 0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:.6rem!important;padding:.65rem .8rem!important;background:linear-gradient(0deg,rgba(8,25,22,.88),rgba(8,25,22,.08))!important;color:#fff!important;font-size:11px!important}
 .fawaz-hero-photo figcaption small{font:9px 'IBM Plex Mono',monospace!important;color:#e5c49a!important;letter-spacing:.1em}
@@ -1057,7 +1057,7 @@ main>section.fawaz-home-hero{
 @media(max-width:950px){
  .fawaz-hero-main{grid-template-columns:minmax(0,1fr) minmax(260px,.85fr)!important;gap:1.1rem!important}
  .fawaz-hero-title{font-size:clamp(2.4rem,4.5vw,3.5rem)!important}
- .fawaz-hero-photo{height:clamp(150px,22vh,210px)!important}
+ .fawaz-hero-photo{aspect-ratio:3 / 2!important;height:auto!important}
  .fawaz-story-layout{grid-template-columns:1fr!important}
  .fawaz-story-stage{position:relative!important;top:auto!important;min-height:420px!important;max-height:520px!important}
  .fawaz-story-step{min-height:0!important;padding:1.6rem 0!important}
@@ -1069,7 +1069,7 @@ main>section.fawaz-home-hero{
  .fawaz-hero-title{font-size:clamp(2.45rem,10vw,3.5rem)!important;line-height:1.35!important}
  .fawaz-hero-lead{font-size:15px!important}
  .fawaz-hero-note{padding:.8rem!important}
- .fawaz-hero-photo{height:220px!important}
+ .fawaz-hero-photo{aspect-ratio:3 / 2!important;height:auto!important}
  .fawaz-hero-facts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:.5rem!important}
  .fawaz-hero-facts b{font-size:12px!important}
  .fawaz-hero-bottom{font-size:9px!important}
