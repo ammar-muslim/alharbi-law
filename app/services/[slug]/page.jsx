@@ -12,7 +12,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const s = serviceBySlug(slug);
   if (!s) return { title: 'خدمة غير موجودة' };
-  return { title: s.title, description: s.excerpt };
+  const url = `https://ammar-muslim.github.io/alharbi-law/services/${slug}/`;
+  return { title: s.title, description: s.excerpt, alternates: { canonical: url } };
 }
 
 export default async function ServicePage({ params }) {

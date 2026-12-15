@@ -10,7 +10,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const x = articleBySlug(slug);
   if (!x) return { title: 'مقال غير موجود' };
-  return { title: x.title, description: x.excerpt };
+  const url = `https://ammar-muslim.github.io/alharbi-law/insights/${slug}/`;
+  return { title: x.title, description: x.excerpt, alternates: { canonical: url } };
 }
 
 export default async function ArticlePage({ params }) {
