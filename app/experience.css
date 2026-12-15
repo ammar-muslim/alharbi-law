@@ -1196,3 +1196,17 @@ main>section.fawaz-home-hero{min-height:auto;padding-block:8px 1.25rem;overflow:
  .fawaz-hero-photo{margin-inline-end:0;padding-inline-start:.7rem}
  .fawaz-hero-bottom{margin-top:.6rem}
 }
+ 
+/* Mobile WhatsApp popover: physical left anchoring avoids RTL overflow. */
+@media(max-width:900px){
+  .fawaz-wa-popover{
+    left:0!important;right:auto!important;
+    inset-inline-start:auto!important;inset-inline-end:auto!important;
+    width:min(340px,calc(100vw - 28px))!important;
+    max-width:calc(100vw - 28px)!important;
+    max-height:calc(100vh - 140px)!important;
+    overflow-y:auto!important;overscroll-behavior:contain;
+    bottom:calc(100% + 15px)!important;
+    transform-origin:bottom left!important;
+  }
+}
