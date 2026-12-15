@@ -1161,3 +1161,16 @@ main>section.fawaz-home-hero:before{display:none!important}
   main>section.fawaz-home-hero figure,
   main>section.fawaz-home-hero figure img{max-width:100%}
 }
+
+
+/* Keep the fixed WhatsApp launcher away from the right-aligned hero CTA column. */
+.fawaz-wa-widget{
+  inset-inline-start:auto!important;
+  inset-inline-end:24px!important;
+}
+@media(max-width:767px){
+  .fawaz-wa-widget{
+    inset-inline-start:auto!important;
+    inset-inline-end:14px!important;
+  }
+}
