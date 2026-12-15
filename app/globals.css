@@ -405,7 +405,7 @@ main>section.fawaz-home-hero:before{opacity:.7}
  .fawaz-hero-facts{margin-top:.8rem;padding-top:.65rem;gap:.35rem}
  .fawaz-hero-facts>div{flex-direction:column;gap:.1rem}
  .fawaz-hero-facts b{font-size:.68rem}
- .fawaz-hero-photo{display:none}
+ .fawaz-hero-photo{display:flex}
  .fawaz-hero-bottom{font-size:8px;flex-wrap:wrap}
 }
 
