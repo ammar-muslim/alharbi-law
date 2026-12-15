@@ -27,7 +27,7 @@ export default async function ServicePage({ params }) {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-8 md:py-12">
-          <p className="mono text-ink/60">
+          <p className="mono text-ink/75">
             <Link href="/" className="ulink">الرئيسية</Link> / <Link href="/services" className="ulink">الخدمات</Link> / {s.short}
           </p>
           <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-10">

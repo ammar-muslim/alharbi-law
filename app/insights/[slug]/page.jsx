@@ -25,7 +25,7 @@ export default async function ArticlePage({ params }) {
       <article>
         <header className="border-b-2 border-ink">
           <div className="frame py-10 md:py-14">
-            <p className="mono text-ink/60">
+            <p className="mono text-ink/75">
               <Link href="/" className="ulink">الرئيسية</Link> / <Link href="/insights" className="ulink">مقالات</Link> / {x.topic}
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">

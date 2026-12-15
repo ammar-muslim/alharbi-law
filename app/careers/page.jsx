@@ -11,7 +11,7 @@ export default function CareersPage() {
     <>
       <section className="border-b border-ink/10">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / العمل معنا</p>
+          <p className="mono text-ink/75"><Link href="/" className="ulink">الرئيسية</Link> / العمل معنا</p>
           <h1 className="d1 mt-6 max-w-3xl">العمل <span className="text-accent">معنا</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
             تُعلن فرص التعاون عند اعتماد احتياج فعلي وتحديد مسؤولياته ومتطلباته. لا توجد في الوقت الحالي وظيفة أو فرصة تدريب معلنة على هذا الموقع.

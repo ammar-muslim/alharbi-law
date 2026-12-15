@@ -16,7 +16,7 @@ export default function ServicesPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60">
+          <p className="mono text-ink/75">
             <Link href="/" className="ulink">الرئيسية</Link> / الخدمات
           </p>
           <h1 className="d1 mt-6 max-w-3xl">

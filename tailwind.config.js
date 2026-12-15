@@ -6,7 +6,7 @@ module.exports = {
       colors: {
         ink: '#173D36',
         paper: '#F8F5EE',
-        accent: '#B98758',
+        accent: '#91653D',
       },
       fontFamily: {
         display: ['var(--font-display)', 'serif'],

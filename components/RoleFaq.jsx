@@ -11,7 +11,7 @@ export default function RoleFaq({ limit = 4 }) {
 
   return (
     <div key={r.id} className="panel-swap">
-      <p className="mono mb-4 text-ink/60">أسئلة يطرحها {r.label}</p>
+      <p className="mono mb-4 text-ink/75">أسئلة يطرحها {r.label}</p>
       <div className="border-t-2 border-ink">
         {items.map((f, i) => (
           <div key={f.id} className="border-b border-ink/20 py-5">

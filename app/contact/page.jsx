@@ -13,7 +13,7 @@ export default function ContactPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / تواصل</p>
+          <p className="mono text-ink/75"><Link href="/" className="ulink">الرئيسية</Link> / تواصل</p>
           <h1 className="d1 mt-6 max-w-3xl">ابدأ بوصف المسألة، <span className="text-accent">لا بإرسال الملف كله</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
             اذكر المشروع، ودورك فيه، وما الذي حدث، وما الذي تحتاج إلى اتخاذ قرار بشأنه. لا ترسل مستندات سرية قبل الاتفاق على قناة مناسبة لتبادلها.
@@ -51,7 +51,7 @@ export default function ContactPage() {
             <div className="mt-6 border-t-2 border-ink pt-5">
               <p className="mono mb-3 text-ink/58">نطاق الموقع</p>
               <p className="text-[14px] leading-[1.9] text-ink/80">{site.address}</p>
-              <p className="mt-2 text-[13px] leading-[1.9] text-ink/60">{site.addressLine2}</p>
+              <p className="mt-2 text-[13px] leading-[1.9] text-ink/75">{site.addressLine2}</p>
               <p className="mono mt-4 text-ink/58">{site.hours}</p>
             </div>
 

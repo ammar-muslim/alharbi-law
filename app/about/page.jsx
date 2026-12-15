@@ -18,7 +18,7 @@ export default function AboutPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / منهج المكتب</p>
+          <p className="mono text-ink/75"><Link href="/" className="ulink">الرئيسية</Link> / منهج المكتب</p>
           <p className="mono mt-8 text-accent">THE APPROACH / طريقة العمل</p>
           <h1 className="d1 mt-5 max-w-4xl">ملف واضح يبدأ من <span className="text-accent">وقائع قابلة للفحص</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
@@ -32,7 +32,7 @@ export default function AboutPage() {
           <div className="lg:col-span-5">
             <p className="mono text-accent">FILE OVERSIGHT / إدارة الملف</p>
             <h2 className="d2 mt-4">مسؤولية واضحة عن كل تكليف</h2>
-            <p className="mt-3 text-[13px] text-ink/60">إدارة الملف والمراجعة القانونية</p>
+            <p className="mt-3 text-[13px] text-ink/75">إدارة الملف والمراجعة القانونية</p>
             <figure className="fawaz-about-portrait"><img src="https://images.pexels.com/photos/7129583/pexels-photo-7129583.jpeg?auto=compress&amp;w=1260&amp;h=750&amp;dpr=1" alt="رجل من الشرق الأوسط بزي تقليدي أبيض يقف داخل مكان مغلق" loading="lazy" /><figcaption>مشهد عمل مهني</figcaption></figure>
           </div>
           <div className="lg:col-span-7">

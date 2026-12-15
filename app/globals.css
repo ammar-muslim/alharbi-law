@@ -11,7 +11,7 @@
   --ink-soft: #244B43;
   --paper: #F8F5EE;
   --paper-2: #FFFDF8;
-  --accent: #B98758;
+  --accent: #91653D;
   --accent-deep: #8F6946;
   --hair: rgba(23, 61, 54, 0.15);
   --hair-soft: rgba(23, 61, 54, 0.07);
@@ -282,7 +282,7 @@
 
 
 /* === 2026 visual refinement: construction-law editorial === */
-:root{--ink:#173D36;--ink-soft:#244B43;--paper:#F8F5EE;--paper-2:#FFFDF8;--accent:#B98758;--accent-deep:#8F6946;--hair:rgba(23,61,54,.15);--hair-soft:rgba(23,61,54,.07);--shadow-soft:0 24px 65px -34px rgba(23,61,54,.32)}
+:root{--ink:#173D36;--ink-soft:#244B43;--paper:#F8F5EE;--paper-2:#FFFDF8;--accent:#91653D;--accent-deep:#8F6946;--hair:rgba(23,61,54,.15);--hair-soft:rgba(23,61,54,.07);--shadow-soft:0 24px 65px -34px rgba(23,61,54,.32)}
 body{font-size:16px;line-height:1.9;background-image:linear-gradient(rgba(181,139,74,.025) 1px,transparent 1px);background-size:100% 42px}
 .frame{max-width:1500px}
 .d1{font-size:clamp(2.5rem,5.2vw,5.1rem);line-height:1.32;letter-spacing:-.035em}
@@ -314,12 +314,12 @@ figure:hover img{transform:scale(1.025)}
 
 
 /* === AL-FAWWAZ / specialist arbitration identity === */
-:root{--ink:#173D36;--ink-soft:#244B43;--paper:#F8F5EE;--paper-2:#FFFDF8;--accent:#B98758;--accent-deep:#8F6946;--hair:rgba(23,61,54,.15);--hair-soft:rgba(23,61,54,.07);--shadow-soft:0 22px 55px -30px rgba(23,61,54,.3)}
+:root{--ink:#173D36;--ink-soft:#244B43;--paper:#F8F5EE;--paper-2:#FFFDF8;--accent:#91653D;--accent-deep:#8F6946;--hair:rgba(23,61,54,.15);--hair-soft:rgba(23,61,54,.07);--shadow-soft:0 22px 55px -30px rgba(23,61,54,.3)}
 body{background:#F8F5EE;color:#173D36;font-family:'IBM Plex Sans Arabic','Cairo',sans-serif}
 h1,h2,h3,h4,.d1,.d2,.d3{font-family:'Noto Kufi Arabic','Cairo',sans-serif}
-::selection{background:#B98758;color:#FFFDF8}
+::selection{background:#91653D;color:#FFFDF8}
 .btn{border-radius:4px;min-height:48px}
-.btn-accent{background:#B98758;border-color:#B98758}
+.btn-accent{background:#91653D;border-color:#91653D}
 .btn-accent:hover{background:#173D36;border-color:#173D36}
 .card{border-radius:6px}
 .frame{max-width:1520px}

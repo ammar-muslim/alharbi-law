@@ -34,7 +34,7 @@ export default function PrivacyPage() {
     <>
       <section className="border-b border-ink/10">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / سياسة الخصوصية</p>
+          <p className="mono text-ink/75"><Link href="/" className="ulink">الرئيسية</Link> / سياسة الخصوصية</p>
           <h1 className="d1 mt-6 max-w-3xl">سياسة <span className="text-accent">الخصوصية</span>.</h1>
           <p className="lead mt-6 max-w-2xl">توضح هذه الصفحة ما يحدث عند استخدام نموذج التواصل والانتقال إلى واتساب.</p>
         </div>
@@ -50,7 +50,7 @@ export default function PrivacyPage() {
               <p className="mt-2 ps-9 text-[14px] leading-[2] text-ink/80">{s.d}</p>
             </div>
           ))}
-          <p className="mt-8 text-[12.5px] leading-[1.9] text-ink/60">للاستفسارات المتعلقة باستخدام الموقع، استخدم صفحة التواصل. لا ترسل معلومات سرية عبر نموذج الاستفسار الأولي.</p>
+          <p className="mt-8 text-[12.5px] leading-[1.9] text-ink/75">للاستفسارات المتعلقة باستخدام الموقع، استخدم صفحة التواصل. لا ترسل معلومات سرية عبر نموذج الاستفسار الأولي.</p>
         </div>
       </section>
     </>

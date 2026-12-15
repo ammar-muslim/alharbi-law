@@ -21,7 +21,7 @@ export default function RoleSwitch() {
                 i > 0 ? 'sm:-ms-[2px]' : ''
               } ${isOn ? 'bg-ink text-paper' : 'bg-transparent text-ink hover:bg-ink/5'}`}
             >
-              <span className={`mono ${isOn ? 'text-paper/62' : 'text-ink/60'}`} dir="ltr">{r.code}</span>
+              <span className={`mono ${isOn ? 'text-paper/62' : 'text-ink/75'}`} dir="ltr">{r.code}</span>
               <span>
                 <span className="font-display block text-[26px] font-extrabold leading-none">{r.label}</span>
                 <span className={`mt-2 block text-[12.5px] leading-[1.7] ${isOn ? 'text-paper/65' : 'text-ink/65'}`}>
@@ -44,7 +44,7 @@ export default function RoleSwitch() {
             <h3 className="d2 mt-4 max-w-2xl">{active.headline}</h3>
             <p className="lead mt-4 max-w-2xl">{active.body}</p>
             <div className="mt-8 border-s-2 border-accent ps-4">
-              <p className="mono text-ink/60">نبدأ من</p>
+              <p className="mono text-ink/75">نبدأ من</p>
               <p className="mt-2 max-w-xl text-[15px] leading-[1.95] text-ink/85">{active.start}</p>
             </div>
           </div>

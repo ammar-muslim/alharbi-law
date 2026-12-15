@@ -12,7 +12,7 @@ export default function InsightsPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / مقالات</p>
+          <p className="mono text-ink/75"><Link href="/" className="ulink">الرئيسية</Link> / مقالات</p>
           <h1 className="d1 mt-6 max-w-3xl">معلومات <span className="text-accent">تساعدك على الفهم</span>.</h1>
           <p className="lead mt-6 max-w-2xl">
             مقالات توعوية عامة عن مسائل تتكرر في عقود ومشاريع الإنشاءات. لا تعرض هذه المقالات وقائع موكلين، ولا تغني عن مراجعة العقد والأنظمة والوقائع الخاصة بكل حالة.

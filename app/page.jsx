@@ -216,7 +216,7 @@ export default function Home() {
                   <h3 className="mt-4 font-display text-[19px] font-bold leading-[1.5]">{x.title}</h3>
                   <p className="mt-3 text-[13.5px] leading-[1.95] text-ink/65 group-hover:text-paper/70">{x.excerpt}</p>
                 </div>
-                <p className="mono mt-6 text-ink/60 group-hover:text-paper/60">{x.date}</p>
+                <p className="mono mt-6 text-ink/75 group-hover:text-paper/60">{x.date}</p>
               </Link>
             ))}
           </div>

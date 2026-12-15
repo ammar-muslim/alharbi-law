@@ -13,7 +13,7 @@ export default function CasesPage() {
     <>
       <section className="border-b-2 border-ink">
         <div className="frame py-9 md:py-12">
-          <p className="mono text-ink/60"><Link href="/" className="ulink">الرئيسية</Link> / مسائل المشاريع</p>
+          <p className="mono text-ink/75"><Link href="/" className="ulink">الرئيسية</Link> / مسائل المشاريع</p>
           <p className="mono mt-8 text-accent">PROJECT MATTERS / مسائل المشاريع</p>
           <h1 className="d1 mt-5 max-w-4xl">كيف نقرأ <span className="text-accent">مسائل المشاريع</span>؟</h1>
           <p className="lead mt-6 max-w-2xl">

@@ -86,14 +86,14 @@ export default function ContactForm() {
         </label>
       </div>
 
-      <p className="mt-4 text-[12px] leading-[1.9] text-ink/60">
+      <p className="mt-4 text-[12px] leading-[1.9] text-ink/75">
         لا ترسل عقودًا أو مستندات سرية في هذه المرحلة. ابدأ بوصف مختصر فقط؛ وتُحدد قناة تبادل المستندات بعد الاتفاق على الخطوة التالية.
       </p>
       {error ? <p className="mt-4 border-s-2 border-accent ps-3 text-[13px] text-accent" role="alert">{error}</p> : null}
 
       <div className="mt-6 flex flex-wrap items-center gap-4">
         <button type="submit" className="btn btn-accent">متابعة إلى واتساب</button>
-        <p className="mono text-ink/60">ستُفتح رسالة جاهزة، ولن تُرسل إلا بعد ضغطك على إرسال داخل واتساب.</p>
+        <p className="mono text-ink/75">ستُفتح رسالة جاهزة، ولن تُرسل إلا بعد ضغطك على إرسال داخل واتساب.</p>
       </div>
 
       {sent ? (

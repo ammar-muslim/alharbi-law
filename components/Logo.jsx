@@ -15,7 +15,7 @@ export function Mark({ className = 'h-10 w-10', tone = 'ink' }) {
 
 export function Wordmark({ tone = 'ink', compact = false }) {
   const main = tone === 'paper' ? 'text-paper' : 'text-ink';
-  const sub = tone === 'paper' ? 'text-paper/65' : 'text-ink/60';
+  const sub = tone === 'paper' ? 'text-paper/65' : 'text-ink/75';
   return (
     <span className="fawaz-wordmark">
       <Mark className="fawaz-mark" tone={tone} />
