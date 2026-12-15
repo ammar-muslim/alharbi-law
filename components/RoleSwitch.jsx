@@ -23,7 +23,7 @@ export default function RoleSwitch() {
             >
               <span className={`mono ${isOn ? 'text-paper/62' : 'text-ink/75'}`} dir="ltr">{r.code}</span>
               <span>
-                <span className="font-display block text-[26px] font-extrabold leading-none">{r.label}</span>
+                <span className="font-display block text-[26px] font-extrabold leading-none" style={r.id === 'contractor' ? { color: '#8C6744' } : undefined}>{r.label}</span>
                 <span className={`mt-2 block text-[12.5px] leading-[1.7] ${isOn ? 'text-paper/65' : 'text-ink/65'}`}>
                   {r.full}
                 </span>

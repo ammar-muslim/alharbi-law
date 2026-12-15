@@ -198,7 +198,7 @@ header nav a{font-family:'El Messiri','IBM Plex Sans Arabic',sans-serif!importan
 header nav a:hover,header nav a[aria-current=page]{color:#946b3d!important}
 .fawaz-mark{width:54px;height:54px;filter:drop-shadow(0 8px 14px rgba(23,61,54,.13))}
 .fawaz-wordmark .wordmark-copy>span:first-child{font-size:1.7rem!important;color:#173b3b!important}
-.fawaz-wordmark .wordmark-copy small{font-size:9px;letter-spacing:.18em;color:#71837a!important}
+.fawaz-wordmark .wordmark-copy small{font-size:9px;letter-spacing:.18em;color:#62726A!important}
 header .fawaz-wordmark .wordmark-copy>span:first-child{color:#173b3b!important}
 /* HERO: two independent columns. No absolute image behind text. */
 main>section.fawaz-home-hero{
