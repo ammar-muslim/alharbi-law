@@ -474,3 +474,24 @@ body:has(.fawaz-home-hero) a[href*="wa.me"][style*="position:fixed"]{
   inset-inline-start:1rem;
   inset-inline-end:auto;
 }
+
+
+/* High-specificity reset over the legacy global figure treatment */
+main>section.fawaz-home-hero .fawaz-hero-photo{
+  border:0;
+  border-inline-start:1px solid var(--accent);
+  border-radius:0;
+  box-shadow:none;
+  background:transparent;
+  padding-inline-start:1.1rem;
+}
+main>section.fawaz-home-hero .fawaz-hero-photo img{
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:transparent;
+}
+main>section.fawaz-home-hero .fawaz-hero-photo figcaption{
+  background:transparent;
+  box-shadow:none;
+}
