@@ -299,8 +299,8 @@ main>section:not(:first-child){
  padding-block:clamp(4.5rem,8vw,7.5rem)!important;
  border-color:var(--line)!important
 }
-main>section:not(:first-child):nth-of-type(even){background:rgba(231,236,228,.56)!important}
-main>section:not(:first-child):nth-of-type(odd){background:rgba(255,253,247,.54)!important}
+main>section:not(:first-child):not(.fawaz-story):nth-of-type(even){background:rgba(231,236,228,.56)!important}
+main>section:not(:first-child):not(.fawaz-story):nth-of-type(odd){background:rgba(255,253,247,.54)!important}
 main>section:not(:first-child):after{
  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.55;
  background:radial-gradient(circle at 96% 10%,rgba(181,138,84,.11),transparent 16%),
@@ -1027,7 +1027,7 @@ main>section.fawaz-home-hero{
   backdrop-filter:blur(8px)
 }
 .fawaz-hero-photo{position:relative!important;margin:0 0 .8rem!important;height:clamp(165px,24vh,250px)!important;overflow:hidden!important;border-radius:5px!important;background:#263d37!important}
-.fawaz-hero-photo img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 42%!important;filter:saturate(.82) contrast(1.04)!important;transition:transform .8s var(--ease)!important}
+.fawaz-hero-photo img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 56%!important;filter:saturate(.82) contrast(1.04)!important;transition:transform .8s var(--ease)!important}
 .fawaz-hero-photo:hover img{transform:scale(1.045)!important}
 .fawaz-hero-photo figcaption{position:absolute!important;inset:auto 0 0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:.6rem!important;padding:.65rem .8rem!important;background:linear-gradient(0deg,rgba(8,25,22,.88),rgba(8,25,22,.08))!important;color:#fff!important;font-size:11px!important}
 .fawaz-hero-photo figcaption small{font:9px 'IBM Plex Mono',monospace!important;color:#e5c49a!important;letter-spacing:.1em}
