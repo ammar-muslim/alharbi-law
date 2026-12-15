@@ -1221,3 +1221,11 @@ a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:
  .fawaz-story-steps>.fawaz-story-step:last-child{padding-bottom:.8rem!important}
  main>.fawaz-story+section.py-10{padding-top:2.5rem!important}
 }
+
+
+
+/* Desktop-only measured-gap pass: collapse only the two oversized content gaps. */
+@media(min-width:1024px){
+ .fawaz-story-steps{margin-bottom:-7rem!important}
+ .fawaz-role-lab{margin-bottom:-6.5rem!important}
+}
