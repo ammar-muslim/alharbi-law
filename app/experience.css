@@ -1209,3 +1209,8 @@ main>section.fawaz-home-hero{min-height:auto;padding-block:8px 1.25rem;overflow:
     transform-origin:bottom left!important;
   }
 }
+
+
+/* Expanded hit area for the centered ready-message CTA link; visual layout unchanged. */
+a.mono.mt-4{position:relative}
+a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:-12px}
