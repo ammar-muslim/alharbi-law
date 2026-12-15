@@ -10,15 +10,15 @@ export default function Footer() {
       <div className="ruler ruler-paper frame" />
       <div className="frame py-14 md:py-20">
         <div className="grid gap-10 md:grid-cols-12">
-          <div className="md:col-span-6">
-            <Wordmark tone="paper" />
-            <p className="mt-5 max-w-md text-[14px] leading-[1.95] text-paper/60">
-              نطاق عمل يركز على التحكيم ومنازعات الإنشاءات ومطالبات المشاريع ومراجعة عقودها. يبدأ كل تكليف بفهم المسألة وتحديد المطلوب كتابةً.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">واتساب</a>
-              <Link href="/contact" className="btn btn-inverse">اكتب المسألة</Link>
-            </div>
+          <div className="md:col-span-3">
+            <p className="mono mb-4 text-paper/62">المكتب</p>
+            <ul className="space-y-3 text-[13.5px] leading-[1.85] text-paper/70">
+              <li>{site.address}</li>
+              <li>{site.addressLine2}</li>
+              <li className="pt-2">{site.hours}</li>
+              <li className="text-paper/64">{site.hoursNote}</li>
+              <li className="pt-2">التواصل عبر واتساب أو نموذج الموقع.</li>
+            </ul>
           </div>
 
           <div className="md:col-span-3">
@@ -28,7 +28,10 @@ export default function Footer() {
                 <li key={s.slug}><Link href={'/services/' + s.slug} className="ulink text-[13.5px] text-paper/70">{s.title}</Link></li>
               ))}
             </ul>
-            <p className="mono mb-4 mt-8 text-paper/62">الصفحات</p>
+          </div>
+
+          <div className="md:col-span-3">
+            <p className="mono mb-4 text-paper/62">الصفحات</p>
             <ul className="space-y-2.5">
               {nav.slice(1).map((n) => (
                 <li key={n.href}><Link href={n.href} className="ulink text-[13.5px] text-paper/70">{n.label}</Link></li>
@@ -39,14 +42,14 @@ export default function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <p className="mono mb-4 text-paper/62">المكتب</p>
-            <ul className="space-y-3 text-[13.5px] leading-[1.85] text-paper/70">
-              <li>{site.address}</li>
-              <li>{site.addressLine2}</li>
-              <li className="pt-2">{site.hours}</li>
-              <li className="text-paper/64">{site.hoursNote}</li>
-              <li className="pt-2">التواصل عبر واتساب أو نموذج الموقع.</li>
-            </ul>
+            <Wordmark tone="paper" />
+            <p className="mt-5 max-w-md text-[14px] leading-[1.95] text-paper/60">
+              نطاق عمل يركز على التحكيم ومنازعات الإنشاءات ومطالبات المشاريع ومراجعة عقودها. يبدأ كل تكليف بفهم المسألة وتحديد المطلوب كتابةً.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">واتساب</a>
+              <Link href="/contact" className="btn btn-inverse">اكتب المسألة</Link>
+            </div>
           </div>
         </div>
       </div>
