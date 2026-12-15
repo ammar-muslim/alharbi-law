@@ -1241,5 +1241,5 @@ a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:
   .fawaz-wa-head button{position:relative!important}
   .fawaz-wa-head button::after{content:"";position:absolute;inset:-8px}
   .fawaz-wa-options button{position:relative!important}
-  .fawaz-wa-options button::after{content:"";position:absolute;inset:-1px 0}
+  .fawaz-wa-options button::after{content:"";position:absolute;inset:-2px 0}
 }
