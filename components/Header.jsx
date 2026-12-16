@@ -27,7 +27,7 @@ export default function Header() {
       <div className="relative z-30 border-b border-ink/15">
         <div className="frame flex items-center justify-between gap-4 py-2">
           <p className="mono hidden text-ink/65 sm:block">RIYADH · SAUDI ARABIA</p>
-          <p className="mono text-[9.5px] text-ink/65 sm:text-[10.5px]">{site.tagline}</p>
+          <p className="mono text-[9.5px] text-ink/65 sm:text-[12px]">{site.tagline}</p>
           <p className="mono hidden text-ink/65 md:block">{site.hours}</p>
         </div>
       </div>
