@@ -650,3 +650,4 @@ main>section.fawaz-home-hero [data-reveal]{
 .ulink{position:relative}
 .ulink::after{content:"";position:absolute;inset:-11px -6px;min-height:44px}
 .fawaz-wa-send{min-height:44px}
+.fawaz-hero-photo figcaption{display:none!important}
