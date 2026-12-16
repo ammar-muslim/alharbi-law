@@ -1248,3 +1248,4 @@ a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:
 @media(max-width:900px){.fawaz-hero-photo{aspect-ratio:3/2!important;height:auto!important;max-height:none!important;overflow:hidden!important}.fawaz-hero-photo img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}}
 html{scroll-padding-top:104px}
 main>section{scroll-margin-top:104px}
+@media(max-width:900px){.fawaz-hero-photo figcaption{display:none!important}}
