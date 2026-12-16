@@ -27,7 +27,7 @@ export default function Header() {
       <div className="relative z-30 border-b border-ink/15">
         <div className="frame flex items-center justify-between gap-4 py-2">
           <p className="mono hidden text-ink/65 sm:block">RIYADH · SAUDI ARABIA</p>
-          <p className="mono text-[9.5px] text-ink/65 sm:text-[12px]">{site.tagline}</p>
+          <p className="mono text-[12px] text-ink/65 sm:text-[12px]">{site.tagline}</p>
           <p className="mono hidden text-ink/65 md:block">{site.hours}</p>
         </div>
       </div>
@@ -51,7 +51,7 @@ export default function Header() {
           </div>
 
           <button type="button" onClick={() => setOpen((v) => !v)} aria-label={open ? 'إغلاق القائمة' : 'فتح القائمة'} aria-haspopup="dialog" aria-expanded={open} aria-controls="mobile-nav" className="flex h-10 shrink-0 items-center gap-2 border-2 border-ink px-3 xl:hidden">
-            <span className="mono text-[9.5px] text-ink">{open ? 'إغلاق' : 'القائمة'}</span>
+            <span className="mono text-[12px] text-ink">{open ? 'إغلاق' : 'القائمة'}</span>
             <span className="flex w-4 flex-col gap-[3px]" aria-hidden="true">
               <span className={'h-[2px] w-full bg-ink transition-transform ' + (open ? 'translate-y-[5px] rotate-45' : '')} />
               <span className={'h-[2px] w-full bg-ink ' + (open ? 'opacity-0' : '')} />
