@@ -53,7 +53,7 @@ export default function Home() {
             </div>
             <figure className="fawaz-hero-photo" data-reveal style={{ '--d': '220ms' }}>
               <img src="https://images.pexels.com/photos/8939106/pexels-photo-8939106.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1300&fit=crop" alt="نقاش مهني حول مستندات مشروع" loading="eager" fetchPriority="high" />
-              <figcaption><span>قراءة المستندات قبل اتخاذ القرار</span><small dir="ltr">CONTRACT REVIEW</small></figcaption>
+              
             </figure>
           </div>
           <div className="fawaz-hero-bottom">
