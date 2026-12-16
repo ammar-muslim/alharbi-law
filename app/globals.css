@@ -651,3 +651,6 @@ main>section.fawaz-home-hero [data-reveal]{
 .ulink::after{content:"";position:absolute;inset:-11px -6px;min-height:44px}
 .fawaz-wa-send{min-height:44px}
 .fawaz-hero-photo figcaption{display:none!important}
+/* WCAG 2.5.8: small text links at least 24px tall */
+.ulink{display:inline-block;padding-block:2px}
+a.mono.mt-5{display:inline-block;padding-block:2px}
