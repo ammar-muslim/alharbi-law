@@ -642,3 +642,11 @@ main>section.fawaz-home-hero [data-reveal]{
 @media(max-width:767px){
   main>section.fawaz-home-hero [data-reveal]{opacity:1!important;visibility:visible!important}
 }
+
+/* Accessibility floor: minimum label size and touch targets */
+.text-ink\/75,.fawaz-hero-location,.fawaz-hero-bottom-caption,.fawaz-story-kicker,.fawaz-final-cta-kicker{font-size:12px!important}
+.mono.mt-5{position:relative}
+.mono.mt-5::after{content:"";position:absolute;inset:-11px -8px;min-height:44px}
+.ulink{position:relative}
+.ulink::after{content:"";position:absolute;inset:-11px -6px;min-height:44px}
+.fawaz-wa-send{min-height:44px}
