@@ -4,7 +4,7 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#173D36',
+        ink: '#1B1A17',
         paper: '#F8F5EE',
         accent: '#91653D',
       },
