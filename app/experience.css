@@ -1183,7 +1183,7 @@ main>section.fawaz-home-hero{min-height:auto;padding-block:8px 1.25rem;overflow:
 .fawaz-hero-actions{margin-top:.75rem;gap:.65rem}
 .fawaz-hero-facts{margin-top:.75rem;padding-top:.65rem;gap:.55rem}
 .fawaz-hero-photo{margin-inline-end:calc((min(1520px,100vw) - 100vw)/2 - clamp(36px,5vw,76px));padding-inline-end:0}
-.fawaz-hero-photo figcaption{background:transparent;box-shadow:none}
+.fawaz-hero-photo figcaption{background:rgba(12,33,29,.92)!important;box-shadow:none!important}
 @media(max-width:767px){
  main>section.fawaz-home-hero{padding-block:8px 1rem}
  .fawaz-hero-content{padding-inline:18px}
