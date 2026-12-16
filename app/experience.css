@@ -1027,7 +1027,7 @@ main>section.fawaz-home-hero{
   backdrop-filter:blur(8px)
 }
 .fawaz-hero-photo{position:relative!important;display:block!important;width:100%!important;aspect-ratio:3 / 2!important;height:auto!important;max-height:none!important;margin:0 0 .8rem!important;overflow:hidden!important;border-radius:5px!important;background:#263d37!important}
-.fawaz-hero-photo img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center center!important;filter:saturate(.82) contrast(1.04)!important;transition:transform .8s var(--ease)!important}
+.fawaz-hero-photo img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center center!important;filter:saturate(.82) contrast(1.04)!important;transition:transform .8s var(--ease)!important}
 .fawaz-hero-photo:hover img{transform:scale(1.045)!important}
 .fawaz-hero-photo figcaption{position:absolute!important;inset:auto 0 0!important;inset-inline:0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:.6rem!important;padding:.65rem 1rem!important;background:rgba(12,33,29,.88)!important;color:#fff!important;font-size:12px!important}
 .fawaz-hero-photo figcaption small{white-space:normal!important;font:12px 'IBM Plex Mono',monospace!important;color:#e5c49a!important;letter-spacing:.1em}
@@ -1243,3 +1243,4 @@ a.mono.mt-4::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:
   .fawaz-wa-options button{position:relative!important}
   .fawaz-wa-options button::after{content:"";position:absolute;inset:-2px 0}
 }
+.fawaz-hero-photo>figcaption{background:linear-gradient(0deg,rgba(12,33,29,.92),rgba(12,33,29,0))!important;padding:.65rem 1rem!important;color:#fff!important}
